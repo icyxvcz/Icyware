@@ -1,6 +1,14 @@
-// Roblox Version: version-52ce6b53b208434f
-// Dumped by VL5 Icy at 2026-12-24 18:27:16
-// Total Offsets: 14,771
+/*
+ * =============================================================
+ *                       VL5 Icy's Offsets
+ * -------------------------------------------------------------
+ * Dumped With     : Private Dumper
+ * Roblox Version  : version-52ce6b53b208434f
+ * Dumper Version  : 1.0
+ * Dumped At       : 2026-12-24 18:27:16
+ * Total Offsets   : 14,771
+ * =============================================================
+ */
 
 public static class FFlags
 {
