@@ -2,13 +2,6 @@
 // Dumped by VL5 Icy at 2026-12-24 18:27:16
 // Total Offsets: 14,771
 
-public static class FFlagList
-{
-    public const long Pointer = 0x8b03ad8;
-    public const long ToFlag = 0x30;
-    public const long ToValue = 0x20;
-}
-
 public static class FFlags
 {
     public const long AANullRolloutTest = 0x8709f30;

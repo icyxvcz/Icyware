@@ -8,12 +8,6 @@
 
 namespace Offsets {
     inline std::string ClientVersion = "version-52ce6b53b208434f";
-    namespace FFlagList {
-        inline constexpr uintptr_t Pointer = 0x8b03ad8;
-        inline constexpr uintptr_t ToFlag = 0x30;
-        inline constexpr uintptr_t ToValue = 0x20;
-    }
-
     namespace FFlags {
         inline constexpr uintptr_t AANullRolloutTest = 0x8709f30;
         inline constexpr uintptr_t ACEAnimationFromVideoCreatorServiceWithAssetImport = 0x86e64f8;
