@@ -1,8 +1,7 @@
 #pragma once
 // Roblox Version: version-52ce6b53b208434f
 // Dumped by Icy.cc at 2026-12-24 18:27:16
-// Total RVA flags: 14,771
-// Bool flags: 18,734
+// Total Offsets: 14,771
 
 #include <cstdint>
 #include <string>
