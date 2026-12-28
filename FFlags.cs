@@ -1,12 +1,12 @@
 /*
  * =============================================================
- *                       VL5 Icy's Offsets
+ *                       VL5 Icy's FFlags
  * -------------------------------------------------------------
  * Dumped With     : Private Dumper
  * Roblox Version  : version-52ce6b53b208434f
  * Dumper Version  : 1.0
  * Dumped At       : 2026-12-24 18:27:16
- * Total Offsets   : 14,771
+ * Total FFlags    : 14,771
  * =============================================================
  */
 
