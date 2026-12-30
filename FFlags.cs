@@ -1,23 +1,22 @@
-/*
- * =============================================================
- *                       VL5 Icy's FFlags
- * -------------------------------------------------------------
- * Dumped With     : Private Dumper
- * Roblox Version  : version-52ce6b53b208434f
- * Dumper Version  : 1.0
- * Dumped At       : 2026-12-29 23:39:25
- * Total FFlags    : 14,774
- * =============================================================
- */
+/* ======================
+/* Note : Made By VL5 Icy
+/* Join Icystrap !! : https://discord.com/invite/43nUV95XsZ
+/* Total Offsets : 15547
+/* Rblx Version : version-dad5a61e875c45b3
+/* ======================
+*/
 
-public static class ClientInfo
-{
-    public const string Version = "version-52ce6b53b208434f";
-    public const string Build = "0.751.0.7511608";
+public static class ClientInfo {
+    public const string Version = "version-dad5a61e875c45b3";
 }
 
-public static class FFlags
-{
+public static class FFlagList {
+    public const long Pointer = 0x8b05b58;
+    public const long ToFlag = 0x30;
+    public const long ToValue = 0x20;
+}
+
+public static class FFlags {
     public const long AANullRolloutTest = 0x870bfb0;
     public const long ACEAnimationFromVideoCreatorServiceWithAssetImport = 0x86e8258;
     public const long ACSKeepBodyPartFoldersForNonMeshPartChildren = 0x86ba5d0;
@@ -47,10 +46,13 @@ public static class FFlags
     public const long APDecompressChunkSize = 0x86d8790;
     public const long APMinBytesToMMapUncompressedAssetLowEnd = 0x86d8748;
     public const long APMinBytesToMMapUncompressedAssetRegular = 0x86d8760;
+    public const long AUMIncludeMood = 0x86ba3c8;
+    public const long AUMPAnalytics = 0x86ed598;
     public const long AUMUnificationScaleUpdate2 = 0x86fa448;
     public const long AbdmDefaultBaseRetryTimeMs = 0x86b3660;
     public const long AbdmDefaultCleanupThreshold = 0x86b3678;
     public const long AbdmDefaultMaxBackoffTimeMs = 0x86b3648;
+    public const long AbuseReport = 0x86eb978;
     public const long AbuseReportEnrichmentIncludePresetInfo = 0x86f9118;
     public const long AbuseReportInExperienceStateCaptureMode = 0x86f9320;
     public const long AbuseReportMaxChatMessages = 0x86eb9a0;
@@ -66,6 +68,7 @@ public static class FFlags
     public const long AccountSwitcherFalsyVariantId = 0x8751d58;
     public const long AccountSwitcherTruthyVariantId = 0x8751d38;
     public const long AccoutrementIsLayeredChecksWrapLayer = 0x86e9bf8;
+    public const long AckPaceEnabled = 0x872f618;
     public const long AckPaceMaxBurstMs = 0x872f5d0;
     public const long AckPaceQueueCapBdpDen = 0x872f5a0;
     public const long AckPaceQueueCapBdpNum = 0x872f690;
@@ -97,6 +100,7 @@ public static class FFlags
     public const long AdGuiHorizontalRobloxFallbackImageAssetId = 0x8725b20;
     public const long AdGuiHorizontalStudioPlaceHolderImageAssetId = 0x8725ae0;
     public const long AdGuiHorizontalStudioWarningImageAssetId = 0x8725b00;
+    public const long AdGuiLog = 0x86b2128;
     public const long AdGuiPauseButtonImage = 0x8725a80;
     public const long AdGuiPlayButtonImage = 0x8725a60;
     public const long AdGuiVideoInteractivityControlTransparencyThousandths = 0x86b20e0;
@@ -112,12 +116,16 @@ public static class FFlags
     public const long AdOpportunityTracker = 0x86b2058;
     public const long AdOpportunityTrackerRoundToNearestPixel2 = 0x86b2040;
     public const long AdOpportunityTrackerStepIntervalMs = 0x86b2068;
+    public const long AdPlayerBrowser = 0x86b8ec0;
     public const long AdPortalTouchCooldownMS = 0x86b1ff8;
+    public const long AdService = 0x86b1f10;
     public const long AdServiceBackendAdsProviderPeriodInSecond = 0x86b1f50;
     public const long AdServiceMaxAllowedEventsPerInterval = 0x86b1f68;
     public const long AdServiceReportCtaPlacementId = 0x86b1b50;
     public const long AdServiceUserIdleThresholdInSeconds = 0x86b1f80;
+    public const long AdSubdomain = 0x8726fc8;
     public const long AdUnitDefaultNames = 0x8725ac0;
+    public const long AdaptiveConfig = 0x8718e98;
     public const long AddAdditionalFieldsToBWMetrics = 0x87057e0;
     public const long AddAdditionalFieldsToBandwidthMetrics = 0x87057f8;
     public const long AddAnonymousIpToDataPingTrace = 0x8702810;
@@ -127,6 +135,7 @@ public static class FFlags
     public const long AddClientFpsDataToTracer = 0x8701398;
     public const long AddClientOsNameServerReplicatorStatsTemp = 0x87021f8;
     public const long AddCompressionInConnectionInternalSend7 = 0x86f45b0;
+    public const long AddDMLogging = 0x87135e8;
     public const long AddDynamicTranslationMemoryPressureToLTAnalytics = 0x86b5c20;
     public const long AddFontAtlasMipmaps = 0x86f1518;
     public const long AddGameFqdnToSessionTelemetry = 0x8703668;
@@ -168,9 +177,11 @@ public static class FFlags
     public const long AdminRemoteMicroProfiler = 0x8703b58;
     public const long AdornRenderCircularSideCount = 0x86f33d8;
     public const long AdornRenderStats = 0x86f72f8;
+    public const long AdornVB = 0x86f7028;
     public const long AdornableLifetime = 0x86f7308;
     public const long AdsApiClientErrorEventThrottleHundrethsPercent = 0x86b17f0;
     public const long AdsApiClientResponseEventThrottleHundrethsPercent = 0x86b1820;
+    public const long AdsCache = 0x86b2220;
     public const long AdsEligibilityCheckFailureEventThrottleHundredthsPercent = 0x86b19a8;
     public const long AdsEligibilityCheckTimeoutMs = 0x86b19f0;
     public const long AdsEnterFullscreenImage = 0x87259e0;
@@ -194,6 +205,7 @@ public static class FFlags
     public const long AdvancedRCCLoadFMODRetryCount = 0x86d9c30;
     public const long AeroForceTermsWIterationsBeforeYielding = 0x86e3890;
     public const long AerodynamicsLogs = 0x86e37f8;
+    public const long AgeCheck = 0x86f96a8;
     public const long AgeCheckPromptThrottleSeconds = 0x86f9410;
     public const long AgeCheckRccRetryCount = 0x870c308;
     public const long AgeCheckRccRetryDelayMs = 0x870c2f0;
@@ -230,6 +242,7 @@ public static class FFlags
     public const long AlternateChatKeyUnder13 = 0x8741d10;
     public const long AlternateChatKeyUnder13Vng = 0x8741d70;
     public const long AlternateChatKeyWasRewritten = 0x8741db0;
+    public const long Always = 0x870bfa0;
     public const long AlwaysFireEngineNetConfigSetSignal = 0x86edb08;
     public const long AmpCanUseInExperienceChatV2Rollout2 = 0x86eb100;
     public const long AmpCanUseInExperienceChatV2RolloutHundredthPercent2 = 0x86eb0e8;
@@ -249,6 +262,7 @@ public static class FFlags
     public const long AnalyticsEventStreamUrlEndpoint = 0x8740130;
     public const long AnalyticsForXBoxCrash_JoinInfluxHundredthsPercentage = 0x86fe3f8;
     public const long AnalyticsKeepSessionStartOnSameId = 0x86de5b0;
+    public const long AnalyticsLog = 0x86e12b0;
     public const long AnalyticsMaxDeferredStats = 0x86e05b8;
     public const long AnalyticsMaxSendWaitTimeMs = 0x86e0570;
     public const long AnalyticsMaxShutdownWaitTimeMs = 0x86e0588;
@@ -312,6 +326,7 @@ public static class FFlags
     public const long AnimRigSerializeGenericFromRig = 0x86b99f0;
     public const long AnimSkeletonViewSettings = 0x86b9688;
     public const long AnimUtilityCleanup = 0x86bbb90;
+    public const long AnimatedImage = 0x86bf9f8;
     public const long AnimatedImageBlockModeratedAtlases = 0x86bf980;
     public const long AnimatedImageDirtyCanvasGroupCache = 0x86d1128;
     public const long AnimatedImageMicroProfilerScopes = 0x86bf8f0;
@@ -407,6 +422,7 @@ public static class FFlags
     public const long AnimationRigReserveJointColumns = 0x86bb540;
     public const long AnimationRigReserveJointCount = 0x86bb570;
     public const long AnimationRigShoulderCorrectionAngleDeg = 0x86bb5a0;
+    public const long AnimationRigV22 = 0x86bb678;
     public const long AnimationRigValidateBinaryData = 0x86bb488;
     public const long AnimationSAAnimateScriptForCharacterController = 0x86fa430;
     public const long AnimationSABindToAnimation = 0x86fa328;
@@ -441,9 +457,12 @@ public static class FFlags
     public const long AntiSpamSpamLimit = 0x8703cc0;
     public const long ApiAssetPreloadListUrl = 0x8742f60;
     public const long ApiAssetPreloadListUrlWithVersion = 0x8742f80;
+    public const long ApiRateLimit = 0x86f9680;
     public const long ApolloReportRenderPipelineState = 0x86ea620;
+    public const long ApolloServerUrl = 0x87420e0;
     public const long AppArchExperimentHelper = 0x8710110;
     public const long AppBadgingProtocolEnabledDev = 0x87125a8;
+    public const long AppBridge = 0x870eca0;
     public const long AppBridgePlaceLaunchMaxTotalSleepTime = 0x870eeb0;
     public const long AppBridgeWebRequest = 0x870f3a0;
     public const long AppConfiguration = 0x86b3d88;
@@ -473,6 +492,8 @@ public static class FFlags
     public const long AppShellReportCampaignPageLoadTime = 0x8710060;
     public const long AppShellReporter = 0x86eaa58;
     public const long AppShutdownFlowTelemetryThrottle = 0x86d1ad0;
+    public const long AppTracing = 0x86e12c0;
+    public const long AppUpdate = 0x86eb7b0;
     public const long AppendOnlyBuffer = 0x86df4f8;
     public const long AppendOnlyBufferSizeThresholdKiB = 0x86df4e0;
     public const long ApplicationFrameRate = 0x86df2f0;
@@ -491,6 +512,7 @@ public static class FFlags
     public const long AssetConfigFixBadIdVerifyState = 0x86e8810;
     public const long AssetContentMapSerializationEnabled3 = 0x86cbd38;
     public const long AssetContentMapUploadEnabled = 0x86cbce0;
+    public const long AssetCounter = 0x86ecd58;
     public const long AssetDeliveryProxy = 0x86b8880;
     public const long AssetDeliveryRepresentationParseArenaBytesPerJsonByte = 0x86d8b50;
     public const long AssetDeliveryRepresentationSmallParseArena = 0x86d8b38;
@@ -504,6 +526,7 @@ public static class FFlags
     public const long AssetManagerInventoryRefresh4 = 0x86e85d0;
     public const long AssetModerationtatusPollingPeriodInSeconds = 0x86ee358;
     public const long AssetPermissionsDataRequestStepSize = 0x86f8cf8;
+    public const long AssetPreloading = 0x86ecdb0;
     public const long AssetPreloadingIXP = 0x86f4200;
     public const long AssetPreloadingIXPLayer = 0x874c8e0;
     public const long AssetPreloadingIXPParam1 = 0x8751b18;
@@ -512,6 +535,7 @@ public static class FFlags
     public const long AssetPreloadingUrlVersionEnabled2 = 0x86ece78;
     public const long AssetPrewarmEventParseArenaBytesPerJsonByte = 0x86d8c70;
     public const long AssetPrewarmEventSmallParseArena = 0x86d8c88;
+    public const long AssetProvider = 0x86d8738;
     public const long AssetProviderADV3ParseErrorReason = 0x86d8e68;
     public const long AssetProviderADV3SendAssetFormat = 0x86b3510;
     public const long AssetProviderAcceptModerationAppealServiceUrl = 0x86d8a30;
@@ -577,7 +601,9 @@ public static class FFlags
     public const long AssetQualityValidationSkipCreatorFetches = 0x86eccc8;
     public const long AssetQualityValidationStudioPluginMode = 0x8742d58;
     public const long AssetQualityVisualizationShapes = 0x86ecbc8;
+    public const long AssetReadLogger = 0x86cc088;
     public const long AssetReadLoggingThrottleHundredthsPercent = 0x86cc010;
+    public const long AssetReader = 0x86cbfa0;
     public const long AssetReaderReadAssetThrottleHundredthsPercent = 0x86cbfc8;
     public const long AssetReaderSetBasePath = 0x86cbf88;
     public const long AssetRequestAssetDeliveryDelayEventIngestThrottleHP = 0x86b3cf0;
@@ -589,6 +615,7 @@ public static class FFlags
     public const long AssetRequestV2CounterHundredthsPercent = 0x86b2c88;
     public const long AssetResolutionWorkflowStatsHundredthsPercent = 0x86d8898;
     public const long AssetResolutionWorkflowTelemetryFailureEventThrottleHundredthsPercent = 0x86d88c8;
+    public const long AssetSaveQueue = 0x8716420;
     public const long AssetSaveQueueBundleContentType = 0x8722d90;
     public const long AssetSaveQueueGroupAttribution = 0x8722dc0;
     public const long AssetSaveQueueIndividualAssetNameMaxLength = 0x8722d78;
@@ -620,7 +647,9 @@ public static class FFlags
     public const long AssistantAnimationGenMaxDurationSeconds = 0x870cc68;
     public const long AssistantAnimationGenMinDurationSeconds = 0x870cc80;
     public const long AssumeBigScreenWhenDisplaySizeUnknown = 0x86cc610;
+    public const long AsyncCodecTrace = 0x86cea48;
     public const long AsyncCodecTraceVerbose = 0x86cea68;
+    public const long AsyncHttpQueue = 0x86b3c70;
     public const long AsyncRenamesUsedInLuaApps = 0x86e72b0;
     public const long AtlasOverflowFrameCountThreshold = 0x86f3630;
     public const long AtlasOverflowReportHundredthsPercent2 = 0x86f3648;
@@ -634,6 +663,7 @@ public static class FFlags
     public const long AttachmentMarkDirtyUsesRootWorld = 0x86b0810;
     public const long AttenuationCurveSuppressNaNAndStableSort = 0x86ff220;
     public const long AttributesUpdateIntervalSeconds = 0x86eae28;
+    public const long Audio = 0x86da3c8;
     public const long AudioAbrSelectorConfig = 0x872f918;
     public const long AudioAbrSelectorConfigAdsOverride = 0x872f8d8;
     public const long AudioAbrSelectorConfigMomentsOverride = 0x872f878;
@@ -656,6 +686,7 @@ public static class FFlags
     public const long AudioDriftSampleRateRatio = 0x86ff9f0;
     public const long AudioDriftUpperThresholdMs = 0x86ff9d8;
     public const long AudioEchoInterpolatesDelay = 0x86ff2d8;
+    public const long AudioEmitter = 0x86ff2b0;
     public const long AudioEmitterDefaultName = 0x874eb10;
     public const long AudioEmitterDistanceAttenuationMaxPoints = 0x86ff268;
     public const long AudioEmitterIdlePanningUpdatePercent = 0x86fff10;
@@ -675,6 +706,7 @@ public static class FFlags
     public const long AudioFocusService = 0x87229a8;
     public const long AudioGetWorldCFrameEnabled = 0x86ff2c0;
     public const long AudioInputProcessorTrace = 0x86bb8a8;
+    public const long AudioListener = 0x86ff1f8;
     public const long AudioListenerParentsToSoundService = 0x86ff208;
     public const long AudioLoadersIgnoreComments2 = 0x86da380;
     public const long AudioLockFreeTimekeeper2 = 0x86fe750;
@@ -691,6 +723,7 @@ public static class FFlags
     public const long AudioPlayerCancelPendingPlayback = 0x871cd78;
     public const long AudioPlayerVirtualizationUpdatePercent = 0x86ff198;
     public const long AudioPlaylistSelectionLogic = 0x86cc240;
+    public const long AudioPreviewACR = 0x86fe390;
     public const long AudioRecorderLayout = 0x86ff150;
     public const long AudioRecorderMaxLength = 0x86ff138;
     public const long AudioReselectStaleInputDevice = 0x86da3d8;
@@ -770,6 +803,7 @@ public static class FFlags
     public const long AudioWindOcclusionQuality = 0x86febe8;
     public const long AuroraAllowAdaptiveTimestepping = 0x86ed0a0;
     public const long AuroraClientInputBufferSize = 0x86ecff0;
+    public const long AuroraDebugLogs = 0x86ed340;
     public const long AuroraDebuggerEnableFixedStepCount = 0x86ed310;
     public const long AuroraDebuggerHudAboveCreatorGui = 0x86ed328;
     public const long AuroraDeferStopPrediction2 = 0x86ed220;
@@ -791,8 +825,12 @@ public static class FFlags
     public const long AuroraPhysicsToleranceMillistuds = 0x86ed038;
     public const long AuroraPhysicsVelocityToleranceMultiplier = 0x86ed050;
     public const long AuroraReplication = 0x87026a0;
+    public const long AuroraRollback = 0x86ed080;
     public const long AuroraRollbackAttributeChangedSignals = 0x86bf088;
     public const long AuroraRollbackServerViewAttributes = 0x86ed1c0;
+    public const long AuroraScript = 0x86c0208;
+    public const long AuroraScriptAPI = 0x86bfc68;
+    public const long AuroraScriptLOD = 0x86c1258;
     public const long AuroraScriptRollback = 0x86c01b8;
     public const long AuroraScriptService = 0x86c01c8;
     public const long AuroraServerInputBufferMaxSizeMultiplier = 0x86ed460;
@@ -800,6 +838,9 @@ public static class FFlags
     public const long AuroraSharedInputValueCodec = 0x8703888;
     public const long AuroraSnapshotBufferSize = 0x86ed0b8;
     public const long AuroraStopPredictionForDirtyMechanisms = 0x86b71d8;
+    public const long Auth2Cookie = 0x87241c0;
+    public const long AuthCookie = 0x8751a78;
+    public const long AuthService = 0x86eb770;
     public const long AuthServicePromptEventHundredthsPercentage = 0x86eb728;
     public const long AuthServicePromptOpenTimeoutSeconds = 0x86eb780;
     public const long AuthServicePromptTimeoutSeconds = 0x86eb758;
@@ -809,6 +850,7 @@ public static class FFlags
     public const long AutoSkinTransferUsedEventThrottleHundrethsPercent = 0x86ba970;
     public const long AutoUpdateOnByDefault = 0x86ef9d8;
     public const long AutoUpgradeAlertWindowCountdown = 0x86e8450;
+    public const long AutoUpgradeLog = 0x870edc8;
     public const long AutomaticAssetCaptureReportLocalizedOnMappingLoad = 0x86b5ff0;
     public const long AutomaticAssetCaptureRespectImageSetting = 0x86b6068;
     public const long AutomaticAssetCaptureSenderClientToHttpMinHundrethsPercent = 0x86b6488;
@@ -836,6 +878,7 @@ public static class FFlags
     public const long AutomaticAssetCaptureSenderServerToHttpSampleRateHundrethsPercent = 0x86b64a0;
     public const long AutomaticAssetCaptureSenderUseAdaptiveClientToHttpSamplingRate2 = 0x86b64d0;
     public const long AutomaticCanvasSizeUsageReportHundredthsPercent = 0x86d0600;
+    public const long AutomaticDRS5 = 0x8708810;
     public const long AutomaticDRSDenyList = 0x8743ff0;
     public const long AutomaticDRSFramebufferTiers = 0x8744030;
     public const long AutomaticDRSFullSizeFramebufferDenyList = 0x8744010;
@@ -855,6 +898,7 @@ public static class FFlags
     public const long AvatarAbilityScriptLoadUEIntervalSeconds = 0x86fa3b8;
     public const long AvatarAbilityScriptLoadUEThrottleHP = 0x86fa3a0;
     public const long AvatarAnimationRulesRestoreOnUnset = 0x86bc500;
+    public const long AvatarAutoSetup = 0x86ba5c0;
     public const long AvatarAutoSetupEventsThrottleHundredthsPercent = 0x86be2e0;
     public const long AvatarAutoSetupLongRunningSeconds = 0x86bdc88;
     public const long AvatarAutoSetupMaxPollingFailures = 0x86bdc70;
@@ -881,6 +925,7 @@ public static class FFlags
     public const long AvatarChatSubsessionInputEventThrottleHundrethsPercentV2 = 0x86bae18;
     public const long AvatarChatSubsessionStatsEventThrottleHundrethsPercentV2 = 0x86bade8;
     public const long AvatarClothingAndDecalTelemetry3 = 0x87090c0;
+    public const long AvatarCreation = 0x86ba5a0;
     public const long AvatarCreation2DExpectedDurationSeconds = 0x86be148;
     public const long AvatarCreation2DPollingIntervalSeconds = 0x86be160;
     public const long AvatarCreation2DPollingTimeoutSeconds = 0x86be130;
@@ -958,6 +1003,7 @@ public static class FFlags
     public const long AvatarRulesRescaleSkipSimulatedTeleport = 0x86bc2c0;
     public const long AvatarRulesStructureValidation = 0x86bc590;
     public const long AvatarRulesUseRigAttachmentCFrameInPart = 0x86bc260;
+    public const long AvatarSettings = 0x86bb018;
     public const long AvatarSettingsAbilityManagerOneLineInit = 0x86fa1d8;
     public const long AvatarSettingsAbilityManagerUseLuaFile = 0x86fa1f0;
     public const long AvatarSettingsAbilityRulesEphemeralApis = 0x86eb7f0;
@@ -1051,7 +1097,9 @@ public static class FFlags
     public const long BacktraceReporter = 0x86d72a8;
     public const long BackupCacheToKeep = 0x86b8690;
     public const long BadLogInfluxHundredthsPercentage = 0x86ef750;
+    public const long BadLogMask = 0x86ef768;
     public const long BadgeInfoCooldownTime = 0x86eb5b0;
+    public const long BadgeService = 0x86eb5e0;
     public const long BadgeServiceEnableStats = 0x86eb580;
     public const long BadgeServiceGetUserBadgesAsyncMaximumBadgeCount = 0x86eb568;
     public const long BadgeServiceGetUserBadgesAsyncUseEngineContext = 0x86eb6c8;
@@ -1088,6 +1136,7 @@ public static class FFlags
     public const long BasePartScopedScriptRestrictionReport = 0x86b0770;
     public const long BaseScriptEnabledProperty = 0x86bff28;
     public const long BaseThreadPoolUseRuntime2 = 0x86df4b0;
+    public const long BaseUrlProtocol = 0x86fde70;
     public const long BaseWorkerThreadsAreRuntime = 0x86de7e0;
     public const long BaseWrapLogChannel = 0x86ba358;
     public const long BaseWrapRespectsLODs = 0x86ba2e0;
@@ -1153,6 +1202,7 @@ public static class FFlags
     public const long BlockRBXPrefixInTags = 0x86e9878;
     public const long BlockingCallMaxStackSizeBytes = 0x86de6a0;
     public const long BlockingRemoveConcurrentRakPeerJobs = 0x8706d50;
+    public const long BloomFrmCutoff = 0x86f0780;
     public const long BlueNoiseItersBeforeYielding = 0x86e3850;
     public const long BodyMoverManagedJointUpgrade = 0x86f8908;
     public const long BodyMoverNoDuplicatesBugBackwardsCompatibility = 0x86f8920;
@@ -1269,17 +1319,21 @@ public static class FFlags
     public const long BroadPhaseIslandMaxSortDepth = 0x86b7938;
     public const long BrowserServiceDiagnose = 0x86e8948;
     public const long BrowserTrackerIdTelemetryThrottleHundredthsPercent = 0x870fd30;
+    public const long BtidUtil = 0x870ed28;
     public const long BubbleChatSettingsApi = 0x86e9508;
     public const long BudgetForStreamingOctreeMaintenanceMicroSeconds = 0x8705cb0;
     public const long BufferCompressionLevel = 0x8702670;
     public const long BufferCompressionThreshold = 0x87025f8;
     public const long BufferDataTotalLimit = 0x86cbdd8;
     public const long BufferDataTotalReportingThreshold = 0x86cbdc0;
+    public const long BufferPool = 0x86f3678;
     public const long BufferWebCompressionLevel = 0x86cbd90;
     public const long BufferWebCompressionThreshold = 0x86cbd78;
     public const long BufferWebMaxSize = 0x86cbda8;
     public const long BuildBacktraceData = 0x86de4e0;
     public const long BuildCountourFailureCounterMaxPerSession = 0x86afa70;
+    public const long BuildDrd2 = 0x86bc410;
+    public const long BuildHrd3 = 0x86bc428;
     public const long BuildRigKeepPartsAliveDuringJointBuild = 0x86b9d30;
     public const long BuildRigLegMatchRequiresSameSegments = 0x86ba030;
     public const long BuildRigSkipAccessoryParts = 0x86b9d48;
@@ -1298,6 +1352,7 @@ public static class FFlags
     public const long CASHoldLockedPlayerWhileInUse = 0x86fb5a0;
     public const long CCLAbilityUsageThrottleHundredthsPercent = 0x8715128;
     public const long CCLMaxSampledCustomAbilityNamesReportedPerSession = 0x8715110;
+    public const long CDEC = 0x86d7328;
     public const long CDVisFixQueryable = 0x86b0f70;
     public const long CDVisMaxPreviewSelectionSize = 0x86b0f40;
     public const long CDVisMemoryHeatmapEnabled = 0x86b0f10;
@@ -1307,17 +1362,26 @@ public static class FFlags
     public const long CEVLowMemoryWarningIgnoredTelemetryThrottleHundredthsPercent = 0x870feb8;
     public const long CEVLowMemoryWarningTelemetryThrottleHundredthsPercent = 0x870fe18;
     public const long CEVNullDataModelGuard = 0x870ff00;
+    public const long CFHullTelemetry = 0x86afda0;
     public const long CFHullTelemetryHundredthPercentage = 0x86afd88;
     public const long CFHullTelemetryMaxVertices = 0x86afdd0;
     public const long CGNAnnoucementURL = 0x8724840;
     public const long CJKFallbackInitHundredthsPercent = 0x86b8a68;
     public const long CLI119458HundredthsPercentage = 0x86ef7e0;
+    public const long CLI139085 = 0x86d7cd0;
     public const long CLI148296HundredthsPercentage = 0x86ef7f8;
+    public const long CLI148296Max = 0x86ef7c8;
+    public const long CLI166502c = 0x8707df0;
+    public const long CLI170608 = 0x86cf928;
+    public const long CLI175804 = 0x86cbcc8;
+    public const long CLI179323 = 0x86c0ef0;
     public const long CLI179323Enforce = 0x86c0ed8;
     public const long CLI179323ReportHundredthsPercent = 0x86c0dd0;
     public const long CLI183642EnabledRegions = 0x874e170;
     public const long CLI183642UseLocalFallbackProperty = 0x86fa1c0;
+    public const long CLI1842832 = 0x86bebd0;
     public const long CLI191966ReportHundreths = 0x86ef960;
+    public const long CLI191972Depth = 0x86eed00;
     public const long CLI192151Throttle = 0x86b13d8;
     public const long CLI192151TruncationLength = 0x86b1408;
     public const long CLI193954AddCsgDictionaryServiceTelemetry = 0x86f7460;
@@ -1325,6 +1389,7 @@ public static class FFlags
     public const long CLI193954AddCsgDictionaryServiceTelemetrySessionEventHundredths = 0x86f7448;
     public const long CLI194158ThrottleHundredthsPercentage = 0x86eee30;
     public const long CLI197882_AllowAuthorizationHeader = 0x86f8108;
+    public const long CLI197983 = 0x86cf6a8;
     public const long CLI198718AlphaHundredths = 0x86f2798;
     public const long CLI198718AlphaMod2 = 0x86f2708;
     public const long CLI198718AlphaModFullFps = 0x86f27e0;
@@ -1333,6 +1398,9 @@ public static class FFlags
     public const long CLI198718AlphaModMinHundredths = 0x86f27b0;
     public const long CLI198718AlphaModMinRes = 0x86f26c8;
     public const long CLI198718AlphaModResMinHundredths = 0x86f2780;
+    public const long CLI198718Comp = 0x86f2738;
+    public const long CLI198718D = 0x86f2750;
+    public const long CLI198718Excl = 0x86f2768;
     public const long CLI198718GridRadius = 0x86f2680;
     public const long CLI198718LocalVer = 0x8757460;
     public const long CLI198718MaxAlphaByGeo = 0x874b1f8;
@@ -1340,11 +1408,20 @@ public static class FFlags
     public const long CLI198718MaxAlphaByRam = 0x874b258;
     public const long CLI198718MaxAlphaByUniverse = 0x874b238;
     public const long CLI198718OffsetMode = 0x86f2698;
+    public const long CLI198718R5 = 0x86f26f0;
     public const long CLI198718SkipCache = 0x86f2720;
     public const long CLI198718SkipLowAlpha = 0x86f27f8;
     public const long CLI198718SyncVer = 0x8a87956;
     public const long CLI198718TimeoutSeconds = 0x86f2668;
+    public const long CLI198718Ver = 0x8757440;
     public const long CLI202494ReportThrottleHundredthsPercent = 0x86b2df0;
+    public const long CLI20390_2 = 0x870f6d8;
+    public const long CLI207043D = 0x86c1740;
+    public const long CLI207043E3 = 0x86c1b70;
+    public const long CLI207043F = 0x86c17b8;
+    public const long CLI207043P = 0x87288f8;
+    public const long CLI211415 = 0x86baee8;
+    public const long CLI214028 = 0x86ef0f8;
     public const long CLI214028HardBlock = 0x86eed30;
     public const long CLI214028HardBlockError = 0x86eed18;
     public const long CLI214030DataThrottleHundredthsPercentage = 0x86eee48;
@@ -1355,22 +1432,96 @@ public static class FFlags
     public const long CLI214030MaxNodeCount = 0x86eede8;
     public const long CLI214030MaxRecursionDepth = 0x86eee00;
     public const long CLI214030SettingThrottleHundredthsPercentage = 0x86eee60;
+    public const long CLI214416Fix = 0x86cbec8;
+    public const long CLI214901 = 0x86c1f88;
     public const long CLI215719MaxInstances = 0x87009b0;
     public const long CLI216240SuppressSetPredictionModeServerWarning = 0x86ede08;
+    public const long CLI219266 = 0x86fdff8;
     public const long CLI219999AuroraDebuggerClientStatsHud = 0x86ed2c8;
     public const long CLI220331Enabled = 0x8700dd0;
+    public const long CLI221401Fix = 0x86cf248;
+    public const long CLI221489Fix = 0x86f4f08;
+    public const long CLI221822 = 0x86d7dd8;
+    public const long CLI221822B = 0x86d8090;
+    public const long CLI222117 = 0x86d7e08;
+    public const long CLI222117MS = 0x86d7fb8;
+    public const long CLI224256Fix = 0x86e1488;
+    public const long CLI224327Fix = 0x86fc040;
+    public const long CLI225144_First = 0x8701e18;
     public const long CLI225144_Metrics = 0x8701dd0;
     public const long CLI227568ReplicateStitchedAttributes = 0x86ed1a8;
+    public const long CLI228930 = 0x87023a0;
+    public const long CLI229089 = 0x8706430;
+    public const long CLI229090 = 0x86b0398;
     public const long CLI229090Disconnect = 0x8702900;
+    public const long CLI229750i = 0x87126a0;
+    public const long CLI229750s = 0x8753130;
+    public const long CLI230370 = 0x8722a08;
+    public const long CLI231811 = 0x86e0218;
     public const long CLI235488TelemetryCleanup = 0x8702298;
+    public const long CLI237093 = 0x870dee0;
+    public const long CLI237093A = 0x870dec8;
+    public const long CLI237093B = 0x870deb0;
+    public const long CLI237093C = 0x86ee9f0;
+    public const long CLI237093D = 0x86ee9d8;
+    public const long CLI237093E = 0x870de98;
+    public const long CLI239137 = 0x86cf860;
+    public const long CLI240185 = 0x86c1ae0;
+    public const long CLI240840 = 0x86d1318;
+    public const long CLI241172 = 0x86aff78;
+    public const long CLI241256 = 0x870bfd8;
+    public const long CLI241302Fix = 0x86e1440;
+    public const long CLI241467 = 0x86d1580;
+    public const long CLI241487 = 0x86d7310;
+    public const long CLI241510 = 0x86c9d00;
+    public const long CLI241520 = 0x86d7f10;
+    public const long CLI241524 = 0x86c9ee0;
     public const long CLI241527Transport = 0x86d81f8;
     public const long CLI241527TransportMaxEntries = 0x86d82a0;
+    public const long CLI241639A = 0x870e388;
+    public const long CLI241639E = 0x86bdd00;
+    public const long CLI241639F = 0x86dfef8;
+    public const long CLI241639G = 0x86b8160;
+    public const long CLI241639H = 0x86e1ec0;
+    public const long CLI241639I = 0x8712c10;
+    public const long CLI241702Fix = 0x86eb180;
+    public const long CLI241719 = 0x86afd58;
+    public const long CLI241940 = 0x86eda78;
+    public const long CLI242070 = 0x86b9908;
+    public const long CLI242073Fix = 0x86e9b20;
+    public const long CLI242074 = 0x86edb78;
+    public const long CLI242080 = 0x86beef8;
+    public const long CLI242623 = 0x86b9e80;
+    public const long CLI242732 = 0x8704868;
+    public const long CLI242808 = 0x86f83a8;
+    public const long CLI242965 = 0x86ea590;
+    public const long CLI243025H = 0x86b3540;
+    public const long CLI243487 = 0x86d0100;
+    public const long CLI243587 = 0x87001e0;
+    public const long CLI243589 = 0x86ef1a0;
     public const long CLI243589Disconnect = 0x87023b8;
+    public const long CLI243601 = 0x8702f98;
+    public const long CLI243605 = 0x86d13a0;
+    public const long CLI243920 = 0x86d7b50;
+    public const long CLI245944 = 0x86b9280;
+    public const long CLI246236 = 0x86cf648;
+    public const long CLI246237 = 0x86ebd58;
+    public const long CLI246240 = 0x86e3018;
+    public const long CLI246330 = 0x86e1720;
+    public const long CLI247349 = 0x86cf660;
+    public const long CLI248258 = 0x86d1330;
+    public const long CLI249365 = 0x86ca7e0;
+    public const long CLI249891 = 0x86caa88;
+    public const long CLI251220 = 0x86d1700;
+    public const long CLI46794Enable = 0x86f9c20;
     public const long CLI46794InputTelemetryIntervalSeconds = 0x86fa4e0;
     public const long CLI46794SendInputTelemetryHundredthsPercentage = 0x86f9c08;
     public const long CLI46794SendToEventStream = 0x86fa4c8;
     public const long CLI46794SendToTelemetry = 0x86fa4b0;
     public const long CLI50798HundredthsPercentage = 0x86d74e8;
+    public const long CLI50798I = 0x86d7500;
+    public const long CLI50798MS = 0x86d74d0;
+    public const long CLI50798S = 0x87336c8;
     public const long CLI52064InfluxHundredthsPercentage = 0x86d75a8;
     public const long CLI52064IxpLayer = 0x874c380;
     public const long CLI52064IxpRxParam = 0x874f0f0;
@@ -1380,12 +1531,24 @@ public static class FFlags
     public const long CLI55145IxpCliPopParam = 0x8751ab8;
     public const long CLI55145IxpPopDcParam = 0x8751ad8;
     public const long CLI55145PopDcOverrideRttMs = 0x86e18b8;
+    public const long CLI56034 = 0x87033e0;
+    public const long CLI56775B = 0x86d7530;
+    public const long CLI56775MS = 0x86d7518;
     public const long CLI56775_HundredthsPercentage = 0x86d7458;
+    public const long CLI57133B = 0x86d8060;
+    public const long CLI59911MaxNum = 0x8701050;
     public const long CLI59911MaxTimeMicro = 0x8700fd8;
     public const long CLI59911ReportHundredths = 0x8700ff0;
     public const long CLI61964InfluxThresholdHundredths = 0x86f9338;
+    public const long CLI61964inKB = 0x86f9350;
     public const long CLI62253PerMyriad = 0x86edff8;
     public const long CLI64234Hundredths = 0x8701cb0;
+    public const long CLI64234Max = 0x8701c38;
+    public const long CLI71353H = 0x86d8078;
+    public const long CLI73599A = 0x86f07c0;
+    public const long CLI73599B = 0x86f07d8;
+    public const long CLI96239 = 0x86f7da0;
+    public const long CLI96239MS = 0x86f7db8;
     public const long CLI96239ReportOnly = 0x86f7d88;
     public const long CLI96239ThrottleHundrethsPercent = 0x86f7dd0;
     public const long CLI_146266_GenerationServiceHttpHelperTelemetryUpdate = 0x870ca70;
@@ -1398,7 +1561,11 @@ public static class FFlags
     public const long COLLAB11780StartPageAgentFileAccess = 0x86ec2c0;
     public const long COLLAB4688FixUnmoderatedRetry = 0x86b36a8;
     public const long COLLAB7882DeprecateLoading = 0x8707a90;
+    public const long COMCalls = 0x86f70f8;
+    public const long CSG3Details = 0x86d17d0;
+    public const long CSG3Errors = 0x86d17e0;
     public const long CSGAutosavePublishMinEditTimeSeconds = 0x86b0140;
+    public const long CSGErrors = 0x8712b50;
     public const long CSGInPlaceMigrationDataHundredthsPercent = 0x86b02c0;
     public const long CSGLevelOfDetailSwitchingDistance = 0x86cf2c0;
     public const long CSGLevelOfDetailSwitchingDistanceL12 = 0x86cf2a8;
@@ -1439,25 +1606,32 @@ public static class FFlags
     public const long CachedPatchLoadDelayMilliseconds = 0x86b8570;
     public const long CachedThreadLimit = 0x86c08f0;
     public const long CageMeshFetchRequestFetchRetries = 0x86bc978;
+    public const long CallAnalytics = 0x87205d0;
     public const long CallLegStatusesParse = 0x870e810;
+    public const long CallManager = 0x8720530;
     public const long CallRuntimeAdapter = 0x870f5f8;
     public const long CallerContextMaxStackDepth = 0x86bdc58;
+    public const long Calling = 0x870e800;
     public const long CallingActiveLegPollIntervalSec = 0x870e788;
     public const long CallingAlwaysCreateNewCall = 0x870e730;
     public const long CallingConnectingTimeoutSec = 0x870e7d0;
+    public const long CallingCore = 0x870e6b0;
     public const long CallingCreateCallTimeoutMs = 0x870e760;
     public const long CallingDialingTimeoutSec = 0x870e7b8;
     public const long CallingEndCallOnAcceptNotFound = 0x870e708;
     public const long CallingLegClient = 0x870e778;
     public const long CallingLegPollIntervalSec = 0x870e7a0;
+    public const long CallingManager = 0x870e720;
     public const long CallingRingingTimeoutSec = 0x870e7e8;
     public const long CallingSendClientHint = 0x870e748;
     public const long CallingSignalingDataChannelId = 0x8714bc8;
     public const long CallingSignalingDataChannelLabel = 0x8755120;
     public const long CallsBetweenUnreliablePing = 0x8701c68;
     public const long CameraDistThresholdPercentOfCompleted = 0x8705a88;
+    public const long CameraFarZPlane = 0x86ed4a8;
     public const long CameraFrustumReplicationFrequencyHz = 0x8704d00;
     public const long CameraMaxZoomDistance = 0x86f9f88;
+    public const long CameraTrace = 0x8718fc0;
     public const long CanCloneConvexDecompHolderProperties = 0x870dd90;
     public const long CanHideGuiGroupId = 0x86cfef8;
     public const long CanReplicateAdGuiContentPropertiesServer = 0x86b3858;
@@ -1491,10 +1665,13 @@ public static class FFlags
     public const long CapabilityUnassignedUseEventIngestHundredthsPercentage = 0x86bee80;
     public const long CapabilityUnassignedUsePointsHundredthsPercentage = 0x86beec8;
     public const long CapsContainerIsIn = 0x86bfd20;
+    public const long CapsGoodReport = 0x86c1038;
     public const long CapsNestedAccessOutsideWriteRelaxation = 0x86bfcf0;
     public const long CapsRegularReportInfoLimit = 0x86beee0;
     public const long CapsUnassignedInfoLimit = 0x86beeb0;
+    public const long CaptchaTimeout = 0x86e84f8;
     public const long CaptureAudioBitrate = 0x86d2350;
+    public const long CaptureEngine = 0x86d22b0;
     public const long CaptureGalleryPermissionPromptCooldownSeconds = 0x86d0a28;
     public const long CaptureModeMinFreeMemoryMultiplierPercent = 0x86b0ec0;
     public const long CaptureNetworkTypeOnSessionTransitions = 0x86deef0;
@@ -1502,6 +1679,7 @@ public static class FFlags
     public const long CapturePlayerGuiScreenshotOnly = 0x86d09c8;
     public const long CapturePostCreatedEventThrottleHundrethsPercent = 0x86d0ea0;
     public const long CaptureSavedToExternalStorageEventThrottleHundrethsPercent = 0x86d0f48;
+    public const long CaptureService = 0x86d0ab8;
     public const long CaptureServiceAllowCrossExperienceUpload = 0x86d09f8;
     public const long CaptureServiceCreateAndPollForAssetErrorEventThrottleHundredthsPercent = 0x86d0e10;
     public const long CaptureServiceEnableXExperiencePostingApis = 0x86d0d20;
@@ -1521,6 +1699,7 @@ public static class FFlags
     public const long CaptureServiceStartUploadUniverseId = 0x872fdf0;
     public const long CaptureServiceUploadUniverseIdOverride = 0x86d0d38;
     public const long CaptureStopGapEventThrottleHundredthsPercent = 0x86d0df8;
+    public const long CaptureStorage = 0x86faf90;
     public const long CaptureStorageRemoveScene3DSnapshots = 0x86fafa0;
     public const long CaptureTurnOnGraphicsAPIFilter = 0x86d0af8;
     public const long CaptureUserInputRingBufferLengthTenthsMs = 0x86d2410;
@@ -1531,7 +1710,9 @@ public static class FFlags
     public const long CategorizedL2SessionNamesForTelemetryCounter = 0x8754068;
     public const long CclClientInitializeFrom2026Jun03AbilityManagerRepo3 = 0x86fa220;
     public const long CdnBackoffBaseMs = 0x86d8d48;
+    public const long CdnBackoffMaxMs = 0x86d8cd0;
     public const long CdnDisableNativeRetry = 0x86d8d00;
+    public const long CdnMaxRetries = 0x86d8d30;
     public const long CdnMetadataCacheHardLimit = 0x86e2278;
     public const long CdnMetadataCacheSoftLimit = 0x86e2248;
     public const long CdnRetryDetailsEventThrottleHundredthsPercent = 0x86d8850;
@@ -1555,6 +1736,7 @@ public static class FFlags
     public const long ChannelClosedAggregationTimeThresholdInSeconds = 0x86cb9d8;
     public const long ChannelLoadRecord = 0x86fe2d8;
     public const long ChannelLoadRecordCapture = 0x86fe2c0;
+    public const long ChannelName = 0x8757420;
     public const long CharacterAppearanceApplyHoldsParent = 0x86babe8;
     public const long CharacterBreakJointsOnDeath = 0x86fa0a8;
     public const long CharacterDestroyDelaySeconds = 0x86f95c0;
@@ -1565,7 +1747,9 @@ public static class FFlags
     public const long CharacterModelTrackingForJoin = 0x87032d8;
     public const long CharacterRepresentation = 0x87152d0;
     public const long CharacterTaskQueueFrameTimeLimitMs = 0x86ee160;
+    public const long ChatCap = 0x8703bb8;
     public const long ChatFilterMaxCachedRequestMilliseconds = 0x86e94f0;
+    public const long ChatFiltering = 0x86e9660;
     public const long ChatFloodCheckExpirySeconds = 0x86d02d8;
     public const long ChatFloodCheckLimit = 0x86d02a8;
     public const long ChatForUserAsyncWarning = 0x872fcc8;
@@ -1579,6 +1763,7 @@ public static class FFlags
     public const long ChatSettingsLocaleIdSetFromLuaSignalRateLimitCapacity = 0x86f99e8;
     public const long ChatSettingsLocaleIdSetFromLuaSignalRateLimitDuration = 0x86f99d0;
     public const long ChatSignalMaxCachedRequestMilliseconds = 0x86f90a0;
+    public const long ChatTime = 0x8703b70;
     public const long CheckAndSendServerStreamingMetaInfoRefactor2 = 0x87011a0;
     public const long CheckCommerceOrderStatusDelayMs = 0x86b5248;
     public const long CheckCommerceOrderStatusRetryCount = 0x86b51f0;
@@ -1608,6 +1793,11 @@ public static class FFlags
     public const long ClearInExperienceToastsOnGameLeave = 0x870fc28;
     public const long ClearOtaPatchCacheOnVerificationFailure = 0x86b8408;
     public const long ClearPackageOverridesOnLegacyRevert = 0x86f89c8;
+    public const long Cli232669 = 0x86c0ea8;
+    public const long Cli242116 = 0x86c1448;
+    public const long Cli242538 = 0x86c0000;
+    public const long Cli246211 = 0x86c13b8;
+    public const long Cli246211b = 0x86c0e18;
     public const long CliMaxPayloadRcv = 0x87045e0;
     public const long CliMaxPayloadSnd = 0x87045b0;
     public const long CliNetIngressLimiterReportingConfigPerDC = 0x874ee10;
@@ -1645,6 +1835,7 @@ public static class FFlags
     public const long ClientMaxOwnedAwakeAssemblies = 0x86f8e90;
     public const long ClientMaxOwnedAwakeAssembliesBufferHundredth = 0x86f8ea8;
     public const long ClientMaxOwnedAwakeAssembliesNumFramesBeforeReact = 0x86f8e78;
+    public const long ClientMemStatus = 0x87126d0;
     public const long ClientNetworkInfluxHundredthsPercentage = 0x8707310;
     public const long ClientNetworkTelemetryRCCChannelName = 0x87208f0;
     public const long ClientNonLocalChildrenRemovalStatsThrottle = 0x87014d0;
@@ -1658,6 +1849,7 @@ public static class FFlags
     public const long ClientPacketUnhealthyContEscMsPerSecond = 0x8706b28;
     public const long ClientPropSyncExpiryTeamCreateTimeSec = 0x8702d40;
     public const long ClientProtectReplicatedStorageSetsFromGC = 0x8706088;
+    public const long ClientQoS = 0x8712728;
     public const long ClientRakNetDisabledWhenRbxTransportEnabled = 0x8720880;
     public const long ClientRecvFromRaknet = 0x86d7b80;
     public const long ClientReplicatorCloseStatsThrottle = 0x87014a0;
@@ -1669,6 +1861,7 @@ public static class FFlags
     public const long ClientReportRxTotalHundrethsPercentage = 0x8702128;
     public const long ClientRolloutPhaseTelemetryFakeThrottle = 0x86ed718;
     public const long ClientRolloutPhaseTelemetryThrottle = 0x86ed730;
+    public const long ClientRunInfo = 0x870eba0;
     public const long ClientSSHarmonyReservationThrottleHundredthsPercent = 0x86c1c70;
     public const long ClientSSSkippedMemoryPressureThrottleHundredthsPercent = 0x86c1908;
     public const long ClientSSSkippedUploadMemoryPressureEventIngestThrottleHundredthsPercent = 0x86c18d8;
@@ -1678,6 +1871,7 @@ public static class FFlags
     public const long ClientSendEventStringDataLimitBytes = 0x8706bd0;
     public const long ClientSendEventVariantCountLimit = 0x8706ba0;
     public const long ClientServerAlignedDataModelRecording4 = 0x86b0b28;
+    public const long ClientSettings = 0x86f7178;
     public const long ClientSideCompatibility = 0x86e96b8;
     public const long ClientSideCompatibilityString = 0x8741ed0;
     public const long ClientSideUserHashingTelemetryThrottleHundredthsPercent = 0x86f4300;
@@ -1691,6 +1885,7 @@ public static class FFlags
     public const long ClipEvaluatorEnableSourcePoseAccumulation = 0x86b9b80;
     public const long ClipVersionSelection = 0x86b9250;
     public const long CloneInstancesSkipBehaviorBindings = 0x86befe8;
+    public const long CloseDataModel = 0x86f6fc8;
     public const long CloseFmodLogsReleaseThresholdMs = 0x86fe510;
     public const long CloseReplicationDataAliveForAllHundredthsPercentage = 0x8700db8;
     public const long CloseSoundOutputOnDestroy = 0x86ff9c0;
@@ -1770,6 +1965,7 @@ public static class FFlags
     public const long CloudPlayOfferDeclineCooldownSec = 0x86d3580;
     public const long CloudTablesAccountAgeMinimum = 0x86b60e0;
     public const long CloudTablesPhase2_TrackHangingThreadsTimeout = 0x86b5f90;
+    public const long Clouds = 0x86f7368;
     public const long CloudsFixCoverageCorrectionDetermination = 0x86f2f38;
     public const long CloudsFixCoverageInvalidation = 0x86f2fb0;
     public const long CloudsFixReprojectionSkippedUpsample = 0x86f2f98;
@@ -1824,6 +2020,7 @@ public static class FFlags
     public const long CollisionSoundCustomization = 0x86fe8a0;
     public const long CollisionSummaryCLI151929 = 0x86ed520;
     public const long ColorSequenceMoveAssignment = 0x86be5a0;
+    public const long Commerce = 0x86b5220;
     public const long CommercePurchaseConfirmedEventThrottleHundredthPercent = 0x86b5230;
     public const long CommitMemoryPressureTriggerPercent = 0x86ded88;
     public const long CommonQueueParallelCleanupBatchSize = 0x8703068;
@@ -1834,6 +2031,7 @@ public static class FFlags
     public const long ComponentEpochSkipResolveSentinel = 0x86be3a8;
     public const long ComponentMapLiveStatsThrottleHundredthsPercent = 0x86be5e8;
     public const long ComponentsRequiredForLCDisconnection = 0x86bc720;
+    public const long ComposeDecal = 0x86ec688;
     public const long ComposeDecalCacheFailureExpirySeconds = 0x86ec740;
     public const long ComposeDecalCacheMaxSize = 0x86ec728;
     public const long CompositeValueCurveEnabled = 0x86b9538;
@@ -1845,6 +2043,7 @@ public static class FFlags
     public const long ComputeUsedVertexRangeSize3 = 0x86f0108;
     public const long ConditionallyDisableMemoryTracking2 = 0x870bc80;
     public const long ConfigModuleRequireAttemptReportHundredthsPercentage = 0x86c0d70;
+    public const long ConfigService = 0x86b3888;
     public const long ConfigServiceDefaultConfigFilename = 0x87428f0;
     public const long ConfigServiceExperimentFallbackToBaseConfig = 0x86eb370;
     public const long ConfigServiceGetConfigAsyncPollIntervalMilliseconds = 0x86eb3a0;
@@ -1893,6 +2092,7 @@ public static class FFlags
     public const long ConnectionClosedStudioPointsThrottleHundredthsPercent = 0x86cae78;
     public const long ConnectionClosedSystemPointsThrottleHundredthsPercent = 0x86cae30;
     public const long ConnectionClosedTeleportPointsThrottleHundredthsPercent = 0x86caf08;
+    public const long ConnectionInfo = 0x86f4a30;
     public const long ConnectionLostDisconnectReasonInfluxHundredthsPercentage = 0x8701d10;
     public const long ConnectionMTUSize = 0x86d7b68;
     public const long ConnectionSendPushesTracerIdThrough = 0x8707488;
@@ -1975,10 +2175,14 @@ public static class FFlags
     public const long ConvexHullFailOnBrokenTopology = 0x86d17a0;
     public const long ConvexHullRecenterInput = 0x86d17b8;
     public const long ConvexResultFixAllocationSize = 0x86e0478;
+    public const long Cookie = 0x86e2850;
+    public const long CookieJar = 0x86e2840;
+    public const long CookieProtocol = 0x8720b60;
     public const long CookieProtocolAnalyticsHundredthsPercentage = 0x8720b00;
     public const long CookieProtocolAnalyticsPriorityHundredthsPercentage = 0x8720ae8;
     public const long CookieProtocolCore = 0x8720b18;
     public const long CookieProtocolEnabled = 0x8720ad0;
+    public const long CookieStorage = 0x86fdcc0;
     public const long CookieStoreEnabledMac = 0x86e2048;
     public const long CookieStoreMacStickyEnabled = 0x86e2018;
     public const long CoordinateFrameStringableFromString = 0x86e3118;
@@ -1997,10 +2201,12 @@ public static class FFlags
     public const long CoreScriptPatcherFilesystemFallback = 0x86d6538;
     public const long CoreScriptTelemetry2 = 0x86c1210;
     public const long CoreScriptTelemetryDownSamplingThousandthsPercent = 0x86c1180;
+    public const long CoreScripts = 0x86f71d8;
     public const long CoreScriptsAnalyticsHundredthsPercentage = 0x86efb08;
     public const long CoreStrengthIsImportant = 0x86c0040;
     public const long CountDeletedBeforeReschedule = 0x86de2f0;
     public const long CountUIDrawCallCountCorrectly = 0x86f4d18;
+    public const long Crash = 0x870bf90;
     public const long Crash147727ReportPerMyriad = 0x86c0b30;
     public const long CrashAttributeEngineContextGuid = 0x86de840;
     public const long CrashHandlerStartTimeOutMilliSec = 0x8712e00;
@@ -2015,6 +2221,7 @@ public static class FFlags
     public const long CrashMetricStorageHundredthPercentageSent = 0x86c98c8;
     public const long CrashOnInconsistentJoint = 0x86b6b48;
     public const long CrashReasonFallbackFromException = 0x8712d78;
+    public const long CrashReportLog = 0x8712df0;
     public const long CrashReporterInit = 0x86f7128;
     public const long CrashReporterInitFailureKeepsClientRunning = 0x8712d60;
     public const long CrashUploadAttachmentKiloByteLimit = 0x86df508;
@@ -2106,13 +2313,17 @@ public static class FFlags
     public const long CreatorConfigServiceRccFetcherRetryIntervalMilliseconds = 0x87095b8;
     public const long CreatorConfigServiceStudioFetcherMaxRetries = 0x87095d0;
     public const long CreatorConfigServiceStudioFetcherRetryIntervalMilliseconds = 0x87095e8;
+    public const long CreatorError = 0x86be370;
     public const long CreatorExperimentationHydrationMaxWaitMs = 0x86b2668;
     public const long CreatorExperimentationProvider = 0x86b3218;
     public const long CreatorExperimentationProviderTelemetryIncludeUniverseIdAndPlaceId = 0x86b3228;
     public const long CreatorExperimentationUseDataModelContext = 0x86ec528;
+    public const long CreatorLogAppUI = 0x86d1430;
+    public const long CreatorOutput = 0x86be380;
     public const long CreatorParamAmbientOcclusionIntensity = 0x86e96a0;
     public const long CreatorStoreAssetTypeCsv = 0x8726df8;
     public const long CreatorStoreWVUrl = 0x8741ab0;
+    public const long CreatorWarning = 0x86be360;
     public const long CriticalBatteryLevelPercentage = 0x86de368;
     public const long CriticalThermalStatusThreshold = 0x86de380;
     public const long CrossAgeChatIxpLayer = 0x874c880;
@@ -2141,7 +2352,14 @@ public static class FFlags
     public const long CsmTracingUniverseAllowlist = 0x8742380;
     public const long CubeServicesApiKey = 0x8750f30;
     public const long CubeServicesBaseUrlOverride = 0x8751090;
+    public const long CurlBufferSize = 0x86e24c8;
+    public const long CurlFtsSoRcvBuf = 0x86e24b0;
+    public const long CurlFtsSoSndBuf = 0x86e2468;
+    public const long CurlUsePools2 = 0x86e25a0;
+    public const long CursorCache = 0x86f7c80;
     public const long CursorCacheCatchImageDecodeError = 0x86f7cc0;
+    public const long CursorChanges = 0x86b9118;
+    public const long CursorErrors = 0x86b9158;
     public const long CursorEvictionCycleMs = 0x86f7c38;
     public const long CursorMaxRetries = 0x86f7c50;
     public const long CursorRetryDelayMs = 0x86f7c20;
@@ -2174,6 +2392,7 @@ public static class FFlags
     public const long D3D11BufferCreateSurvivesDeviceLoss = 0x86d9760;
     public const long D3D11CompositionDeviceWithoutRenderingDevice = 0x86d9530;
     public const long D3D11SharedTextureShaderResourceView = 0x86d9730;
+    public const long D3D11SwapChain = 0x86d9590;
     public const long DEPRECATED_GetProductInfoSubscriptionCacheSecs = 0x86b4d08;
     public const long DEV_EnableTrayLocalNotification = 0x86af1b8;
     public const long DEV_VoiceUseStreamSwitchingRCC = 0x8714178;
@@ -2223,6 +2442,7 @@ public static class FFlags
     public const long DMCTMigrateDoubleConstrainedValueIntConstrainedValueValue = 0x86e8bb0;
     public const long DMCTMigrateDragDetectorAxis = 0x86e9000;
     public const long DMCTMigrateFacialAnimationStreamingServiceState = 0x86e8eb0;
+    public const long DMCTMigrateFire = 0x86e8c70;
     public const long DMCTMigrateFloorWire = 0x86e8b20;
     public const long DMCTMigrateFolder = 0x86e8ad8;
     public const long DMCTMigrateGuiBase2dAbsolutePosition = 0x86e8e98;
@@ -2265,6 +2485,7 @@ public static class FFlags
     public const long DMCTMigrateTextButton = 0x86e8e08;
     public const long DMCTMigrateTextChatService = 0x86e8a48;
     public const long DMCTMigrateTextLabel = 0x86e8c88;
+    public const long DMCTMigrateTool = 0x86e89a0;
     public const long DMCTMigrateTriangleMeshPart = 0x86e8cd0;
     public const long DMCTMigrateTriangleMeshPartAero = 0x86e8d00;
     public const long DMCTMigrateTriangleMeshPartPhysicsData = 0x86e8ef8;
@@ -2280,6 +2501,7 @@ public static class FFlags
     public const long DMCTSendChannelHeader = 0x86b0ab0;
     public const long DMCTSerializeOpaqueContentAsOpaque = 0x86bf2b0;
     public const long DMCTSessionCostSummaryHundredthsPercent = 0x86eec58;
+    public const long DMCTTeardown = 0x86eece8;
     public const long DMCTTeardownDetailTelemetryHundredthsPercent = 0x86eebf8;
     public const long DMCTTeardownFpsMinWindowSeconds = 0x86eec70;
     public const long DMCTTeardownFpsTelemetry = 0x86eeb68;
@@ -2340,9 +2562,11 @@ public static class FFlags
     public const long DPJProgressHaltReportThrottleHP = 0x8706770;
     public const long DPJProgressHaltThresholdMs = 0x8706718;
     public const long DPJThreadStackSizeKiB = 0x8701c50;
+    public const long DRSConfigString = 0x8744050;
     public const long DRSMaxFramebufferAreaPercent = 0x86f0618;
     public const long DRSMaxFramebufferKilopixels = 0x8744090;
     public const long DRSMegapixelFramebufferCap = 0x86f0690;
+    public const long DXVideoMemory = 0x86de178;
     public const long DarwinMemoryLimitPercentageEstimate1GB = 0x86df3f0;
     public const long DarwinMemoryLimitPercentageEstimate256MB = 0x86df318;
     public const long DarwinMemoryLimitPercentageEstimate2GB = 0x86df3d8;
@@ -2364,6 +2588,7 @@ public static class FFlags
     public const long DataModelChangeTrackingBlocklistedDataCenterIDs = 0x8724b60;
     public const long DataModelDrainDiagnostics2 = 0x86ee010;
     public const long DataModelJobMaxStackSizeBytes = 0x86fbd68;
+    public const long DataModelJobs = 0x86fbd28;
     public const long DataModelPatchAnalytics = 0x86b87e0;
     public const long DataModelPatchConfig = 0x86b8740;
     public const long DataModelPatchConfigCollection = 0x86b8700;
@@ -2393,6 +2618,7 @@ public static class FFlags
     public const long DataModelRecordingDMChangeTrackerBufferSizeExponent = 0x86b0c30;
     public const long DataModelStarterModule = 0x8713688;
     public const long DataModelTeardownViaParticipants = 0x86edf38;
+    public const long DataPingTrace2 = 0x86d7608;
     public const long DataPingTraceRbxTransportBreakdown = 0x8702888;
     public const long DataPingTraceReportThrottle = 0x8702198;
     public const long DataPingTraceReportThrottleIngest = 0x8702140;
@@ -2403,9 +2629,12 @@ public static class FFlags
     public const long DataSenderMaxBandwidthBpsMultiplier = 0x8703e10;
     public const long DataSenderMaxJoinBandwidthBps = 0x8703dc8;
     public const long DataSenderMaxJoinBandwidthBpsMultiplier = 0x8703e28;
+    public const long DataSenderRate = 0x8703df8;
+    public const long DataStore = 0x86fa618;
     public const long DataStore2NewVersionHeader = 0x86fadb8;
     public const long DataStore429MinReponseTimeMSec = 0x86fada0;
     public const long DataStoreAnalyticsReportEveryNSeconds = 0x86fab30;
+    public const long DataStoreBudget = 0x86fab20;
     public const long DataStoreBudgetOnCloseBase = 0x86fab78;
     public const long DataStoreCacheBehaviorTelemetry = 0x86b31b8;
     public const long DataStoreCacheLimit = 0x86fad88;
@@ -2519,6 +2748,7 @@ public static class FFlags
     public const long DebugAdornsDisabled = 0x86f0970;
     public const long DebugAllowHttpInNetworkedDMs = 0x86af1d0;
     public const long DebugAllowLocalRccKicks = 0x8704c88;
+    public const long DebugAllowNier = 0x86e9c70;
     public const long DebugAllowOutdatedHSRDataInStudio = 0x86bf710;
     public const long DebugAllowRakNetPortBindFailForRomarkTest = 0x8704ad8;
     public const long DebugAllowlistLoggingChannels = 0x874e968;
@@ -2644,6 +2874,7 @@ public static class FFlags
     public const long DebugBuiltInPluginModalsNotBlocking = 0x86e81c8;
     public const long DebugBypassClipEvaluatorRetargeting = 0x86b9b38;
     public const long DebugBypassTeamTestSignatureVerification = 0x870eef8;
+    public const long DebugCLI154960 = 0x86d23b0;
     public const long DebugCLI52064ReceiveUS = 0x87042d0;
     public const long DebugCLI52064TransmitUS = 0x8704270;
     public const long DebugCLientPacketLimitingLabels = 0x8706ab0;
@@ -2746,6 +2977,7 @@ public static class FFlags
     public const long DebugDisableCollectionImmediateDispatch = 0x86eb460;
     public const long DebugDisableCompressionInConnectionInternalSend = 0x86d7c88;
     public const long DebugDisableCompressionInRbxTransportOnly = 0x86f4828;
+    public const long DebugDisableDRS = 0x8708660;
     public const long DebugDisableEmitterOcclusionCulling = 0x86f1050;
     public const long DebugDisableEngineNetConfigInvalidAccessCrash = 0x87054d0;
     public const long DebugDisableExpandedTerrainGrid = 0x86edcf8;
@@ -2787,6 +3019,7 @@ public static class FFlags
     public const long DebugDisableVoxelGridPaletteCompression = 0x870e2f8;
     public const long DebugDisableVoxelGridSendFragmentToClient = 0x870e088;
     public const long DebugDisableWebmAlphaSupport = 0x86ceb20;
+    public const long DebugDisplayFPS = 0x86d16d0;
     public const long DebugDisplayMicroProfilerAutoCapture = 0x86d16a0;
     public const long DebugDisplaySizeStats = 0x86d1658;
     public const long DebugDisplayUnthemedInstances = 0x86c06f8;
@@ -2806,6 +3039,7 @@ public static class FFlags
     public const long DebugDrawControllerPartSensorExtents = 0x86b0638;
     public const long DebugDrawControllerPartSensorFloor = 0x86b0590;
     public const long DebugDrawControllerSensorDataFindLadder = 0x86b0530;
+    public const long DebugDrawEnable = 0x86fbae8;
     public const long DebugDrawFlatMidPhase = 0x86ed8f8;
     public const long DebugDrawFlatMidPhaseTerrain = 0x86ed8e0;
     public const long DebugDrawLoDExtents = 0x86edd58;
@@ -2957,6 +3191,7 @@ public static class FFlags
     public const long DebugGameServerHeaderBypass = 0x86e1fb8;
     public const long DebugGcTraceReferences = 0x86c0c50;
     public const long DebugGenerationServiceBlockLoadFromRbxm = 0x870cad0;
+    public const long DebugGetStyled = 0x86d0118;
     public const long DebugGlobalHttpServiceShutdown = 0x86f8300;
     public const long DebugGlobalUserBlockingEmptyCache = 0x870c7e8;
     public const long DebugGlobalUserBlockingSkipFetch = 0x870c800;
@@ -2965,6 +3200,7 @@ public static class FFlags
     public const long DebugGpuProfilingMemBoundCoherentAccessPass = 0x86f34f8;
     public const long DebugGpuProfilingMemBoundRandomAccessPass = 0x86f34b0;
     public const long DebugGpuProfilingWorkScalePercent = 0x86f34c8;
+    public const long DebugGraphics = 0x86d9098;
     public const long DebugGraphicsBufferD3D11Crash = 0x86d9748;
     public const long DebugGraphicsD3D11DisableDriverThreading = 0x86d9548;
     public const long DebugGraphicsDisableDirect3D11 = 0x86d9660;
@@ -3011,6 +3247,7 @@ public static class FFlags
     public const long DebugHttpRequestSecondaryImpl = 0x86e20d8;
     public const long DebugHttpServiceDisableDomainReporting = 0x86b2a58;
     public const long DebugHttpSyncCallsForStatsReporting = 0x86e2350;
+    public const long DebugHttpTrace = 0x86e20c8;
     public const long DebugHumanoidNewPhysicsEnabled = 0x86bc4b8;
     public const long DebugHumanoidRendering = 0x86f7398;
     public const long DebugHumanoidUseMeshCollisionFidelity = 0x86ba090;
@@ -3042,6 +3279,7 @@ public static class FFlags
     public const long DebugLargeReplicatorValidate = 0x86be4b0;
     public const long DebugLaunchTimeByCountryPlaceSpecific = 0x8703518;
     public const long DebugLaunchTimeByCountryPlaceSpecificAddPlatform = 0x8703470;
+    public const long DebugLayoutNode = 0x86d1390;
     public const long DebugLibMpTestFunctionsEnabled = 0x86df7f8;
     public const long DebugLightGridShowChunks = 0x86f3e88;
     public const long DebugLightgridCPUForceSync = 0x86f3e70;
@@ -3155,6 +3393,7 @@ public static class FFlags
     public const long DebugOCEvalFastTest = 0x86f19c0;
     public const long DebugOTACorruptBackupPatch = 0x86b83c0;
     public const long DebugOTASkipPopulatingLegacyContentTable = 0x86b82e8;
+    public const long DebugOccupancy = 0x86f3df0;
     public const long DebugOmitContentProviderFailureLoggingForTest = 0x86b3528;
     public const long DebugOnScreenKeyboardForceMoveWindow = 0x86af010;
     public const long DebugOnlyEmitMPScopesForRenderPipelineApolloTest = 0x86ea608;
@@ -3173,6 +3412,7 @@ public static class FFlags
     public const long DebugPathPrefetchDisableTTLHorizonGate = 0x8700d10;
     public const long DebugPathToRccJobsLuaScripts = 0x8728828;
     public const long DebugPauseVoxelizer = 0x86f3dd8;
+    public const long DebugPerfMode = 0x86de858;
     public const long DebugPerfSupportForCodegenEnabled = 0x86c0fc0;
     public const long DebugPerformanceControlAutoRunMemoryReclamationTestV2 = 0x86c8790;
     public const long DebugPerformanceControlDataV2EventRateEventDigest = 0x86c94c0;
@@ -3219,6 +3459,7 @@ public static class FFlags
     public const long DebugPublishAssetsInBatches = 0x86ee3d0;
     public const long DebugPublishAssetsInBatchesCount = 0x86ee3a0;
     public const long DebugQuadTreeLogging2 = 0x86d0868;
+    public const long DebugRCCPackage = 0x86f89f0;
     public const long DebugRREligibilityDeviceBlocklist = 0x86d2ac8;
     public const long DebugRRForceEligible = 0x86d2768;
     public const long DebugRUScaleOverridePercent = 0x86cfba8;
@@ -3357,6 +3598,7 @@ public static class FFlags
     public const long DebugSTTDumpEncodedSpeechToFile = 0x87203a0;
     public const long DebugSTTEncodedSpeechDirectory = 0x8757fd0;
     public const long DebugSTTResultsDirectory = 0x8757ff0;
+    public const long DebugSafeChat = 0x86e9600;
     public const long DebugSafetyPreciseScreenshotMemoryPressureLevelOverride = 0x86c1800;
     public const long DebugSafetyScreenshotFreeMemoryOverrideMb = 0x86c1e38;
     public const long DebugScopedUserPresenceMetricsEnabled2 = 0x86ebaf0;
@@ -3501,6 +3743,7 @@ public static class FFlags
     public const long DebugSkipRenderingOnDummyDevice = 0x86f0988;
     public const long DebugSkipStratusDiscovery = 0x86d2948;
     public const long DebugSkipStratusOffer = 0x86d1cd8;
+    public const long DebugSkyGray = 0x86f2f10;
     public const long DebugSlimAllowUploadOnRenderingPlayground = 0x86ea470;
     public const long DebugSlimDumpPSetJsonToFile = 0x86fc4e8;
     public const long DebugSlimEnableOnRenderingPlayground = 0x86fc698;
@@ -3711,9 +3954,11 @@ public static class FFlags
     public const long DefaultAvatarDeathType = 0x8726c30;
     public const long DefaultCPercentTenths = 0x86e0060;
     public const long DefaultCollisionPrecisionRegressionBugFix = 0x86aff18;
+    public const long DefaultDepth = 0x86e0030;
     public const long DefaultEtcEffortHundredth = 0x871d0e0;
     public const long DefaultHeadFallbackEventThrottleHundrethsPercent = 0x86fa418;
     public const long DefaultInitialSendPriority = 0x86f4698;
+    public const long DefaultJitterN = 0x871ce20;
     public const long DefaultMediaPickerProtocol = 0x8712ed8;
     public const long DefaultMeshCacheSizeMB = 0x8708630;
     public const long DefaultModeratedAvatarBodyImageAssetId = 0x87260d0;
@@ -3799,6 +4044,7 @@ public static class FFlags
     public const long DeprecateTimedOptionPurchases = 0x86b52d8;
     public const long DeprecateVectorInNS1 = 0x86bedf8;
     public const long DeprecatedStringSizeLimit = 0x86e92f8;
+    public const long DepthLimit = 0x8701b30;
     public const long DesignFoundationsCore = 0x8712e80;
     public const long DesignFoundationsService = 0x8712410;
     public const long DesignFoundationsWin32 = 0x8712ea8;
@@ -3843,8 +4089,10 @@ public static class FFlags
     public const long DeviceBenchmarkSkippedEventThrottleHundredthsPct = 0x87135b8;
     public const long DeviceBlockExpirySeconds = 0x86f8f68;
     public const long DeviceDisplayHandler = 0x86d9068;
+    public const long DeviceLost = 0x86f7008;
     public const long DeviceLostCounterEnabled = 0x86f13c8;
     public const long DeviceMotionAnalyticsThrottleHundrethsPercent = 0x86f7850;
+    public const long DeviceRecovery = 0x86d9088;
     public const long DeviceRecoveryAttemptsBeforeFallback = 0x86f1410;
     public const long DeviceRecoveryConfig = 0x87441a8;
     public const long DeviceRecoveryDemotionFrames = 0x86f13f8;
@@ -3871,6 +4119,8 @@ public static class FFlags
     public const long DimScreenExperimentShortTimeoutSeconds = 0x8710138;
     public const long DimScreenExperimentTimeoutSeconds = 0x8710120;
     public const long DimScreenLayerName = 0x8752018;
+    public const long DimScreenParam = 0x8751ff8;
+    public const long DiqLimitMax = 0x8701890;
     public const long DiqLimitMilliseconds = 0x87018a8;
     public const long DiqLimitPermyriad = 0x8701830;
     public const long DirectionalAttenuationMaxPoints = 0x86ff280;
@@ -3904,6 +4154,7 @@ public static class FFlags
     public const long DisableCustomAudioDeviceModuleLegacyTelemetry = 0x86e45c0;
     public const long DisableDEPRECATEDReportCounterLegacyTelemetryMetrics = 0x86e43c8;
     public const long DisableDEPRECATED_ContextActionServiceLegacyTelemetryMetrics = 0x86e4818;
+    public const long DisableDPIScale = 0x8708678;
     public const long DisableDataStoreServiceMetricsLegacyTelemetryMetrics = 0x86e3e10;
     public const long DisableDebuggerAnalyticsLegacyTelemetry = 0x86e4080;
     public const long DisableDebuggerManagerLegacyTelemetry = 0x86e3d80;
@@ -4062,6 +4313,7 @@ public static class FFlags
     public const long DisableWebStreamClientInStudioScripts = 0x86f81f8;
     public const long DisableXboxMainLegacyTelemetry = 0x86e48a8;
     public const long DisableXboxPlatformLegacyTelemetry = 0x86e49e0;
+    public const long DisabledAsserts = 0x8750d60;
     public const long DisallowCircularPackages = 0x86f8a80;
     public const long DisconnectInfluxHundredthsPercentage = 0x87037c8;
     public const long DisconnectOnISRSendThrowReportSecs = 0x8706900;
@@ -4079,6 +4331,7 @@ public static class FFlags
     public const long DisplayAdMajorityCriteriaEnabled2 = 0x86b1238;
     public const long DisplaySizeLargeStartsAtMM = 0x86cfc50;
     public const long DisplaySizeMediumStartsAtMM = 0x86cfc68;
+    public const long DisplayWakeLock = 0x86eb2d0;
     public const long DisplayWakeLockGuard = 0x86d9040;
     public const long DistanceFilterCenterFrequency = 0x86feb58;
     public const long DistanceFilterHighShelfAttenuationDb = 0x86feb10;
@@ -4088,11 +4341,13 @@ public static class FFlags
     public const long DistanceMetricP1 = 0x86f7288;
     public const long DistanceWeightTuneInMixedPriorityHundredths = 0x87056b0;
     public const long DistanceWeightTuneInNewAlgosHundredths = 0x86bebb8;
+    public const long DlcVersion = 0x8704948;
     public const long DoNotDoubleCountTouchPacketsReceived = 0x87015a8;
     public const long DoNotInitializeLuaAppIfAlreadyInitialized = 0x86b68f0;
     public const long DoNotResumeTooHardHundredthsPercentage = 0x86c0920;
     public const long DoNotResumeTooHardSendTrace = 0x86c0938;
     public const long DoRetargetingPoseBuffering5 = 0x86b9b68;
+    public const long DoVIPTeleport = 0x86eedb8;
     public const long DomainAllowListAdditionalPaymentsExceptions = 0x8752400;
     public const long DomainAllowListChecker = 0x870fa70;
     public const long DomainAllowListCheckerErrorEventThrottleHundredthsPercent = 0x870fa40;
@@ -4112,7 +4367,9 @@ public static class FFlags
     public const long DownloadEpisodeTimerFreqeuncyInMs = 0x86df588;
     public const long DracoMeshToFileMeshBulkCopy = 0x86cf5a0;
     public const long DragDetectorDragAnalyticsThrottleHundredthsPercent = 0x8700770;
+    public const long DragDetectorLog = 0x8700760;
     public const long DragDetectorSendTouchEventToIndicatorRefactor = 0x8700788;
+    public const long DragProfile = 0x86f7018;
     public const long DraggerMaxMovePercent = 0x86b10d8;
     public const long DraggerMaxMoveSteps = 0x86b10f0;
     public const long DrawProjectionUVUniquenessTolerancePermyriad = 0x86eb288;
@@ -4126,6 +4383,7 @@ public static class FFlags
     public const long DurationLoggerTimestamps = 0x86d19e0;
     public const long DurationLoggerV2StatMaxAndroidSplashMs = 0x86d18e0;
     public const long DurationLoggerV2StatMaxDurationMs = 0x86d18f8;
+    public const long DynFloodChecker = 0x86ebde8;
     public const long DynIpBlacklisBackoffTickSeconds = 0x87049a8;
     public const long DynIpBlacklistBackoffEnabled = 0x87049c0;
     public const long DynamicFastVariableReloader = 0x86b3010;
@@ -4186,6 +4444,8 @@ public static class FFlags
     public const long ESGamePerfMonitorDelayBeforeFirstReportInSeconds = 0x87047a8;
     public const long ESGamePerfMonitorHundredthsPercentage = 0x8704790;
     public const long ESGamePerfMonitorReportTimerInSeconds = 0x8704778;
+    public const long EXPCHAT826_RCC = 0x86f9248;
+    public const long EXPCHAT878 = 0x86d0088;
     public const long EagerTrackingReportMissingMRDPerMyriad = 0x87032e8;
     public const long EagerTrackingReportStopOnMissingMRDPerMyriad = 0x8703300;
     public const long EarlyPopulateUserInfoInCreatePlayer = 0x86f8fb0;
@@ -4252,6 +4512,8 @@ public static class FFlags
     public const long EdpGameLeavePromptsHandlerEnabled = 0x86aeb80;
     public const long EdpGameLeavePromptsPassPinShortcutAvailable = 0x86aeb98;
     public const long ElevatedPhysicsFPSReportThresholdTenths = 0x86ed910;
+    public const long EmaHalfLife = 0x86dfb58;
+    public const long EmaSampleRate = 0x86dfbb8;
     public const long EmergencyDeleteOfExperimentDummyFile = 0x870f7e8;
     public const long EmitFinishInitLuaMilestonesUnconditionally = 0x870f848;
     public const long EmitSSSnapSizeTelemetry = 0x86c1998;
@@ -4323,6 +4585,7 @@ public static class FFlags
     public const long EnableBuildLastLocationType = 0x86e9db0;
     public const long EnableCDVisPropertyPreview = 0x86ed970;
     public const long EnableCEVLogsToEventIngest = 0x870fe00;
+    public const long EnableCLoD = 0x8710240;
     public const long EnableCVSUrlForOtaPatchPercentage = 0x86b3d70;
     public const long EnableCacheDirSizeTelemetry = 0x870f978;
     public const long EnableCacheDirSizeTelemetryHundredthPercent = 0x870f818;
@@ -4331,6 +4594,7 @@ public static class FFlags
     public const long EnableCaptureModeDontCaptureChatWindow = 0x86b0e70;
     public const long EnableCaptureModeNonTextGuiSelection = 0x86b0e40;
     public const long EnableCaptureUploadForSupportTicket = 0x86d0c90;
+    public const long EnableCdnRetry = 0x86d8d18;
     public const long EnableChatAbuseReportTimestamp = 0x870d858;
     public const long EnableChatButtonClickedThrottlePermyriad = 0x870d010;
     public const long EnableChatButtonShownThrottlePermyriad = 0x870d040;
@@ -4442,6 +4706,7 @@ public static class FFlags
     public const long EnableFilePickerTelemetry = 0x870c298;
     public const long EnableFilePickerWindows = 0x870c268;
     public const long EnableFindFirstDescendant2 = 0x86bef70;
+    public const long EnableFlipbook = 0x86e8660;
     public const long EnableFmodRVideoOpusCodec = 0x86ce880;
     public const long EnableFmodRVideoOpusMp4Container = 0x86ce8b0;
     public const long EnableFmodRVideoOpusOggContainer = 0x86ce898;
@@ -4465,6 +4730,7 @@ public static class FFlags
     public const long EnableGetFriendsInUniverse = 0x86f9f70;
     public const long EnableGlobalChat3pSummary2 = 0x870cef0;
     public const long EnableGlobalChatAbuseReportEnrichment = 0x870d870;
+    public const long EnableGuiDevEnv = 0x86e8168;
     public const long EnableHandheldRUInStudioEmulator = 0x86cfc38;
     public const long EnableHandheldTouchInStudioEmulator = 0x86f78b0;
     public const long EnableHomePageLoadFlowEsThrottle = 0x86d1868;
@@ -4513,6 +4779,7 @@ public static class FFlags
     public const long EnableMLService2 = 0x86b65a0;
     public const long EnableMacOSHardwareDecode3 = 0x86ce9d0;
     public const long EnableMacVP9HardwareDecode4 = 0x86ce9e8;
+    public const long EnableManualVad = 0x86fef40;
     public const long EnableMarketplacePurchaseGcsChallengePassthrough = 0x86b4ff0;
     public const long EnableMarketplaceServiceProductInfoCacheGenerationGuard = 0x86b4d68;
     public const long EnableMaterialGenerator = 0x86e8060;
@@ -4635,6 +4902,7 @@ public static class FFlags
     public const long EnableRobloxCommerce2 = 0x86b5208;
     public const long EnableRobuxTransferNoFreeTransfersRemainingUpsell = 0x86b4f80;
     public const long EnableRobuxTransferReceiverSignal = 0x86b4e18;
+    public const long EnableRot = 0x86f9548;
     public const long EnableSeamlessForceOTAUpdate2 = 0x86b68c0;
     public const long EnableSecureTeleport5 = 0x86fe0d0;
     public const long EnableSegmentMeshAsync = 0x870ca10;
@@ -4714,11 +4982,14 @@ public static class FFlags
     public const long EnableUniverseChatChannelMonitor3 = 0x870d888;
     public const long EnableUploadTelemetry = 0x86d0db0;
     public const long EnableUserPresenceTokenRcc = 0x86ebb20;
+    public const long EnableUserType3 = 0x86c0530;
     public const long EnableV2MetricFilter = 0x86d1910;
+    public const long EnableV2POCStat = 0x87072f8;
     public const long EnableVTRiskAssessment = 0x86b5aa8;
     public const long EnableValidateEngineContextCrash = 0x870dd48;
     public const long EnableValidateEngineContextLiveTrace = 0x870dd18;
     public const long EnableVerboseFailedUrl = 0x86b3c58;
+    public const long EnableVesta2 = 0x870e6c0;
     public const long EnableVideoApiStudio = 0x86d1ed0;
     public const long EnableVideoGenService = 0x870c8f8;
     public const long EnableVideoPlaybackOnServer = 0x86fb280;
@@ -4793,6 +5064,7 @@ public static class FFlags
     public const long EphemeralCounterReadDenyListsWithoutCopy = 0x86e0548;
     public const long EphemeralStatsInfluxReportingPriorityHundredthsPercent = 0x86de5f8;
     public const long EphemeralStatsInfluxReportingThrottleHundredthsPercent = 0x86de610;
+    public const long Error = 0x870bf08;
     public const long ErrorEventCreateHumanoidModelThrottleHundrethsPercent = 0x86fa2b0;
     public const long ErrorUploadToBacktraceBaseUrl = 0x8741a10;
     public const long ErrorUploadToBacktraceLuaAppToken = 0x8741a30;
@@ -4801,6 +5073,7 @@ public static class FFlags
     public const long EstimatedGmaSafeVideoMemoryMB = 0x86b1c70;
     public const long EstimatedMemoryPerRegionBytes = 0x8706208;
     public const long EstimatedSafeVideoMemoryMB = 0x86b2110;
+    public const long EventBroadcast = 0x86b2fa0;
     public const long EventHangInProgressThrottling = 0x8712d90;
     public const long EventHangRecoveredThrottling = 0x8712dd8;
     public const long EventIngestInstrumentThrottleHundrethsPercent = 0x86e06a8;
@@ -4964,9 +5237,12 @@ public static class FFlags
     public const long FCSkeletonIgnoreUnusedPartsMode3 = 0x86bc930;
     public const long FCStudsPerTileBoxMappedDecal = 0x86f3ef8;
     public const long FCStudsPerTileFromFMD = 0x86f3f40;
+    public const long FIX_CLI200314 = 0x86b95b0;
+    public const long FMOD = 0x86d9fb8;
     public const long FMODPlaybackChannelSupportsSampleAccurateVolumeChanges3 = 0x871cdd8;
     public const long FMODPlaybackChannelSynchronousTeardown = 0x871cda8;
     public const long FMODSoundChannels = 0x86d9cf0;
+    public const long FRM = 0x86f6fa8;
     public const long FRMAddStudioQLGatesForClouds = 0x8708918;
     public const long FRMConstantFrameTimeTargetMs = 0x8708c78;
     public const long FRMConstantFrameTimeTargetMsStatic = 0x8708c90;
@@ -5001,6 +5277,7 @@ public static class FFlags
     public const long FRMParticleTargetMinLerp = 0x87089a8;
     public const long FRMRecomputeDistanceFrameDelay = 0x8708ae0;
     public const long FRMReportQualityLevelFrameTimeState = 0x87086d8;
+    public const long FRMSlimLodBias2 = 0x87086f0;
     public const long FRMSlimLodBiasDrawCallThreshold = 0x8708960;
     public const long FRMSlimLodBiasRecoveryPercent = 0x8708900;
     public const long FRMSlimLodBiasTriangleThreshold = 0x87088e8;
@@ -5031,9 +5308,11 @@ public static class FFlags
     public const long FaceAnimatorThreadingTrace = 0x86bde68;
     public const long FaceAnimatorTrace = 0x86bde78;
     public const long FaceChatDebugTrace = 0x86b9730;
+    public const long FaceControls = 0x86baf60;
     public const long FaceControlsRegisterServiceProvider = 0x86baed0;
     public const long FaceControlsStaticFacialPose = 0x86baf18;
     public const long FaceTrackingEnableAndroidArm32 = 0x86bb6f0;
+    public const long FaceTrackingLod = 0x86baaa0;
     public const long FaceTrackingYieldAfterInference = 0x86bb708;
     public const long FacialAgeEstimationFlowTelemetryThrottle = 0x86d1ae8;
     public const long FacialAgeEstimationProtocol = 0x8712450;
@@ -5108,6 +5387,7 @@ public static class FFlags
     public const long FileCacheRemoveInvalidFiles = 0x86d65c8;
     public const long FileCacheReserveSize = 0x86d6610;
     public const long FileCacheStatsReloadIntervalSeconds = 0x86d65b0;
+    public const long FileCulling = 0x86deae8;
     public const long FileCullingNonThrowingDirectoryIncrement = 0x86deaf8;
     public const long FileManagerServiceClientSettingsFolder = 0x86b2ec8;
     public const long FileManagerServiceUtf8Paths = 0x86b2ee0;
@@ -5122,6 +5402,7 @@ public static class FFlags
     public const long FileMeshDataSkinMorphHardening = 0x86bf848;
     public const long FileMeshDataTransformHardening = 0x86cf320;
     public const long FileMeshDataValidatorLogChannel = 0x86cf4e0;
+    public const long FilePickerCore = 0x870c2b0;
     public const long FillFromJointsMappingDropIdentity = 0x86cf878;
     public const long FilterAndTranslateChatMessage = 0x86e9120;
     public const long FilterAndTranslateServerPartitionId = 0x86d0290;
@@ -5145,6 +5426,7 @@ public static class FFlags
     public const long FirstPartyInterstitialAdLaunchPointsThrottleHundredthsPercent = 0x870f9f0;
     public const long FirstPartyInterstitialAdMaxAgeSeconds = 0x86b17b0;
     public const long FirstPartyInterstitialAdPrerollHarmonyExperimentArmDebug = 0x8725920;
+    public const long FirstValidPort = 0x86d7a20;
     public const long FixAccelerationTime = 0x86b03e0;
     public const long FixAccessoryRigidConstraintInCloudEdit = 0x86e9c28;
     public const long FixAccoutrementWeldLC = 0x86e9b68;
@@ -5159,8 +5441,13 @@ public static class FFlags
     public const long FixAutomaticReverbDryPassthrough = 0x86ffce8;
     public const long FixBTIDStateTelemetry = 0x870fd18;
     public const long FixBWMetricThrottleCheck = 0x8705810;
+    public const long FixBentElbows = 0x86bded0;
     public const long FixBillboardTextLayoutAfterZeroSize = 0x86b8998;
     public const long FixBundleOwnershipAfterPurchaseInStudio = 0x86b4890;
+    public const long FixCLI125315 = 0x86f0b80;
+    public const long FixCLI241477 = 0x86eea08;
+    public const long FixCLI241703 = 0x870e4e0;
+    public const long FixCLI243883 = 0x86f3760;
     public const long FixCSGObjExportOffcenterMesh = 0x86f3730;
     public const long FixCSGUVInFastCluster = 0x86f38a0;
     public const long FixCapsuleCollisionSurfaceNormal = 0x86e3148;
@@ -5203,6 +5490,7 @@ public static class FFlags
     public const long FixIpV6SubnetContainsLoopBound = 0x8715558;
     public const long FixJoinLeavePartyDevAPILog = 0x86ef560;
     public const long FixJoinMismatchReport = 0x8702f80;
+    public const long FixKTXDoS = 0x86f3a20;
     public const long FixKTXKeyValueRecordBounds = 0x86f3a08;
     public const long FixKTXMipCountBounds = 0x86f39d8;
     public const long FixLightingOnDecalUVRotation = 0x86f21f8;
@@ -5245,6 +5533,7 @@ public static class FFlags
     public const long FixRetargetingMissingLimbs = 0x86bdeb8;
     public const long FixRobuxBalanceNotUpdating = 0x86b9000;
     public const long FixRootScaleWithoutRetargeting = 0x86b98d8;
+    public const long FixRvsScale = 0x86cf020;
     public const long FixSAuthHumanoidChaining = 0x86b9f58;
     public const long FixSDFRowOffsetOverflow = 0x86c2c80;
     public const long FixSandboxReparentFromRequiredModule = 0x86bfd38;
@@ -5280,6 +5569,7 @@ public static class FFlags
     public const long FixTexturePreloadIndex = 0x86f1e80;
     public const long FixToolUnequippedOnCharacterReparent = 0x86e9af0;
     public const long FixTransparentHumanoidOverlay = 0x86f3f28;
+    public const long FixUAFinROT = 0x870ec28;
     public const long FixUIDragDetectorVirtualCursorDragOnSelectedObjects2 = 0x86d01c0;
     public const long FixUIPaddingWithUIScale = 0x86d1360;
     public const long FixUninitializedStatsForRbxTransport = 0x8701fa8;
@@ -5296,6 +5586,7 @@ public static class FFlags
     public const long FixedRateInputPollIntervalUs = 0x870ff58;
     public const long FixedUpdateInput = 0x870f608;
     public const long FixedUpdateInputCollapseGamepadEdges = 0x870ff40;
+    public const long FlagCache = 0x86fe1f0;
     public const long FlagCacheExpiryMinutes = 0x86fe200;
     public const long FlagCacheWriteCompressionLevel = 0x86fe230;
     public const long FlagCacheWriteSignatureCheck = 0x86fe290;
@@ -5444,6 +5735,7 @@ public static class FFlags
     public const long FlagRolloutTestStaticString9 = 0x873f690;
     public const long FlagRolloutVariantControlRatio = 0x86fe180;
     public const long FlagRolloutVariantDistributionRatio = 0x86e5340;
+    public const long FlatMidPhase = 0x86e3310;
     public const long FlatMidPhaseRaycast2 = 0x86b73b0;
     public const long FlatMidPhaseSAPMinCount = 0x86e3358;
     public const long FlatMidPhaseSAPThreshold = 0x86e3328;
@@ -5499,6 +5791,7 @@ public static class FFlags
     public const long FmodVorbisBackportUpstreamFixes = 0x86da3b0;
     public const long FmodWebAndroidDspBufferSize = 0x86d9d88;
     public const long FmodWebAndroidOverrideDspBufferSize = 0x86d9d70;
+    public const long FolderIconTint2 = 0x86e9090;
     public const long FontAtlasMipsAndRefactor2 = 0x86f3618;
     public const long FontProviderSyncLoadLocalFamilyJson = 0x86b8b38;
     public const long FontProviderTimings = 0x86b8af8;
@@ -5506,6 +5799,8 @@ public static class FFlags
     public const long FontProvider_FaceLoadSucceeded_HundredthsPercent = 0x86b8ae0;
     public const long FontProvider_FamilyLoadFailed_HundredthsPercent = 0x86b8b20;
     public const long FontProvider_FamilyLoadSucceeded_HundredthsPercent = 0x86b8b08;
+    public const long FontSizePadding = 0x86c29d8;
+    public const long FontSubsystem = 0x86c2c70;
     public const long FontSubsystemEvictionMaxFrameDeltaMs = 0x86b8a50;
     public const long FontSubsystemEvictionThresholdMs = 0x86b8a38;
     public const long ForceCleanupSystraySettings = 0x86aec70;
@@ -5519,6 +5814,7 @@ public static class FFlags
     public const long ForceFlushLogTelemetryOnShutdown = 0x86fba38;
     public const long ForceInstallBinaryControlChannels = 0x8712648;
     public const long ForceLocalPatchConfigVersionValue = 0x86b8780;
+    public const long ForceNewPaBlob2 = 0x86d8510;
     public const long ForceNoDPRTesting = 0x86cfc08;
     public const long ForceOffMSAAForQuestVR = 0x8708888;
     public const long ForceOffShadowForQuestVR = 0x8708870;
@@ -5628,10 +5924,12 @@ public static class FFlags
     public const long GDKCredentialsProtocol = 0x86aee80;
     public const long GDKDoNotCountOtherGDKErrorsAsInferredCrashes = 0x86aeed8;
     public const long GDKResourcesManager = 0x86aef38;
+    public const long GDKRobuxUpsell = 0x86aece8;
     public const long GDKSessionManager = 0x86aef60;
     public const long GImageDdsDecodeEnabled = 0x86e2fb8;
     public const long GImageFlipVerticalInPlace = 0x86e2fa0;
     public const long GImagePngHeaderReadFreesOnError = 0x86e3030;
+    public const long GImageSafeFree = 0x86e2fd0;
     public const long GImageTryFpngDecoderFirst = 0x86e3060;
     public const long GImageUseFpngEncoder = 0x86e3078;
     public const long GImageUseWuffsPngDecoder4 = 0x86e30a8;
@@ -5643,11 +5941,13 @@ public static class FFlags
     public const long GameBasicSettingsFramerateCap5 = 0x86e9f78;
     public const long GameClientTeleportInsightsCounterThrottleHundredthsPercentage = 0x8720260;
     public const long GameDownloaderServiceEnabled = 0x8710eb8;
+    public const long GameExplorer = 0x86f7108;
     public const long GameJoinFailureThrottleHundredthsPercent = 0x8702cb0;
     public const long GameJoinFlowTelemetryThrottle = 0x86d1b78;
     public const long GameJoinLoadTime = 0x8703578;
     public const long GameJoinPlaySessionShadowTelemetry = 0x87033c8;
     public const long GameJoinStatusConsideredError = 0x8751cd8;
+    public const long GameJoinUtil = 0x870f030;
     public const long GameLaunchLinkURL = 0x874e5a0;
     public const long GameMenuFlowTelemetryThrottle = 0x86d1b60;
     public const long GameNetCompressionLodByteBudgetThresholdPct = 0x87055c0;
@@ -5707,6 +6007,7 @@ public static class FFlags
     public const long GamepadMinAnalogChangeHundredths = 0x86f7a78;
     public const long GamepadScrollPagesPerSecondThousandths = 0x86d05e8;
     public const long GamepadSelectionRespectsInteractable = 0x86f7ba8;
+    public const long GamepadService = 0x86f7b80;
     public const long GameplayNetInterpolationDistanceCorrectionSampleMillionth = 0x86b6c40;
     public const long GameplayPopOverlay2 = 0x86b22c0;
     public const long GarbageCollectionVersionReducedRadiusStatHundreths = 0x8704f10;
@@ -5806,6 +6107,8 @@ public static class FFlags
     public const long GetUsersPriceLevelsThrottleMaxCallsPerMinute = 0x86b4948;
     public const long GetWaveformAsyncChannelCap = 0x86da600;
     public const long GetWaveformAsyncSnapshotAsset = 0x86ff180;
+    public const long GfxClusters = 0x86f7318;
+    public const long GfxClustersFull = 0x86f6f88;
     public const long GfxPartInvalidationBudgetMs = 0x86f31d0;
     public const long GizmoRaycastHitAdornment = 0x86b0f88;
     public const long GjkBulkTileThreshold = 0x86d85e8;
@@ -5821,10 +6124,12 @@ public static class FFlags
     public const long GltfExportRetryFetchFailures = 0x87093d8;
     public const long GlyphProviderCreation = 0x86b8b78;
     public const long GlyphProviderCreationModernLogVersion = 0x86b8b68;
+    public const long GlyphRenderer = 0x86f37f0;
     public const long GmaEligibiltyResponse = 0x86b1698;
     public const long GmaSdkBackgroundInstallCommandEventThrottleHundredthsPercent = 0x86b19c0;
     public const long GmaSdkBackgroundInstallIxpLayerName = 0x874cbe0;
     public const long GmaSdkBackgroundInstallIxpParam = 0x874cc00;
+    public const long GongService = 0x86f6c50;
     public const long GongServiceEnabled = 0x86f6c20;
     public const long GongServiceWaitPeriodSeconds = 0x86f6c38;
     public const long GoogleAnalyticsAccountPropertyIDLuaShell = 0x8725bc0;
@@ -5837,6 +6142,7 @@ public static class FFlags
     public const long GpuVoxelCompression = 0x86f3af0;
     public const long GrantTokenCarriage3 = 0x86e16f0;
     public const long GranularProcessPacketsMemScope = 0x87028e8;
+    public const long Graphics = 0x86d94e8;
     public const long GraphicsClampInstanceDataInShaderGLESAllowList = 0x8758be0;
     public const long GraphicsClampInstanceDataSizeInShaderGLESBytes = 0x8722ef0;
     public const long GraphicsD3D11D3D12CapabilityTelemetry = 0x86d9510;
@@ -5938,6 +6244,7 @@ public static class FFlags
     public const long GrassLengthCustomization_FRMDensityScaling_LowerBound = 0x86f3b68;
     public const long GrassLengthCustomization_FRMDensityScaling_UpperBound = 0x86f3b20;
     public const long GrassMovementReducedMotionFactor = 0x86f3b38;
+    public const long GridAsync = 0x870e268;
     public const long GridNewEnableVJM = 0x870e280;
     public const long GridOldWriteBoxInPlace = 0x870e2c8;
     public const long GridSerializationIntegrityCheck = 0x86eea20;
@@ -5969,6 +6276,7 @@ public static class FFlags
     public const long GuiTextAutoSizeYDefaultLayoutUIScaleFix = 0x86d1730;
     public const long GuiTextCopyFontFaceOncePerLayout = 0x86d0320;
     public const long GuidRegistryMemScopeEnabled = 0x86be600;
+    public const long H3Connection = 0x86ca3f0;
     public const long HACDConcavityMillionth = 0x86e01b0;
     public const long HACDMaximumQuickhullReprocessAttempts = 0x86e0048;
     public const long HACDNormalizationDistanceMillionth = 0x86e0108;
@@ -5977,6 +6285,7 @@ public static class FFlags
     public const long HACDPreprocessNaiveMultiplierTenth = 0x86e0138;
     public const long HACDQuantizationDistanceMillionth = 0x86e0180;
     public const long HACDSpatialGridSizeTenths = 0x86e0150;
+    public const long HRJLFix = 0x86bbb48;
     public const long HSRClusterSymmetryDistancePercent = 0x86bca58;
     public const long HSRDecodeValidateIndices = 0x86bf780;
     public const long HSRGenerateOnCloudEditServer = 0x86bc7e0;
@@ -5985,18 +6294,21 @@ public static class FFlags
     public const long HSRGenerationTelemetryHundredthsPercentageSentEventIngest = 0x86bc858;
     public const long HSRGenerationTelemetryHundredthsPercentageSentPoint = 0x86bc840;
     public const long HSRHideFaceBasedOnVerticesCount = 0x86bca70;
+    public const long HSRLogChannel = 0x86bf728;
     public const long HSRMismatchTelemetryHundredthsPercentage = 0x86bc828;
     public const long HSRPublishAwaitGeneration = 0x86ba310;
     public const long HSRPublishBestEffortSkipSec = 0x86ba2f8;
     public const long HSRPublishRetries = 0x86ba368;
     public const long HSRSupport20kMesh = 0x86bf738;
     public const long HSRVersionAnalyticsHundredthPercent = 0x86bf768;
+    public const long HTTP2CLI246021 = 0x86e2510;
     public const long HandleAdornmentCollidingRefactor = 0x86e9d28;
     public const long HandleAdornmentDoubleSided = 0x86e9d40;
     public const long HandleAltEnterFullscreenManually = 0x86d94f8;
     public const long HandleCloneModifiedProperties = 0x86befd0;
     public const long HandleRBXASCookieInCookieProtocol = 0x86e2450;
     public const long HandlesClearPressStateOnHide = 0x86ec2d8;
+    public const long HangDetection = 0x870bf80;
     public const long HangDetectionForceCrash = 0x86dfe80;
     public const long HangDetectionInferredThrottleHundredthsPercent = 0x86dfec8;
     public const long HangDetectionInferredTimeoutStartMs = 0x86dfee0;
@@ -6005,6 +6317,7 @@ public static class FFlags
     public const long HangDetectionJobV2TimeoutMs = 0x86dfe40;
     public const long HangDetectionReport = 0x86dfe68;
     public const long HangDetectionThrottleHundredthsPercent = 0x86dfe98;
+    public const long HangMonitor = 0x8722a20;
     public const long HangMonitorCrashApplicationTimeoutMS = 0x8712e40;
     public const long HangMonitorNoCheckpoints = 0x871ce48;
     public const long HangMonitorReportHangTimeoutMS = 0x871ce78;
@@ -6015,6 +6328,8 @@ public static class FFlags
     public const long HapticEffectGetWaveformKeys = 0x86f7cf0;
     public const long HapticMixerMaxNumOfEffects = 0x86f7eb8;
     public const long HardAssertInEngineContextDestructor = 0x86be438;
+    public const long HardenKTXLoader = 0x86f39c0;
+    public const long HardwareMouse = 0x86f6fe8;
     public const long HarmonyComputeBusinessHighBaseValue = 0x86c8ba0;
     public const long HarmonyComputeBusinessLowBaseValue = 0x86c8c00;
     public const long HarmonyComputeBusinessMediumBaseValue = 0x86c8c18;
@@ -6069,6 +6384,7 @@ public static class FFlags
     public const long HeatmapNormalizationDiscardPercent = 0x86f77a8;
     public const long HeatmapPercentileNormalization = 0x86f77c0;
     public const long HeatmapQueryService = 0x86f7770;
+    public const long HeatmapService = 0x86f6b80;
     public const long HeatmapServiceApiHeatmapSourceName = 0x874d360;
     public const long HeatmapServiceApiPriority = 0x86f6c08;
     public const long HeatmapServiceApiTimeoutMilliseconds = 0x86f6bd8;
@@ -6090,6 +6406,7 @@ public static class FFlags
     public const long HistoricalHeatmapChunkFactor = 0x86f7790;
     public const long HitchRateFrameTimeTargetChangeMinimumCaptureMilliseconds = 0x86c8718;
     public const long HitchRateHundredthPercentageSendPoint = 0x86c93b0;
+    public const long HitchRateLog = 0x86c93f8;
     public const long HitchRateWindowMaximumDurationMilliseconds = 0x86c8700;
     public const long HitchWindowMinFrameCount = 0x86c93c8;
     public const long HomePYMKPrefetchProfileFrameThumbnail = 0x8720a60;
@@ -6101,8 +6418,10 @@ public static class FFlags
     public const long HomepageInteractiveNativeCallback = 0x870f8a8;
     public const long HonorClientPurchaseIdempotencyKey = 0x86b45d0;
     public const long Http2StatsHundredthsPercent = 0x86b2d48;
+    public const long Http3CdnReqs3 = 0x86e2480;
     public const long Http3ConnMaxAgeSec = 0x86e25b8;
     public const long Http3ConnectionRaceLostLimit = 0x86e24f8;
+    public const long Http3FtsReqs3 = 0x86e2528;
     public const long Http3FtsReqsAndroid32 = 0x86e2540;
     public const long HttpAcceptAssetQualityTempStoreS3Url = 0x86e1f28;
     public const long HttpAnalyticsMaxHistory = 0x86ef858;
@@ -6116,7 +6435,10 @@ public static class FFlags
     public const long HttpBatchApi_maxReqs = 0x86b24c0;
     public const long HttpBatchApi_maxWaitMs = 0x86b24d8;
     public const long HttpBatchApi_minWaitMs = 0x86b24f0;
+    public const long HttpBatchLimit = 0x86b2508;
+    public const long HttpBlacklist = 0x874de30;
     public const long HttpBlockCloudClientForwardedForHeader = 0x86e17f8;
+    public const long HttpCache = 0x86e1a28;
     public const long HttpCacheAssetIdRefetchList = 0x8740430;
     public const long HttpCacheAsyncWriterMaxPendingSize = 0x86e21e8;
     public const long HttpCacheCheckVersion = 0x86e18d0;
@@ -6136,6 +6458,7 @@ public static class FFlags
     public const long HttpCacheRedirectsTimeoutMs = 0x86e2218;
     public const long HttpCacheRefreshHundredthsPercent = 0x86e1888;
     public const long HttpCacheRetryCount = 0x86e1dd8;
+    public const long HttpCacheTrace = 0x86e1a38;
     public const long HttpCacheV2CounterHundredthsPercent = 0x86b2ca0;
     public const long HttpCaptureLuauApiTraceparent = 0x86e2000;
     public const long HttpChatThrottleHundredthsPercentage = 0x86e2320;
@@ -6184,6 +6507,7 @@ public static class FFlags
     public const long HttpJobSigFallbackHundredthsPercent = 0x86b2dd8;
     public const long HttpLinearRetryStartingInterval = 0x86e2828;
     public const long HttpMaxRedirects = 0x86e2080;
+    public const long HttpMaxRetries = 0x86e2758;
     public const long HttpMaxRetryAfterSec = 0x86e2700;
     public const long HttpMinimumIndividualResponseTimeoutMs = 0x86e20b0;
     public const long HttpNetworkChangedThrottle = 0x86b2e08;
@@ -6263,6 +6587,7 @@ public static class FFlags
     public const long HttpSendMatchmakingContext = 0x86e1df0;
     public const long HttpSendStatsEveryXSeconds = 0x86e22a8;
     public const long HttpServerDrainHandlersOnRemove = 0x86e2678;
+    public const long HttpService = 0x86f80f8;
     public const long HttpServiceAggregateBandwidthMetricsIntervalSecs = 0x86f8348;
     public const long HttpServiceAggregateBandwidthReportThrottleHundredthsPercentage = 0x86f8360;
     public const long HttpServiceBandwidthReportThrottleHundredthsPercentage = 0x86f8330;
@@ -6324,6 +6649,10 @@ public static class FFlags
     public const long HttpStreamingStatsReportingPerMillion = 0x86b2dc0;
     public const long HttpTagRequestsWithThreadEngineContext = 0x86e2108;
     public const long HttpThrottlingQualifyingResponseThrottle = 0x86b2c18;
+    public const long HttpTrace = 0x86e19a8;
+    public const long HttpTraceError = 0x86e1998;
+    public const long HttpTraceLight = 0x86e1978;
+    public const long HttpTraceNew = 0x86e19b8;
     public const long HttpUncompressedSize = 0x86e1680;
     public const long HttpUncompressedSizeAP = 0x86e1708;
     public const long HttpUncompressedSizeCommon = 0x86e16d8;
@@ -6374,6 +6703,7 @@ public static class FFlags
     public const long HungScriptReporterThreadSafe = 0x86c1698;
     public const long HysteresisThresholdMS = 0x8705b30;
     public const long IAMOpenFromProperties2 = 0x86fb480;
+    public const long IASDeadzone = 0x86fb6d0;
     public const long IASFuzzySinkingHundredths = 0x86fb588;
     public const long IASKeepEndedTouchForFrame = 0x86fb6b8;
     public const long IASMotionGamepadTiltFromForward = 0x86fb8c8;
@@ -6407,6 +6737,7 @@ public static class FFlags
     public const long ISRIncomingOutgoingProps = 0x8702188;
     public const long ISRInputPingStatsTelemetryThrottleHundredthsPercent = 0x86f48d0;
     public const long ISRInstanceBlockTimeoutWorldSteps = 0x871eba8;
+    public const long ISRMTUAdjust = 0x8707470;
     public const long ISRMaintainObjectState5 = 0x8720718;
     public const long ISRMaxInstancesPerPacketDeserializeSanityCheck = 0x8720850;
     public const long ISRMinPlayerVelocityPriorityComponentHundredth = 0x8707518;
@@ -6428,6 +6759,7 @@ public static class FFlags
     public const long ISRSchemaReduceRedundantCode = 0x87054b8;
     public const long ISRSenderMaxBandwidthBps = 0x8703f70;
     public const long ISRSenderMaxBandwidthBpsMultiplier = 0x8703f40;
+    public const long ISRSenderRate = 0x8703f58;
     public const long ISRSkipRedundantTimestampSend = 0x86f4870;
     public const long ISRStallBoostSmoothingHundredths = 0x86f4b70;
     public const long ISRStallLongDivergenceThreshold = 0x86f4b88;
@@ -6469,12 +6801,16 @@ public static class FFlags
     public const long IXPPartyLandingPage = 0x874c780;
     public const long IXPPartyPartyLobbyPage = 0x874c860;
     public const long IXPPartyPartySheet = 0x874c760;
+    public const long IXPPartyPush = 0x874c800;
     public const long IXPPartySchedule = 0x874c7c0;
+    public const long IXPPartyToast = 0x874c7e0;
     public const long IXPPerformanceControlBTIDExposureLayerName = 0x874c420;
     public const long IXPPerformanceControlEligibleHardwareParam = 0x8755848;
     public const long IXPPerformanceControlExposureLayerName = 0x874c400;
     public const long IXPPerformanceControlLayerName = 0x874c3a0;
+    public const long IXPProjectId = 0x86f4190;
     public const long IXPRequestTimeoutMilliseconds = 0x86f41a8;
+    public const long IXPService = 0x86eaec8;
     public const long IXPSplitPaneExperimentSetup = 0x86f40a0;
     public const long IXPSplitPaneLayerName = 0x874cb40;
     public const long IXPSplitPaneLowMemoryExperimentSetup = 0x86f40b8;
@@ -6525,6 +6861,7 @@ public static class FFlags
     public const long ImageTranslationContentVariantTypeProduction = 0x874b198;
     public const long ImageUsageContext = 0x86f2300;
     public const long ImageUseAssetRequest = 0x86f2540;
+    public const long ImmHandler = 0x86b9190;
     public const long ImmersiveAdAspectRatioMismatchEventThrottleHundrethsPercent = 0x86b2138;
     public const long ImmersiveAdBackendRequestRateLimitEventThrottleHundrethsPercent = 0x86b1d78;
     public const long ImmersiveAdClickCTAEventThrottleHundredthsPercent = 0x86b1df0;
@@ -6580,6 +6917,7 @@ public static class FFlags
     public const long ImprovedCharacterEventsDefaultOn = 0x86fa048;
     public const long ImprovedCharacterEventsR15 = 0x86fa078;
     public const long ImprovedCharacterEventsR6 = 0x86fa060;
+    public const long ImprovedCursors = 0x86f7e90;
     public const long ImprovedProximityPromptCheatDetection = 0x86ea800;
     public const long ImsvChannelCount = 0x86eaef0;
     public const long ImsvCustomChannelCountPerGameServer = 0x86eaed8;
@@ -6596,9 +6934,11 @@ public static class FFlags
     public const long InProgressPublishUsePublishableNotObject = 0x86ee268;
     public const long IncludePowerSaverMode = 0x86de9b8;
     public const long IncludeThermalStatusTimes = 0x86def50;
+    public const long IncomingDataLog = 0x86b7550;
     public const long IncorrectlyPausedReplicationHundredthsPercentage = 0x87031b0;
     public const long IncorrectlyPausedReplicationSendEveryXSeconds = 0x87031c8;
     public const long IndexBufferAlignment = 0x86f1710;
+    public const long InferredCrash = 0x86de3b0;
     public const long InferredCrashBacktraceReportLog = 0x870fda8;
     public const long InferredCrashReportBacktraceToken = 0x8752460;
     public const long InferredCrashReportBacktraceTokenSync = 0x8752480;
@@ -6611,10 +6951,12 @@ public static class FFlags
     public const long InferredOOMUsedMemHundredthsPercent = 0x86de538;
     public const long InferredOOMVersion = 0x86de508;
     public const long InfiniteRadiusStreamJobStatsHundredthsPercentage = 0x8700f18;
+    public const long InfluxDbLog = 0x86de788;
     public const long InfluxPointReporterShutdownTimeoutMs = 0x86e5510;
     public const long InfluxReportRCCStatsHundredthsPercentage = 0x8704a20;
     public const long InfluxReportingPackageAnalyticsHundrethsPercent = 0x86b2740;
     public const long InfluxTattletaleReportCommunitySiftOutputPermyriad = 0x86e9478;
+    public const long InfluxTrace = 0x86de778;
     public const long InfluxUniversalIDList = 0x873ee80;
     public const long InitCwndLimitMultiplier = 0x872f600;
     public const long InitCwndRecommendedMultiplier = 0x872f5e8;
@@ -6641,6 +6983,7 @@ public static class FFlags
     public const long InputLatencyTelemetryPlaceAllowlist = 0x8752990;
     public const long InputLatencyTelemetryThrottleHundredthsPercent = 0x870ffe8;
     public const long InputPipelineEnabled = 0x871d150;
+    public const long InputRecorder = 0x86b0958;
     public const long InputRecorderBatchOutputPath = 0x8724b20;
     public const long InputRecorderBufferSizeBytes = 0x86b09b0;
     public const long InputRecorderPreserveUserId = 0x86b0980;
@@ -6663,6 +7006,7 @@ public static class FFlags
     public const long InputSinkTextBoxSinking = 0x86cfff8;
     public const long InputSinkThreePhaseRolloutProperty = 0x86edd28;
     public const long InputSinkUIDragDetectorOverride = 0x86d0160;
+    public const long InputTrace = 0x871d198;
     public const long InputTraceEnabled = 0x871d180;
     public const long InsertServiceReplaceUnsafeBlockingLoadInstance = 0x86efa48;
     public const long InsertServiceValidateInstancePermissionsReportHundredths = 0x86ef948;
@@ -6680,6 +7024,7 @@ public static class FFlags
     public const long InstanceObjectManagerUEIntervalSeconds = 0x8705990;
     public const long InstanceObjectManagerUEThrottleHP = 0x87059a8;
     public const long InstancePasteHooksComponent = 0x86b29c8;
+    public const long InstancePool = 0x86bee58;
     public const long InstanceReconnectTeleportFailedThrottleHundredthPercent = 0x86ef418;
     public const long InstanceReflectionLimitWarningLimit = 0x86c0770;
     public const long InstanceRegistryServiceGetIdentity = 0x86eb938;
@@ -6773,8 +7118,10 @@ public static class FFlags
     public const long ItalicGlyphShearAtBaseline = 0x86f4d78;
     public const long ItemSenderApiExMaxSizeKB = 0x8701b78;
     public const long IterationsPerStreamingAudioYield = 0x86da630;
+    public const long IxpController = 0x86f41c0;
     public const long IxpFlagLinkedExperimentRegister = 0x8720b38;
     public const long IxpFlagLinkedRegisterSharedCacheJsonHelper = 0x8720b48;
+    public const long IxpLayers = 0x870f480;
     public const long IxpNewLayersForRegistration = 0x87520d8;
     public const long IxpParsingWarning = 0x870c208;
     public const long IxpStorageManager = 0x86f42a8;
@@ -6785,6 +7132,7 @@ public static class FFlags
     public const long JoinAdEndTelemetry = 0x86f9158;
     public const long JoinAdTimeoutSeconds = 0x8703c90;
     public const long JoinAllInfluxHundredthsPercentage = 0x8703798;
+    public const long JoinApiClient = 0x86fe0e8;
     public const long JoinBandwidthMetricsThrottleEventIngest = 0x8705780;
     public const long JoinBandwidthMetricsThrottlePoints = 0x8705750;
     public const long JoinBlobInvalidateCountThresholdPercent = 0x87070e8;
@@ -6793,6 +7141,7 @@ public static class FFlags
     public const long JoinDataCompressionLevel = 0x8704eb0;
     public const long JoinDataItemEstimatedCompressionRatioHundreths = 0x87070d0;
     public const long JoinDataItemV2ReserveInstanceInfos = 0x8706888;
+    public const long JoinDataRxStats = 0x8702b20;
     public const long JoinGameFailureInfluxHundredthsPercentage = 0x870ef58;
     public const long JoinInfluxHundredthsPercentage = 0x87037b0;
     public const long JoinInfoBufferDataTotalLimit = 0x87039f0;
@@ -6808,24 +7157,31 @@ public static class FFlags
     public const long JoinInstanceTypeBreakdown = 0x8702ac8;
     public const long JoinInstanceTypeBreakdownJsonSizeLimit = 0x8702ad8;
     public const long JoinLimitWin32x64 = 0x86aefa0;
+    public const long JoinMemoryOpt = 0x8703c18;
     public const long JoinPropertyBandwidthMetricsThrottleEventIngest = 0x8705858;
     public const long JoinPropertyBandwidthMetricsThrottlePoints = 0x8705870;
     public const long JoinSendExtraItemCount = 0x86f7238;
     public const long JoinTicketAPIsecurityToken = 0x86f8ef0;
     public const long JoinTicketV2TimestampToleranceSec = 0x8707220;
+    public const long JoinTimeLog = 0x87035a0;
     public const long JointInstanceLifetime = 0x86f7068;
     public const long JointIrregularityOptimization = 0x87071a8;
+    public const long JointLifetime = 0x86f7378;
     public const long JointStepParallelBatchSize = 0x86b77e8;
     public const long JsonParserMaxDepth = 0x870be10;
     public const long JsonParserUsesDepthLimit = 0x870be28;
+    public const long JsonRpc = 0x870b718;
     public const long JsonRpcSafeTeardown = 0x870b700;
+    public const long JsonRpcVerbose = 0x870b728;
     public const long JsonSerializationCheckIntegerRange = 0x870c080;
     public const long JsonSerializationEmplaceOptional = 0x870c098;
+    public const long JumpScaresP2 = 0x86f9ce0;
     public const long KFSFixOldRuntimeFilterUnion = 0x86b92b0;
     public const long KeepChildrenOverridesAfterUpdate = 0x86f8af8;
     public const long KeepJoinPauseUntilCharacter = 0x8705108;
     public const long KeepLuaAppViewOnDesktopGameJoin = 0x86b68d8;
     public const long KeepWebviewOpenOnNavigation = 0x86b90a8;
+    public const long KeyRing = 0x86e1300;
     public const long KeyRingFileErrorPointInfluxThresholdHundredths = 0x86e1410;
     public const long KeyRingFileErrorStopUsingOldSystem = 0x86e13e0;
     public const long KeyRingKeyBeingUsedVersionInfoInfluxHundredths = 0x86e1310;
@@ -6833,6 +7189,9 @@ public static class FFlags
     public const long KeyRingMissingStopUsingOldSystem = 0x86e13c8;
     public const long KeyRingParseErrorPointInfluxThresholdHundredths = 0x86e1428;
     public const long KeyRingParseErrorStopUsingOldSystem = 0x86e13f8;
+    public const long KeyRingReset = 0x86e1340;
+    public const long KeyRingRevert = 0x86e1398;
+    public const long KeyRingUpdate = 0x86e1388;
     public const long KeyboardLayoutUsage_ReportHundredthsPercent = 0x86b91b8;
     public const long KeyframeSequenceBindRootByName = 0x86bf8c0;
     public const long KeyframeSequenceUseCorePoseRules = 0x86b9268;
@@ -6841,6 +7200,7 @@ public static class FFlags
     public const long KillClientEngine3pSummary = 0x870cf68;
     public const long Ktx2ReuseZstdDecompressContext = 0x86f39a8;
     public const long L1SessionStateEngineOwned4 = 0x8713850;
+    public const long LBFGS = 0x86e3968;
     public const long LCCageDeformLimit = 0x86bf428;
     public const long LCCheckDimTolerance = 0x86bca40;
     public const long LCImportOriginSnapbackThreshold = 0x86e9be0;
@@ -6868,6 +7228,8 @@ public static class FFlags
     public const long LTAnalyticsIgnoreCoreGui = 0x86b5bf0;
     public const long LTAnalyticsMaxEntrySizeBytes = 0x86b5c08;
     public const long LTAnalyticsSendEnumsAsInt = 0x86b5bd8;
+    public const long LambdaOTABranch = 0x8726a18;
+    public const long LambdaOTACommit = 0x8726a38;
     public const long LambdaOTASkipCVSConversion = 0x86b8588;
     public const long LargeDataSenderMaxBandwidthBps = 0x87041f8;
     public const long LargeDataSenderMinBandwidthBps = 0x87041e0;
@@ -6884,6 +7246,7 @@ public static class FFlags
     public const long LargeReplicatorValidateMigrateEx2 = 0x86ec628;
     public const long LargeReplicatorValidateMigrateThrottleHundredthsPercent = 0x86ec5f8;
     public const long LastTTTokenUpdateTimeDiagnostics = 0x86c9b98;
+    public const long LatencyLogging1 = 0x8707ed8;
     public const long LatencyLoggingDumpLength = 0x8707f50;
     public const long LatencyLoggingRemoteName = 0x8707e98;
     public const long LatencyLoggingThresholdMs = 0x8707f38;
@@ -6892,6 +7255,7 @@ public static class FFlags
     public const long LayOnHandsCooldownMs = 0x87055d8;
     public const long LayeredClothingDecomposition2 = 0x86ba1f8;
     public const long LayeredClothingWrapDeformedBundleId = 0x86bca30;
+    public const long LayoutErrors = 0x86d0250;
     public const long LayoutTableLayoutImplUsesConstrainedSizeInsteadOfIntrinsicSize = 0x86d1760;
     public const long LcCacheOptDefaultEnabled4 = 0x86edac0;
     public const long LcCacheOptThreePhaseRolloutProperty4 = 0x86edad8;
@@ -6905,10 +7269,12 @@ public static class FFlags
     public const long LeanDMAssetSaveQueueMaxCount = 0x8716430;
     public const long LeanDMAssetSaveQueueMinDataSize = 0x8716460;
     public const long LeanDMEjectEmbeddedContent = 0x86cbcb0;
+    public const long LeanDMEnabled = 0x870dcd0;
     public const long LeaveExperienceEndWarmAfterGameTeardown = 0x86b6a58;
     public const long LeaveExperienceFlowTelemetryThrottle = 0x86d1a28;
     public const long LeaveExperienceLatencyTrackingEnabled = 0x86b6a40;
     public const long LegacyChatStudioWarning = 0x86e91f0;
+    public const long LegacyLock = 0x86f71c8;
     public const long LegacyMipTailGuess = 0x86f38d0;
     public const long LegacyRetargeterFrameFilterFix2 = 0x86bc218;
     public const long LegacyStyleUsed_ReportPercentHundredths = 0x86d0968;
@@ -6916,8 +7282,14 @@ public static class FFlags
     public const long LegacyTelemetryStatsActionThrottleHundredthsPercent = 0x86e54c8;
     public const long LegacyTextSubpixelPositioningMaxSize = 0x86f4d90;
     public const long LegacyTextSubpixelRendering2 = 0x86c2818;
+    public const long LibMpApiOne = 0x86df780;
+    public const long LibMpApiRcc = 0x86df750;
+    public const long LibMpApiStudio = 0x86df768;
     public const long LibMpDataSourceTelemetry = 0x86dfcc0;
+    public const long LibMpDumpBtnOne = 0x86df8e8;
     public const long LibMpDumpBtnThree = 0x86df8b8;
+    public const long LibMpDumpBtnTwo = 0x86df8d0;
+    public const long LibMpEnabledOne = 0x86df888;
     public const long LibMpExperimentalContentMode = 0x86df810;
     public const long LibMpExperimentalFileStream = 0x86df690;
     public const long LibMpExperimentalFileStreamMaxSizeMB = 0x86dfd08;
@@ -6926,6 +7298,9 @@ public static class FFlags
     public const long LibMpExperimentalMemoryStreamMaxSizeMB = 0x86dfcf0;
     public const long LibMpExperimentalStreamCompletedCaptureLimit = 0x86df7e0;
     public const long LibMpExperimentalV1Api = 0x86df6a8;
+    public const long LibMpFxLimitRst = 0x86df630;
+    public const long LibMpFxRccOne = 0x86df738;
+    public const long LibMpFxRccTwo = 0x86df648;
     public const long LibMpHtmlAssetsBaseUrl = 0x873f1c0;
     public const long LibMpHttpCountersOnlyNoScopesOne = 0x86dfe28;
     public const long LibMpRccCompleteFrames = 0x86df618;
@@ -6937,6 +7312,7 @@ public static class FFlags
     public const long LibMpTelemetryOne = 0x86dfca8;
     public const long LibMpTelemetrySamplePermyriad = 0x86dfcd8;
     public const long LibMpTelemetryTwo = 0x86dfc90;
+    public const long LibWebrtcImpl = 0x8714ca0;
     public const long LightAttenuationModeAPI = 0x86e96e8;
     public const long LightGridCPULatchBulkExecution = 0x86f3e28;
     public const long LightGridCPUMaxPreciseChunkCoordinate = 0x86f3e58;
@@ -6947,6 +7323,7 @@ public static class FFlags
     public const long LightingTechnologyUnifiedMigration = 0x8741eb0;
     public const long LightstepHTTPTransportUrlHost = 0x873f6d0;
     public const long LightstepHTTPTransportUrlPath = 0x873f6f0;
+    public const long LightstepToken = 0x873f710;
     public const long LinearDeformerMode = 0x86bf7b0;
     public const long LinearDeformerSmoothScalePct = 0x86bf798;
     public const long LinearDeformerTriWeightMode = 0x86bf7c8;
@@ -6967,6 +7344,7 @@ public static class FFlags
     public const long LiveAnimationUpdateSupport = 0x86b9980;
     public const long LivePackageUpdating2 = 0x8720c50;
     public const long LiveScriptingServerTextDocument2 = 0x8707ad8;
+    public const long LmsClient = 0x86b22d8;
     public const long LmsClientAppReportPeriodSeconds = 0x86b2300;
     public const long LmsClientMaxTargets = 0x86b2230;
     public const long LmsClientRollout2 = 0x86b22e8;
@@ -6981,6 +7359,7 @@ public static class FFlags
     public const long LoadAssetAsyncTelemetryThrottleHundredthsPercent = 0x86ec758;
     public const long LoadAssetDelayDiagHundredthsPercentage = 0x86b35d0;
     public const long LoadAssetDelayInfluxHundredthsPercentage = 0x86b35e8;
+    public const long LoadAssetSource = 0x86ef9c0;
     public const long LoadAssetTelemetryThrottleHundredthsPercent = 0x86ef930;
     public const long LoadAssetVersionTelemetryThrottleHundredthsPercent = 0x86ef9a8;
     public const long LoadAssetWithBytecodeAsyncEnabled2 = 0x86efa20;
@@ -6988,11 +7367,14 @@ public static class FFlags
     public const long LoadAssetWithBytecodeTelemetryThrottleHundredthsPercent = 0x86ef918;
     public const long LoadInterstitialAdLayerName = 0x874cc20;
     public const long LoadPlayerScriptsASAP2 = 0x86f9e88;
+    public const long LoadR15Override = 0x86fa480;
     public const long LoadSettingsZstdDictionary = 0x86fe0f8;
     public const long LoadStreamAnimationFailureTelemetryHundredthsPercentage = 0x86bb878;
     public const long LoadTestArguments = 0x8726b40;
+    public const long LoadTestName = 0x8726b20;
     public const long LoadTestParticipationPerMillionUsers = 0x86b5060;
     public const long LoadTestStartTimeUnix = 0x86b50d8;
+    public const long LoadTesting = 0x86b5138;
     public const long LoadTestingEnabled3 = 0x86b5120;
     public const long LoadTestingEnqueueBufferSecs = 0x86b5108;
     public const long LoadTestingPollRateSecs = 0x86b50a8;
@@ -7016,6 +7398,7 @@ public static class FFlags
     public const long LocServiceUseNewAutoLocSettingEndpoint = 0x86b5e58;
     public const long LocalLightCountsInCompatibilityThrottlePerTenThousand = 0x8709168;
     public const long LocalPlayerTextChatHistoryMax = 0x870d8b8;
+    public const long LocalStorage = 0x86dda38;
     public const long LocalStorageArenaOptimization = 0x86dd9f0;
     public const long LocalStorageHandler = 0x86e2860;
     public const long LocalStorageLoadNonThrowingExists = 0x86dda08;
@@ -7023,6 +7406,7 @@ public static class FFlags
     public const long LocalStorageTelemetryThrottleHundredthsPercentForEventIngest = 0x8710150;
     public const long LocalStorageTelemetryThrottleHundredthsPercentForPoints = 0x8710168;
     public const long LocalThrottlingHundredthsPercentage = 0x86b2e68;
+    public const long LocaleIdVerbose = 0x86b6170;
     public const long LocalizationAnalyticsSamplesPerMillion = 0x86b6098;
     public const long LocalizationInvalidLocaleIdSetEntryThrottleHundrethsPercentage = 0x86b5ae8;
     public const long LocalizationLocaleRefactorThrowOnInvalidLocaleIds = 0x86b5ad0;
@@ -7070,22 +7454,27 @@ public static class FFlags
     public const long LockViolationScriptCrash = 0x86c0290;
     public const long LodOscillationThresholdMS = 0x86eae98;
     public const long LodOscillationThrottle = 0x86eae80;
+    public const long LodScale0_1000 = 0x86fd718;
     public const long LogAllTeleportErrrorsPerTenThousand = 0x86eeff0;
     public const long LogChannelDefaultThrottleRatePerSecond = 0x86de320;
     public const long LogChannelThrottleOverrides = 0x873eae0;
     public const long LogChannelThrottlingEnabled2 = 0x86de248;
+    public const long LogChunkSize = 0x86de2a8;
     public const long LogClientLoadToAvatarLoad = 0x86fbc50;
     public const long LogCullMaxLogsToKeep = 0x86de2d8;
     public const long LogEnableJobSegmentSink2 = 0x86de1a0;
     public const long LogExperienceLaunchAttemptThrottleHundredthsPercentage = 0x86fdd28;
     public const long LogExperienceLaunchFailureThrottleHundredthsPercentage = 0x86fdd58;
+    public const long LogFileSyncItem = 0x86b8870;
     public const long LogGroupTeleportInfluxPerTenThousand = 0x86eee90;
     public const long LogJobSegmentDir = 0x873eac0;
+    public const long LogJoinTime = 0x8703530;
     public const long LogJourneyEventEnabled = 0x86f6d08;
     public const long LogLaunchDataDeepLinksThrottleHundredthsPercentage = 0x86fdd40;
     public const long LogManagerSharedLiveLogHandle = 0x86de278;
     public const long LogOnDMSetShuttingDown = 0x86fbdb0;
     public const long LogRecentsWidgetClickedThrottleHundredthsPercentage = 0x86fdcf8;
+    public const long LogReporter = 0x86d1ba8;
     public const long LogReporterEnableSentry = 0x86d1bb8;
     public const long LogReporterSentryDsn = 0x8730280;
     public const long LogReporterSentryMaxBytesPerLog = 0x86d1be8;
@@ -7102,6 +7491,7 @@ public static class FFlags
     public const long LogTeleportBlockedHundredthsPercentage = 0x86eef90;
     public const long LogTeleportOutOfRetryFailurePerTenThousand = 0x86eee78;
     public const long LogUploadToBacktraceToken = 0x8730260;
+    public const long LogWin32BTId = 0x86b8e90;
     public const long LoggingProtocolCore = 0x86fdcd0;
     public const long LongAvatarAssetTelemetryMinimumMilliseconds = 0x87033f8;
     public const long LongAvatarAssetTelemetryThrottleHundredthsPercent = 0x8703488;
@@ -7119,12 +7509,16 @@ public static class FFlags
     public const long LrBridgeListener = 0x8706ec8;
     public const long LrBridgeStateReportSecs = 0x8706ee0;
     public const long LrBridgeStateThrottle = 0x8706eb0;
+    public const long LrCache = 0x86bed80;
+    public const long LrCacheDelta = 0x86f4798;
     public const long LrFireForgetChannelNumMax = 0x86f4490;
     public const long LrFixDeltaCancelChain = 0x86f4a00;
     public const long LrFixDeltaCancelChainThrow = 0x86f49e8;
     public const long LrFixDeltaContinuationCancel = 0x86f44d8;
     public const long LrFixDeltaContinuationStaleState = 0x86f44c0;
     public const long LrGlobalMaxCache = 0x86f44a8;
+    public const long LrInlineDeltas = 0x86f46e0;
+    public const long LrPullSystem3 = 0x86f4550;
     public const long LrPullSystemCleanupDeletedNetAssets = 0x8702f20;
     public const long LrPullSystemCloudEdit = 0x8703840;
     public const long LrPullSystemHelperExtract = 0x8702f08;
@@ -7136,7 +7530,10 @@ public static class FFlags
     public const long LsbImproveCompatibilityReport = 0x86c0b00;
     public const long LsbOptimizationCompatibilityCode = 0x87126e0;
     public const long LsbOptimizationDetail = 0x86c0b78;
+    public const long LsbOptimizeMax = 0x86c0ae8;
+    public const long LsbOptimizeMin = 0x86c0ab8;
     public const long LsbRccOptimizationForAll = 0x86bfdc0;
+    public const long LsbValidateMin = 0x86c0b18;
     public const long LuaAnalyticsReleasePeriod = 0x86e83a8;
     public const long LuaAppDebounceThreshold = 0x86f0b38;
     public const long LuaAppDefaultPageOverride = 0x8741c10;
@@ -7172,6 +7569,7 @@ public static class FFlags
     public const long LuaAppsRemoteAllowListTemporaryExceptions = 0x8750e70;
     public const long LuaAppsUsePlayerGlobalUserId = 0x86f98e0;
     public const long LuaArgumentsHandleCompositorAtomics = 0x86bfac8;
+    public const long LuaBridge = 0x86bfb98;
     public const long LuaCharacterControllerDeprecationEnabled = 0x86fa000;
     public const long LuaCharacterControllerThrow = 0x86f9fe8;
     public const long LuaCharacterControllerUsedThrottleHundrethsPercent = 0x86f9fd0;
@@ -7179,6 +7577,8 @@ public static class FFlags
     public const long LuaErrorsInfluxSeries = 0x873f2d0;
     public const long LuaErrorsInfluxThrottling = 0x86e04d0;
     public const long LuaExplorerPackages = 0x86f8ae0;
+    public const long LuaGcBoost = 0x86c0458;
+    public const long LuaGcMaxKb = 0x86c0308;
     public const long LuaGcParallelMinMultiTasks = 0x86c0470;
     public const long LuaGcStatsCycleEphemeralCooldownSec = 0x86c03f8;
     public const long LuaGcStatsCycleEphemeralHundrethsPercentage = 0x86c03e0;
@@ -7189,11 +7589,14 @@ public static class FFlags
     public const long LuaGcStatsMinReportHeapSizeMb = 0x86c0380;
     public const long LuaGcStatsNonDefaultInfluxCooldownSec = 0x86c0320;
     public const long LuaGcStatsNonDefaultInfluxHundrethsPercentage = 0x86c03b0;
+    public const long LuaHangedScript = 0x86c1628;
     public const long LuaHomeMaxFriends = 0x86e83d8;
     public const long LuaKickIngestBasisPoint = 0x86f9b68;
     public const long LuaKickMaxMessageLength = 0x8703d80;
     public const long LuaKickMaxMetadataLength = 0x8703d98;
     public const long LuaLazyFunctionLoad = 0x86bfe38;
+    public const long LuaMemoryPool = 0x86f71e8;
+    public const long LuaOTATag = 0x8726998;
     public const long LuaShareGameModalPromptEntryCounter = 0x8741bd0;
     public const long LuaShareGameModalPromptInviteCounter = 0x8741b90;
     public const long LuaShareGameSettingsHubEntryCounter = 0x8741bb0;
@@ -7203,6 +7606,7 @@ public static class FFlags
     public const long LuaStepIntervalMsOverrideEnabled = 0x86c08c0;
     public const long LuaVMCompileSweepReuseZstdContext = 0x8704838;
     public const long LuauBoundedErrorStack = 0x872bb70;
+    public const long LuauBufferCage = 0x872bbb0;
     public const long LuauBufferCageCrashDetection = 0x86c1388;
     public const long LuauBufferCageExperienceDataModelOnly = 0x86c0668;
     public const long LuauBufferVectorLibrary = 0x872bcb0;
@@ -7210,6 +7614,7 @@ public static class FFlags
     public const long LuauBytecodeLoadbSkip = 0x872d040;
     public const long LuauBytecodeLongJumpParse = 0x872d020;
     public const long LuauBytecodeSlotAlloc = 0x872cfa0;
+    public const long LuauCageRealloc = 0x86c1568;
     public const long LuauCageReallocRetainKiB = 0x86c1508;
     public const long LuauCageReallocRetainLivePercent = 0x86c14c0;
     public const long LuauCageReallocRetainPages = 0x86c1580;
@@ -7220,6 +7625,7 @@ public static class FFlags
     public const long LuauCodeGenMinLinearBlockPath = 0x872b9b0;
     public const long LuauCodeGenReuseSlotLimit = 0x872b9f0;
     public const long LuauCodeGenReuseUdataTagLimit = 0x872b950;
+    public const long LuauCodegen = 0x86c05f0;
     public const long LuauCodegenA64AlignTValue = 0x872bb10;
     public const long LuauCodegenAggregateStatsEventCooldownSec = 0x86c0de8;
     public const long LuauCodegenAggregateStatsEventHundredthsPercent = 0x86c0db8;
@@ -7253,6 +7659,7 @@ public static class FFlags
     public const long LuauCoverageReporterSyntax = 0x86c0a10;
     public const long LuauCyclicRequireShortCircuit = 0x872d080;
     public const long LuauDeclarationFixCrashOnBadUnicode = 0x872cb20;
+    public const long LuauDefaultCage = 0x86c0650;
     public const long LuauDefaultCageExperienceDataModelOnly = 0x86c0608;
     public const long LuauDefaultCageReleaseInDestroyVm = 0x86c0620;
     public const long LuauExperimentalIfLocalSyntax2 = 0x872cec0;
@@ -7263,10 +7670,13 @@ public static class FFlags
     public const long LuauExpressionReferencesMethod = 0x86fbfa0;
     public const long LuauFixUtf8Normalization = 0x86c1370;
     public const long LuauGcActorProgressDelaySeconds = 0x86c03c8;
+    public const long LuauGcFixpoint = 0x86bfb58;
     public const long LuauGcFixpointEnableBindables = 0x86bfc08;
     public const long LuauGcFixpointEnablePluginToolbarButton = 0x86bfbc0;
     public const long LuauGcFixpointEnableTranslatorInstance = 0x86bfba8;
     public const long LuauGcFixpointEnableWebSocketClient = 0x86bfbf0;
+    public const long LuauGcGoal = 0x86c04a0;
+    public const long LuauGcGoalCore = 0x86c04b8;
     public const long LuauGcGoalNormal = 0x870f8f0;
     public const long LuauGcGoalStartup = 0x870f8c0;
     public const long LuauGcHarmonyGoalIdealPercent = 0x86c12b0;
@@ -7279,6 +7689,7 @@ public static class FFlags
     public const long LuauGcHarmonyMemoryUpdateIntervalMs = 0x86c12e0;
     public const long LuauGcHeapShrinkFix = 0x872bbd0;
     public const long LuauGcStartupWorkingSetMb = 0x870f8d8;
+    public const long LuauGcStepMul = 0x86c02d8;
     public const long LuauGcStepSizeKb = 0x86c0368;
     public const long LuauGcTraceUdata5 = 0x872bc10;
     public const long LuauGetInstancesTrackTablePathInline = 0x86bfb10;
@@ -7290,6 +7701,7 @@ public static class FFlags
     public const long LuauJitInlineThreshold = 0x872cf80;
     public const long LuauJitInlineThresholdMaxBoost = 0x872cfe0;
     public const long LuauJitInlineTooLongFunSize = 0x872cf40;
+    public const long LuauJitInliner5 = 0x86c0638;
     public const long LuauMemoryCageAutoScaling = 0x86c1598;
     public const long LuauMemoryCageFixedSizeMiB = 0x86c1520;
     public const long LuauMemoryCageIOSSizeMiB = 0x86c1538;
@@ -7301,6 +7713,8 @@ public static class FFlags
     public const long LuauNativeExecutionEventCooldownSec = 0x86c0da0;
     public const long LuauNativeExecutionEventHundredthsPercent = 0x86c0e48;
     public const long LuauNativeExecutionTimePeriodFrameCount = 0x86c0f48;
+    public const long LuauNoInline = 0x872cae0;
+    public const long LuauNoOverflows = 0x872bd10;
     public const long LuauOptimizeStringGsub = 0x872bc70;
     public const long LuauParseErrorLimit = 0x872ce40;
     public const long LuauPerScriptExecutionTimeout = 0x86c0b90;
@@ -7322,6 +7736,7 @@ public static class FFlags
     public const long LuauSharedBufferCageCommitCountFix = 0x86c05c0;
     public const long LuauSignalTracedObjectRefForInstances3 = 0x86bfbd8;
     public const long LuauSkipDebugLocked = 0x872bc30;
+    public const long LuauSolverV2 = 0x872ca60;
     public const long LuauStartupGcSuppression = 0x870f930;
     public const long LuauTelemetryParseReturnTypeVariadicWithTypeSuffixHundrethsPercentage = 0x86c02a8;
     public const long LuauToobigErrorDetails = 0x872c1d8;
@@ -7350,12 +7765,15 @@ public static class FFlags
     public const long MLModelDeliveryFetchFixes = 0x86af200;
     public const long MLModelDeliveryServiceEventsThrottleHundredthsPercent = 0x86af1e8;
     public const long MLModelSafetyFixes = 0x86cf8a0;
+    public const long MLPostProcess = 0x870ccf8;
     public const long MLPostProcessActive = 0x86f0360;
     public const long MLPostProcessInputHeight = 0x86f0390;
     public const long MLPostProcessInputWidth = 0x86f0378;
     public const long MLPostProcessOutputHeight = 0x86f03a8;
     public const long MLPostProcessOutputWidth = 0x86f03c0;
+    public const long MLService = 0x86b6590;
     public const long MLServiceSessionFixes = 0x86b65b8;
+    public const long MMFAsync = 0x86d71d0;
     public const long MMFDecoderSharedState = 0x86d6ef0;
     public const long MMFDiscardAfterDecode = 0x86d7170;
     public const long MMFDxvaFallbackReportsSoftware = 0x86d7140;
@@ -7364,6 +7782,7 @@ public static class FFlags
     public const long MRDTablePerfImprovReportIntervalMSec = 0x8703208;
     public const long MRFNoInterfaceUEIntervalSeconds = 0x86f9380;
     public const long MRFNoInterfaceUEThrottleHP = 0x86f9398;
+    public const long MRSMessageSize = 0x86eabf0;
     public const long MRSTopicNameLength = 0x86eabd8;
     public const long MVTerrainDetilingParam = 0x86f3c40;
     public const long MVTerrainHeightMapBlendMax = 0x86f3bf8;
@@ -7371,7 +7790,9 @@ public static class FFlags
     public const long MVTerrainHeightMapBlendScale = 0x86f3ca0;
     public const long MVTerrainRotationParam = 0x86f3be0;
     public const long MacClientSupportIME9 = 0x86d00e8;
+    public const long MachineIDUtil = 0x8714f88;
     public const long MachineIdUploader = 0x86f6fb8;
+    public const long Macroprofile = 0x86ddcf0;
     public const long MainThreadProbeHangTimeoutMS = 0x8712e58;
     public const long MainThreadProbeNoCheckpoints = 0x8712e28;
     public const long MakeupTransferSharedLayerAlpha = 0x86ebd70;
@@ -7411,9 +7832,11 @@ public static class FFlags
     public const long MaxAwardPointsHttpCallsPerMinute = 0x86ea950;
     public const long MaxCHVertexCount = 0x86e0000;
     public const long MaxCachedPatches = 0x86b8710;
+    public const long MaxCageDistance = 0x86bf440;
     public const long MaxCameraMaxZoomDistance = 0x86f9fa0;
     public const long MaxCaptureContentSize = 0x86d0c18;
     public const long MaxClientSimulationRadius = 0x86f9c80;
+    public const long MaxClients = 0x8704a80;
     public const long MaxCloudAssetDimension = 0x86f2020;
     public const long MaxCloudAssetDimensionByRam = 0x874b1b8;
     public const long MaxClusterKBPerSecond = 0x8702038;
@@ -7429,6 +7852,7 @@ public static class FFlags
     public const long MaxDebugNetworkUpdateTimestamps = 0x86b7668;
     public const long MaxDeferReentrancyDepth = 0x86c0788;
     public const long MaxFrameBufferSize = 0x86b7638;
+    public const long MaxFramesToSend = 0x8705650;
     public const long MaxGlyphsPerTextLayout = 0x86b89b0;
     public const long MaxHaltedPacketBytesToReport = 0x8706788;
     public const long MaxHttpResultResponseSize = 0x86e1ee8;
@@ -7444,6 +7868,8 @@ public static class FFlags
     public const long MaxJoinDataSizeKBv2 = 0x8705bc0;
     public const long MaxLoadableAudioChannelCount = 0x86da468;
     public const long MaxLocomotionForce = 0x8710608;
+    public const long MaxLogHistory = 0x86ef798;
+    public const long MaxLoggerCount = 0x86ef8b8;
     public const long MaxLuauHeapDataPayloadSize = 0x8707040;
     public const long MaxMatchmakingAttributeValueLength = 0x86eae40;
     public const long MaxMissedWorldStepsRemembered = 0x86b6fe8;
@@ -7458,6 +7884,7 @@ public static class FFlags
     public const long MaxProcessPacketsStepsAccumulated = 0x8706a50;
     public const long MaxProcessPacketsStepsPerCyclic = 0x8706a08;
     public const long MaxProflingDataPayloadSize = 0x8707028;
+    public const long MaxReceiptSize = 0x86b49d8;
     public const long MaxReceiveToDeserializeLatencyMilliseconds = 0x87019c8;
     public const long MaxRegionExpansionTimerLimitMS = 0x8705060;
     public const long MaxRuppDeserializationFailureReportsToPoints = 0x86cb0d8;
@@ -7494,6 +7921,7 @@ public static class FFlags
     public const long MeasurementsMaxPendingTime = 0x86e0518;
     public const long MediaCodecDriver = 0x86d3640;
     public const long MegaClusterDisableAsyncAPIs = 0x86eea38;
+    public const long MegaClusterInit = 0x86f7358;
     public const long MegaClusterNetwork = 0x86f7198;
     public const long MegaClusterNetworkInit = 0x86f71b8;
     public const long MegaReplicatorConnData = 0x8703318;
@@ -7508,8 +7936,10 @@ public static class FFlags
     public const long MemCacheRetryPending = 0x86d6938;
     public const long MemoryCrashOnCategoryOverflow = 0x870bcb0;
     public const long MemoryHeapSnapshotMaxAgeMs = 0x870baf0;
+    public const long MemoryHeapWalk = 0x870bce0;
     public const long MemoryHeapWalkCooldownMs = 0x870bc68;
     public const long MemoryHeapWalkCooldownMsDuringExperienceLaunch = 0x870bc50;
+    public const long MemoryLifetime = 0x870bb08;
     public const long MemoryPageFaultsIncludePlaceId = 0x86df260;
     public const long MemoryPageFaultsIncludeUniverseId = 0x86df278;
     public const long MemoryPageFaultsReportIntervalMs = 0x86df248;
@@ -7528,6 +7958,7 @@ public static class FFlags
     public const long MemoryProfilingApsMonotonicClock = 0x86df290;
     public const long MemoryProfilingMoveTrimCounterFields = 0x86df2c0;
     public const long MemoryReclamationTestV2 = 0x86c9480;
+    public const long MemoryStore = 0x86faec0;
     public const long MemoryStoreCacheMaxSize = 0x86ead40;
     public const long MemoryStoreDistributedCounterEnabled = 0x86ead28;
     public const long MemoryStoreDistributedCounterInFlightRequestCap = 0x86eadf8;
@@ -7550,11 +7981,13 @@ public static class FFlags
     public const long MemoryStoreUpdateConflictRetryMaxElapsedMs = 0x86b28d8;
     public const long MemoryStoreUpdateConflictRetryMultiplier = 0x86b28c0;
     public const long MemoryStoresUseLocalThrottlerSeconds = 0x86eadb8;
+    public const long MemoryTargetMb = 0x86ec0b8;
     public const long MergeFakeInputEvents8 = 0x86f7bd8;
     public const long MeshCompressionLog = 0x86cf590;
     public const long MeshCompressionSampleRateHundredthsPercent = 0x86cf550;
     public const long MeshContentProviderForceCacheSize = 0x86b2830;
     public const long MeshContentProviderFutureApi2 = 0x86b27b8;
+    public const long MeshDivision = 0x86bdb50;
     public const long MeshDivisionFull = 0x86bdb38;
     public const long MeshDivisionFullExtended = 0x86bdb20;
     public const long MeshDivisionMedium = 0x86bdb08;
@@ -7562,6 +7995,7 @@ public static class FFlags
     public const long MeshGenerationAPIOverride = 0x8750ff0;
     public const long MeshGenerationAPIUseBaseEndpoint = 0x870ccc8;
     public const long MeshLODClampNegativeSkinningWeights = 0x86e1548;
+    public const long MeshLODDetails = 0x86e15a8;
     public const long MeshLODTranscode2 = 0x86b34e0;
     public const long MeshLODTranscodeDefaultFidelity = 0x8725e90;
     public const long MeshLODTranscodeDefaultFormat = 0x8725e50;
@@ -7572,6 +8006,7 @@ public static class FFlags
     public const long MeshManagerBaseExternalMeshCyclesOverride = 0x86f0198;
     public const long MeshManagerExternalMeshGcWrapCursor = 0x86f01c8;
     public const long MeshManagerFasterExternalFree = 0x86f01b0;
+    public const long MeshNLoDs = 0x86cf360;
     public const long MeshPartBoxmapRequiresReason = 0x86f0180;
     public const long MeshSimplificationLoggingHundredthPercentage = 0x86e1668;
     public const long MeshSimplificationStats = 0x86e1658;
@@ -7584,6 +8019,7 @@ public static class FFlags
     public const long MeshStreamingLODTranscodeRolloutMajorVersion = 0x8743e00;
     public const long MeshUpdateRateLimitCapacity = 0x86f9928;
     public const long MeshUpdateRateLimitDuration = 0x86f9910;
+    public const long MessageBus = 0x86b66d0;
     public const long MessageBusCrashOnInvalidJSON = 0x86b66b8;
     public const long MessagingService = 0x86eab80;
     public const long MessagingServiceAnalysisPeriodSeconds = 0x86eabc0;
@@ -7743,6 +8179,7 @@ public static class FFlags
     public const long MigrateVersionControlServiceTelemetryToV2 = 0x86e44a0;
     public const long MigrateXboxAnalyticsTelemetryToV2 = 0x86e4848;
     public const long MigrateXboxMainTelemetryToV2 = 0x86e4890;
+    public const long Mimalloc = 0x870ba68;
     public const long MinAccessorySize = 0x86bde88;
     public const long MinAudibleSoundChannels = 0x86d9e60;
     public const long MinBbrPipeCwndMultiplier = 0x872f5b8;
@@ -7755,6 +8192,7 @@ public static class FFlags
     public const long MinRttMsAggregationCountThreshold = 0x86cba98;
     public const long MinRttMsAggregationTimeThresholdInSeconds = 0x86cb2b8;
     public const long MinRttMsSampleEveryN = 0x86cb3f0;
+    public const long MinScaleSize = 0x86bdea0;
     public const long MinSizeToCacheSharedStringBytes = 0x8702688;
     public const long MinSoundCompressedStreamSizeBytes = 0x86da660;
     public const long MinSoundStreamSizeBytes = 0x86da648;
@@ -7770,6 +8208,8 @@ public static class FFlags
     public const long MininumRequiredMemoryInGB = 0x86df450;
     public const long MininumRequiredMemoryInMB = 0x86df438;
     public const long MipLodBiasPercent = 0x86f24e0;
+    public const long MipTailByteSize = 0x86f3900;
+    public const long MissingDataPing = 0x8702228;
     public const long MissingDataPingIntervalMs = 0x8702238;
     public const long MissingDataPingReportThrottleHundredthsPercent = 0x87021c8;
     public const long MissingDataPingThresholdMs = 0x87021b0;
@@ -7795,6 +8235,7 @@ public static class FFlags
     public const long ModelInsertionContentHealthTelemetry = 0x86ebcf8;
     public const long ModelInsertionContentHealthTelemetryThrottle = 0x86ebd10;
     public const long ModelInstanceFireSkinningCreatedSignal = 0x86edd88;
+    public const long ModelLod = 0x86f4348;
     public const long ModelLodBandwidthCumulateTimeMsec = 0x8701c98;
     public const long ModelLodDetailed = 0x86f1b58;
     public const long ModelPublishFailAssetIdCountLimit = 0x86e82a0;
@@ -7804,6 +8245,7 @@ public static class FFlags
     public const long ModelSkinningTransformsView = 0x8715058;
     public const long ModelSkinningTransformsViewRebuildThrottleHundredthsPercent = 0x8715068;
     public const long ModelStreamingModeCountsHundredths = 0x8705fc8;
+    public const long ModelTranscoder = 0x86fbfe8;
     public const long ModelTranscoderMergeJointNamesFix = 0x86fd5b0;
     public const long ModelTranscoderMergeValidateJointParents = 0x86fd598;
     public const long ModelTranscoderSkipJointTableForNonSkinnedVerts = 0x86fd5c8;
@@ -7825,6 +8267,7 @@ public static class FFlags
     public const long MomentsCreatePostCommentsControl = 0x86d07a8;
     public const long MomentsCreatePostPublishTracking = 0x86d0778;
     public const long MomentsPostUploadRefactor = 0x86d1788;
+    public const long MomentsService = 0x86d0768;
     public const long MomentsServiceAvatarPost2 = 0x86d07d8;
     public const long MomentsServiceAvatarPostEmoteName = 0x86d0790;
     public const long MomentsServiceFetchPostApi = 0x86d07c0;
@@ -7836,6 +8279,7 @@ public static class FFlags
     public const long MoreGranularScopesNII = 0x8706520;
     public const long MoreStrictLimitOnRelayout3 = 0x86d13d0;
     public const long MotionBufferMagnitudeCuttoffCenti = 0x86f2ec8;
+    public const long MotionBuffers3 = 0x86d93e0;
     public const long MotionBuffersDebug = 0x86f05b8;
     public const long MotionFusionBiasHalfTimeMs = 0x86fb748;
     public const long MotionFusionClockResyncThresholdMs = 0x86fb718;
@@ -7856,11 +8300,14 @@ public static class FFlags
     public const long MotionFusionStillRotationSpreadThousandths = 0x86fb778;
     public const long MotionFusionStillShakinessThousandths = 0x86fb7d8;
     public const long Motor6DDesiredAngleEpsilon = 0x86b03b0;
+    public const long MouseCommand = 0x86f7348;
     public const long MouseCommandLifetime = 0x86f72d8;
     public const long MouseEventTouchRejectionTimeoutMillis = 0x86b9128;
     public const long MouseServiceIconStackFix = 0x86f7ca8;
     public const long MoveESEIReplicatorStatsToNewFlow2 = 0x8701488;
     public const long MoveEssentialAssetFetchEarlier = 0x86b69b0;
+    public const long MovePrerender = 0x86df128;
+    public const long MovePrerenderV2 = 0x86df110;
     public const long MovingAndCallbackParallelBatchSize = 0x86b6cb8;
     public const long MpEnableFirstClassScriptScopes = 0x86df230;
     public const long MpExpireOnlyGameSpecificScopes = 0x86df1d0;
@@ -7887,6 +8334,8 @@ public static class FFlags
     public const long MultipleConnectionsPerUserInCloudEditAndTest = 0x86be960;
     public const long MultipleKinematicParentsWarning = 0x86bb5b8;
     public const long MultiplexingSupport = 0x86dec88;
+    public const long Multiview2 = 0x86d93f8;
+    public const long MutexLifetime = 0x870bfc8;
     public const long MvTpValidationRetryLimit = 0x86f2ca0;
     public const long NCNNBackendTrace = 0x86cf908;
     public const long NLSMAddBucketSampling = 0x8708028;
@@ -7896,6 +8345,7 @@ public static class FFlags
     public const long NLSMBucketDumpSamplingPercent = 0x8707f08;
     public const long NLSMBucketElapsedTimeThresholdMs = 0x8707fb0;
     public const long NLSMBucketElapsedTimeUsDumpSamplingThreshold = 0x8707ef0;
+    public const long NLSMBucketSize = 0x8707f68;
     public const long NLSMDumpNetworkSchema = 0x8703b40;
     public const long NLSMHighestLowerBoundUs = 0x8707f80;
     public const long NLSMLogNetworkThreadData = 0x8708058;
@@ -7905,6 +8355,10 @@ public static class FFlags
     public const long NLSMPeriodicallyLogMetrics = 0x8708010;
     public const long NLSMTypeCountThreshold = 0x8707fc8;
     public const long NLSMTypeElapsedTimeThresholdMs = 0x8707fe0;
+    public const long NPCDMCTVFXCache = 0x86b65d0;
+    public const long NPCQuery = 0x86b6600;
+    public const long NamedMutex = 0x871ce38;
+    public const long NativeAdsCore = 0x8712f18;
     public const long NativeAdsProtocolInitializeSdkFailureEventThrottleHundredthsPercent = 0x86b19d8;
     public const long NativeAdsProtocolLoadAdFailureEventThrottleHundredthsPercent = 0x8712f28;
     public const long NativeAdsProtocolPlatformHangDetectedEventThrottleHundredthsPercent = 0x8712ee8;
@@ -7917,6 +8371,8 @@ public static class FFlags
     public const long NativeFunctionProfilerTelemetryCooldownSec = 0x86c11e0;
     public const long NativeFunctionProfilerThrottleHundredthsPercentage = 0x86c1240;
     public const long NativePurchaseWithLocalPlayer = 0x86b49f0;
+    public const long NativeStartPage = 0x86f7118;
+    public const long Navigation = 0x86af5e8;
     public const long NavigationAgentCanClimb = 0x86af500;
     public const long NavigationAgentHeight = 0x86af628;
     public const long NavigationAgentJumpDistance = 0x86af658;
@@ -7934,6 +8390,7 @@ public static class FFlags
     public const long NavigationClimbBoundingBoxWidthByTenthOfAgentWidth = 0x86cf9b8;
     public const long NavigationDetail = 0x86af560;
     public const long NavigationFixNewHeuristic = 0x86cfa48;
+    public const long NavigationHang = 0x86af6e8;
     public const long NavigationHighComputePathTimeThresholdMsec = 0x86afa88;
     public const long NavigationImprovedWallEdgeRecog4 = 0x86af3c8;
     public const long NavigationJobMaxTimeBudgetMS = 0x86af588;
@@ -7981,6 +8438,8 @@ public static class FFlags
     public const long NetAssetExcludedTypes = 0x874efb8;
     public const long NetAssetGatherDeletedHandles = 0x86becd8;
     public const long NetAssetInlineBytesPerStep = 0x86f4418;
+    public const long NetAssetRecvMax = 0x86f4bd0;
+    public const long NetAssetSendMax = 0x86f4400;
     public const long NetAssetTypeReport = 0x86f4780;
     public const long NetAssetVerifiedTypes = 0x86bed68;
     public const long NetJdiProcessReportingIntervalSeconds = 0x8702750;
@@ -8005,12 +8464,17 @@ public static class FFlags
     public const long NetStreamTxLargerThanFlowControlByteAggregationTimeThresholdInSeconds = 0x86cb870;
     public const long NetStreamTxLargerThanFlowControlCountAggregationCountThreshold = 0x86cb780;
     public const long NetStreamTxLargerThanFlowControlCountAggregationTimeThresholdInSeconds = 0x86cb840;
+    public const long Network = 0x86d7e20;
+    public const long NetworkAudit = 0x86e16c8;
     public const long NetworkBandwidthCounterReportIntervalSec = 0x86c9a38;
     public const long NetworkBandwidthEarlyWindowSec = 0x86c9a20;
     public const long NetworkBandwidthManagerStaticAllowances = 0x8704120;
     public const long NetworkBandwidthManagerTrace = 0x8703e58;
     public const long NetworkBandwidthTelemetryHundredthPct = 0x86c9a50;
+    public const long NetworkCache = 0x86f7228;
     public const long NetworkCapBitReportPerMyriad = 0x86d7548;
+    public const long NetworkClient = 0x8704360;
+    public const long NetworkCluster = 0x8702960;
     public const long NetworkClusterItemReuseZstdContext = 0x87028a0;
     public const long NetworkClusterPacketCacheNumParallelTasks = 0x8706b70;
     public const long NetworkDataAssertData = 0x8715490;
@@ -8018,6 +8482,7 @@ public static class FFlags
     public const long NetworkDataAssertThrottle = 0x87066e8;
     public const long NetworkDataSenderHaltReportThrottleHP = 0x87067f8;
     public const long NetworkDataSenderHaltThresholdMs = 0x87067e0;
+    public const long NetworkDetailed = 0x86d7db8;
     public const long NetworkEmulationConfigPointsThrottleHundredthsPercent = 0x8707410;
     public const long NetworkEmulationUdpSocket = 0x86ca498;
     public const long NetworkEmulationUpdater = 0x87073e8;
@@ -8051,9 +8516,11 @@ public static class FFlags
     public const long NetworkInProcessLimitGameplayUserIdPer100Rcc = 0x874f030;
     public const long NetworkInstances = 0x86f7248;
     public const long NetworkItemQueueDtor = 0x87059d0;
+    public const long NetworkIxp = 0x86d7b40;
     public const long NetworkJDIImpact = 0x87026e0;
     public const long NetworkJDIReadProcessReportingThresholdMs = 0x8702340;
     public const long NetworkJobUseParallelFor = 0x8702e90;
+    public const long NetworkJoin = 0x86f7278;
     public const long NetworkJoinDetails = 0x86f7158;
     public const long NetworkJoinItemReuseZstdContext = 0x87028b8;
     public const long NetworkObjectUEIntervalSeconds = 0x87206a0;
@@ -8074,6 +8541,7 @@ public static class FFlags
     public const long NetworkProfilerChannel = 0x8715518;
     public const long NetworkQualityResponderMaxWaitTime = 0x8707e38;
     public const long NetworkQualityResponderUnit = 0x8707e50;
+    public const long NetworkReadItem = 0x86f7258;
     public const long NetworkReportContentIdLimitIntervalSeconds = 0x8702110;
     public const long NetworkReportContentIdLimitMax = 0x87020f8;
     public const long NetworkReportContentIdLimitPerMyriad = 0x87027b0;
@@ -8088,6 +8556,7 @@ public static class FFlags
     public const long NetworkSenderRetainPropertyItemsBuckets = 0x8702e18;
     public const long NetworkSenderStallTracking = 0x8706760;
     public const long NetworkSenderTouchTaskInlineClosure = 0x8702ff8;
+    public const long NetworkServer = 0x87048f0;
     public const long NetworkSharedQueue = 0x8703340;
     public const long NetworkSharedQueueCleanup = 0x87030b0;
     public const long NetworkSimulationDelayJitterCap500ms = 0x86f7fb0;
@@ -8113,6 +8582,7 @@ public static class FFlags
     public const long NetworkStreamingGCUrgentMaxMicroSecondLimit = 0x8704e38;
     public const long NetworkStreamingGCUrgentMaxMicroSecondLimitPartsModels = 0x8704e08;
     public const long NetworkSyncMemoryUsage = 0x87031e0;
+    public const long NetworkTrace = 0x86d7b90;
     public const long NetworkTraceAThrottlePoints = 0x8707e20;
     public const long NetworkTracerMaxLength = 0x86d8538;
     public const long NetworkUtilUEIntervalSeconds = 0x86f7f18;
@@ -8123,6 +8593,7 @@ public static class FFlags
     public const long NewDevConsoleMaxGraphCount = 0x86e87c8;
     public const long NewDevConsoleMaxHttpCount = 0x86e87b0;
     public const long NewDevConsoleMaxLogCount = 0x86e8798;
+    public const long NewGfxParser = 0x8707e08;
     public const long NewNetworkPhysicsLog = 0x86b74c8;
     public const long NewPDAltitudeNoForceZonePercent = 0x86bc6b0;
     public const long NewPDAltitudeWeakPushFinalDepressPercent = 0x86bc698;
@@ -8140,6 +8611,7 @@ public static class FFlags
     public const long NfwlTrackingPermyriad = 0x8704a98;
     public const long NoAvatarAutoSetupInputModelUpload = 0x86ec9c0;
     public const long NoBandwidthForUnusedChannels = 0x87068e8;
+    public const long NoOpChatAPI = 0x86f9260;
     public const long NonHLODCloudEditTerrainFullDetail = 0x8700c80;
     public const long NonOwningClientsDontDeleteSeatWeld = 0x86bde38;
     public const long NonSolidFloorPercentForceApplication = 0x86bc680;
@@ -8177,6 +8649,7 @@ public static class FFlags
     public const long NumTrackerDataToReplicatePerFrame = 0x8705590;
     public const long NumTypesToReportIntervalBandwidthMetrics = 0x8705840;
     public const long NumberOfBytesToLogForPktTracing = 0x86d7638;
+    public const long NumberOfHops = 0x8707268;
     public const long OCAdaptiveFeedbackInterval = 0x86f1a50;
     public const long OCFeedbackConvergenceFrames = 0x86f1a98;
     public const long OCFeedbackCullsPerMsHigh = 0x86f1a80;
@@ -8186,11 +8659,15 @@ public static class FFlags
     public const long OCFeedbackMinHoldFrames = 0x86f1918;
     public const long OCFeedbackThrottle = 0x86f1b10;
     public const long OCFixClipBadPoly = 0x86f1930;
+    public const long OCFixZeroSize2 = 0x86f1948;
+    public const long OCNewMT7 = 0x86f19d8;
     public const long OCNewMTFixStageSignal = 0x86f19f0;
     public const long OCNewMTStackSize = 0x86f1ab0;
     public const long OCUseDeferredFeedback4 = 0x86f1af8;
     public const long ODARefreshIntervalMs = 0x86b1430;
     public const long OOMMessageBoxSessionDisabledPercentHundredths = 0x86dee48;
+    public const long OPENXR = 0x86d97d0;
+    public const long OPENXRHaptics = 0x86d9790;
     public const long OTABackupTimerPeriod = 0x86b8228;
     public const long ObjExportAlwaysExportEmissiveStrength = 0x86f36e8;
     public const long ObjExportDoNotClampEmissiveStrength = 0x86f3718;
@@ -8233,6 +8710,7 @@ public static class FFlags
     public const long OnScreenKeyboardTextBoxFocusReleaseDelayMs = 0x86af028;
     public const long OnScreenKeyboardWindowDelegate = 0x86af060;
     public const long OnlyVisibleFramesAllowModal = 0x86d0630;
+    public const long OofOwieMyStats = 0x86ea458;
     public const long OpaqueContentMaxConcurrentUploads = 0x8722de8;
     public const long OpaqueContentProgressiveUploadIntervalSeconds = 0x8722d38;
     public const long OpaqueContentUpload = 0x8722dd8;
@@ -8261,6 +8739,7 @@ public static class FFlags
     public const long OpenTypeFeaturesWhitelist = 0x8726f60;
     public const long OpenUrlSchemeAllowlistAdditions = 0x87533f8;
     public const long OpenUrlSchemeDenylist = 0x8753418;
+    public const long OpenXrASW = 0x86d9308;
     public const long OpenXrFramebufferHeightOverride = 0x86d97e0;
     public const long OpenXrFramebufferWidthOverride = 0x86d97b8;
     public const long OpenXrUIScalingPercent = 0x86d92f0;
@@ -8284,10 +8763,14 @@ public static class FFlags
     public const long OpusSendPipelineComplexity = 0x86ff978;
     public const long OpusSendPipelineNoDiscontinuousTransmission = 0x86ff990;
     public const long OpusSendPipelineNoForwardErrorCorrection = 0x86ff960;
+    public const long Order66 = 0x86b4a38;
     public const long OriginalTechnologyOnFileLoadAttributeName = 0x8741e90;
+    public const long OsWarningNumMax = 0x86ded70;
     public const long OtaBackupPatchLoadUncompressedRbxmCache1 = 0x86b83a8;
     public const long OtaWorkerSaveChannelUrl = 0x86b84c8;
+    public const long OuterCageModulo = 0x86bf3f8;
     public const long OuterCageResOver100 = 0x86bf500;
+    public const long Output = 0x870bf28;
     public const long OverlapParamsMaxMarginCents = 0x86bfae0;
     public const long OverrideAppStorageBtid = 0x870fd48;
     public const long OverrideISRReplicatorStepBandwidthBytes = 0x8702f38;
@@ -8316,24 +8799,31 @@ public static class FFlags
     public const long PGSSolverFileDump = 0x8710cc8;
     public const long PMDCrashOnBadInput = 0x86dff10;
     public const long PMDecoderTransformNotIdentityCrash = 0x86e0278;
+    public const long PPJProgressHalt = 0x87067a0;
     public const long PPJProgressHaltReportThrottleHP = 0x8706748;
     public const long PPJProgressHaltThresholdMs = 0x8706730;
     public const long PTFAlwaysFireDpadReleaseEvent = 0x86f7ac0;
     public const long PTFScrollingFrameAncestorMatchingDirection = 0x86f7a90;
+    public const long PTREnable = 0x8700860;
     public const long PTREventThreshold = 0x87008c0;
+    public const long PTREventWindow = 0x8700878;
     public const long PTRPacketTolerance = 0x87008a8;
     public const long PacakgeServiceReportFailedRequestsRate = 0x86f8a50;
+    public const long Package = 0x86f89e0;
     public const long PackageAnalyticsHundredthsPercentage = 0x86f8c10;
     public const long PackageAnalyticsPlacePublishOptimization = 0x86f8c40;
     public const long PackageAssetsLimit = 0x86f8ab0;
     public const long PackageInplaceUpdateReportingRate = 0x86b26d8;
+    public const long PackageLink = 0x86f8b70;
     public const long PackageLinkOverrideDiffCheck = 0x86f8b58;
     public const long PackageLinkUpdateWithOverrides = 0x86f8bb0;
+    public const long PackageManager = 0x86f8ca0;
     public const long PackageMetadataSkipUnsupportedCreatorTypes = 0x86f8d28;
     public const long PackageOverrideJoinMuteTimeoutSec = 0x87029f8;
     public const long PackageOverrideOutputMessages = 0x86f8b10;
     public const long PackageOverridesEditableScripts = 0x86f8b80;
     public const long PackageOverridesRecordUnpackedContent = 0x86f8c88;
+    public const long PackagePublish = 0x8722f90;
     public const long PackageServiceCreatorApis = 0x86f8a68;
     public const long PackageServiceUpdateAsync = 0x86f89b0;
     public const long PackageUploadThrottleAllowedPackages = 0x86e8048;
@@ -8344,6 +8834,7 @@ public static class FFlags
     public const long PacketLossRatioSampleEveryN = 0x86cb480;
     public const long PacketMissingFrameWindowReportIntervalSec = 0x8701b90;
     public const long PacketProcessConfigUserIdPer100 = 0x874eff0;
+    public const long PacketsPerHop = 0x8707280;
     public const long PageMilestoneRegistry = 0x8720ac0;
     public const long PannerStereoSpreadBlend = 0x86ffee0;
     public const long PannerSupportsVolumetricAudio2 = 0x86ffdc0;
@@ -8464,6 +8955,7 @@ public static class FFlags
     public const long PathfindingNavmeshHarmonyMemoryTunable = 0x86af308;
     public const long PathfindingNavmeshHarmonyMemoryUpdateIntervalMs = 0x86af2a8;
     public const long PathfindingPartPositionExceedTileCapacityThrottleHundrethsPercentPoints = 0x86af980;
+    public const long PathfindingPerf = 0x86af298;
     public const long PathfindingRaycastLoopCapThrottleHundrethsPercentPoints = 0x86af9b0;
     public const long PathfindingRaycastMaxPath = 0x86af6a0;
     public const long PathfindingSlowRasterizeTileReportRatePerRequest = 0x86afa40;
@@ -8482,6 +8974,7 @@ public static class FFlags
     public const long PaymentsProtocol = 0x87134b0;
     public const long PaymentsProtocolImpl = 0x87134d0;
     public const long PaymentsProtocolInternal = 0x87134c0;
+    public const long PbrAllowTempId = 0x86e9a80;
     public const long PcgdkEnableGetMicrosoftCollectionsAccessToken = 0x87134e0;
     public const long PeerMonotonicClock = 0x871c698;
     public const long PendingPollingInterval = 0x8720570;
@@ -8530,10 +9023,12 @@ public static class FFlags
     public const long PerfFilterAppVersion = 0x873ee00;
     public const long PerfFilterDevice = 0x873ee60;
     public const long PerfFilterLocation = 0x873ee40;
+    public const long PerfFilterOS = 0x873ee20;
     public const long PerfFilterPlaceId = 0x873edc0;
     public const long PerfFilterPlatform = 0x873ede0;
     public const long PerfFilterReportIntervalMs = 0x86de760;
     public const long PerfFilterSummaryReportIntervalMs = 0x86dea48;
+    public const long PerfPlaytestId = 0x873eee0;
     public const long PerfRunTeamCityId = 0x873eea0;
     public const long PerformanceContorlAntiFlappingAlgo = 0x86f2050;
     public const long PerformanceControlAddSupportForOomBox = 0x86c8c88;
@@ -8703,14 +9198,17 @@ public static class FFlags
     public const long PerformanceTelemetryReportIntervalSeconds = 0x86efd98;
     public const long PerformanceTelemetrySketchK = 0x86efdc8;
     public const long PermCheckForInExpPublish = 0x8742c10;
+    public const long Permissions = 0x86d5c78;
     public const long PersistIdleTimeOnTeleport = 0x86f9578;
     public const long PersonalizedInstallerDeeplinkCompatible = 0x87132a0;
+    public const long Photo2Avatar = 0x86ba5b0;
     public const long Photo2AvatarAssetIdInput = 0x8727850;
     public const long Photo2AvatarBaseRequestsPerMinute = 0x86ba4e8;
     public const long Photo2AvatarErrorEventsThrottleHundredthsPercent = 0x86be0a0;
     public const long Photo2AvatarEventsThrottleHundredthsPercent = 0x86be0d0;
     public const long PhysicalConfigDataMigration = 0x86afe90;
     public const long PhysicalPropertiesDefaultFromString = 0x86be660;
+    public const long Physics = 0x86e02d8;
     public const long PhysicsAnalyticsHighFrequencyIntervalSec = 0x86b7dc8;
     public const long PhysicsAnalyticsIntervalSec = 0x86b7db0;
     public const long PhysicsEMAInverseSmoothingFactor = 0x86b6e30;
@@ -8732,6 +9230,7 @@ public static class FFlags
     public const long PhysicsMemoryTelemetryPointsHundredthsPercentage = 0x86b7c18;
     public const long PhysicsMeshCompression = 0x86e01e0;
     public const long PhysicsNOUCountHundredth = 0x86b7cd8;
+    public const long PhysicsNetwork = 0x8705740;
     public const long PhysicsNewSpanningTree = 0x86b7040;
     public const long PhysicsRadiusMinAreaGrowth = 0x86f8e18;
     public const long PhysicsReceiveNumParallelTasks = 0x8703198;
@@ -8754,6 +9253,7 @@ public static class FFlags
     public const long PhysicsWorldStatsHundredth = 0x86b7d08;
     public const long PinByUniqueIdApi = 0x8707a30;
     public const long PinShortcutAddToStartMenu = 0x86b8de0;
+    public const long PinShortcutCore = 0x8712ff0;
     public const long PinShortcutDeeplinkToExperienceDetailPage = 0x86b8db0;
     public const long PinShortcutEnableGetDesiredThumbnailFormat1 = 0x8712fc0;
     public const long PinShortcutEnableOnCompleteCallback = 0x86b7fe8;
@@ -8767,6 +9267,7 @@ public static class FFlags
     public const long PinnedShortcutLinkReportLocation = 0x87133c0;
     public const long PinnedShortcutLinkResolvedEventThrottleHundredthsPercent = 0x87133f0;
     public const long PioneerAppNameLocaleFallback = 0x8712c28;
+    public const long PioneerConfig = 0x8712c00;
     public const long PioneerDeeplinkAllowOverrides = 0x8753458;
     public const long PioneerDeeplinkDenyOverrides = 0x8753438;
     public const long PioneerDeeplinkEffectiveDlicUrl = 0x87131c8;
@@ -8791,6 +9292,7 @@ public static class FFlags
     public const long PlaceAssetIdsServicePublishMaximumSizePerBatchKB = 0x86f6a98;
     public const long PlaceAssetIdsServicePublishPeriodSeconds = 0x86f6ab0;
     public const long PlaceGzipEffectEvaluationEventLoggingPerMyriad = 0x86ee2b0;
+    public const long PlaceId = 0x8751a58;
     public const long PlaceLauncherFirstReconnectTimeout = 0x870f080;
     public const long PlacePackagesRelationNumRetry = 0x86f8c58;
     public const long PlacePackagesRelationRetryTimeInMS = 0x86f8c70;
@@ -8805,6 +9307,7 @@ public static class FFlags
     public const long PlatformUIScale3 = 0x86cfb90;
     public const long PlayTestInstanceTeleportSessionCheck = 0x86fdf98;
     public const long PlayTestServerTeleports = 0x86fdec0;
+    public const long Player = 0x86f7218;
     public const long PlayerApiUsageTelemetryEnabled = 0x86f94e8;
     public const long PlayerApiUsageTelemetryHundredthsPercent = 0x86f94d0;
     public const long PlayerCharacterDestroyBehaviorDefaultEnabled = 0x86ed7a8;
@@ -8829,6 +9332,7 @@ public static class FFlags
     public const long PlayerCountryRegionCodeFallbackValue = 0x8726c70;
     public const long PlayerCountryRegionCodePropertyFallback = 0x86f9650;
     public const long PlayerCountryRegionCodePropertyFallbackValue = 0x874e150;
+    public const long PlayerData = 0x86b26b0;
     public const long PlayerDataApisEnableAccess = 0x86fa190;
     public const long PlayerDataMetricsIncludeUniverseIdAndPlaceId = 0x86b26c0;
     public const long PlayerDataServiceSkipShutdownWait = 0x86fa178;
@@ -8841,6 +9345,7 @@ public static class FFlags
     public const long PlayerFeedbackPromptLog = 0x86ef4c0;
     public const long PlayerFeedbackPromptResolveRootPlaceIdEnabled = 0x86ef490;
     public const long PlayerFeedbackPromptWatchdogSeconds = 0x86ef460;
+    public const long PlayerGui = 0x86d0530;
     public const long PlayerGuiReuseInputListSnapshot = 0x86d03e0;
     public const long PlayerHostedConnection = 0x8720ca8;
     public const long PlayerHumanoidTypeAnalyticsReportPercent = 0x86f9c50;
@@ -8863,6 +9368,7 @@ public static class FFlags
     public const long PlayerPresenceClientLoadedTimeoutSeconds = 0x8703cd8;
     public const long PlayerPresencePreloadedLoading = 0x86b1160;
     public const long PlayerScriptStatusProperty = 0x86f9ea0;
+    public const long PlayerScripts = 0x86f9ee8;
     public const long PlayerScripts2IAS = 0x86f9ef8;
     public const long PlayerScriptsUseInputActionSystemAnalytics = 0x86f9e70;
     public const long PlayerScriptsUseInputActionSystemDefault = 0x86eda18;
@@ -8887,12 +9393,15 @@ public static class FFlags
     public const long PluginLoadingEnhanced = 0x86f8778;
     public const long PluginSuspendOverrideAllowedBuiltins = 0x874e0d0;
     public const long PluginTabSequentialNavigation2 = 0x86f7a00;
+    public const long PluginTesting = 0x86f8798;
     public const long PlusFixCallbackClearOnDmTeardown = 0x86b4cc0;
     public const long PointBalanceCacheInvalidateTimeMs = 0x86ea968;
+    public const long PointsMods = 0x86b66e0;
     public const long PointsServiceBatchingImplMaxDelaySeconds = 0x86ea8f0;
     public const long PointsServiceBatchingImplMinuteSeconds = 0x86ea920;
     public const long PointsServiceBatchingImplOnUpdateDelaySeconds = 0x86ea908;
     public const long PointsWriteDisabled = 0x86ea8d8;
+    public const long PolicyService = 0x86b59a8;
     public const long PolicyServiceCallbackQueueCap = 0x86b59d0;
     public const long PolicyServiceEndpointMigrationDualReadHundredthsPercentage2 = 0x86b5a00;
     public const long PolicyServiceHttpErrorHundredthsPercentage = 0x86b5a60;
@@ -8917,6 +9426,7 @@ public static class FFlags
     public const long PopLatencyService = 0x86b6680;
     public const long PopulateCodecParVideoPropsFromWebmContainer = 0x86ceb08;
     public const long PostJoinSetsStatsHundredths = 0x8700f60;
+    public const long PostUploader = 0x86d1778;
     public const long PowerTraceDisableIntervalCheck = 0x8712cf8;
     public const long PowerTraceHashThrottleRateHundredthsPercent = 0x8712c88;
     public const long PowerTraceIncludeDisplayBrightness2 = 0x8712d10;
@@ -8929,12 +9439,19 @@ public static class FFlags
     public const long PowerTraceSessionObserver = 0x870fa30;
     public const long PowerVRWhitelistHQShadersV2 = 0x8757360;
     public const long PowerVRWhitelistMSAAV2 = 0x8757380;
+    public const long PpjCapacity = 0x8706990;
+    public const long PpjEtrFill = 0x8706a38;
+    public const long PpjEtrThreshold = 0x87069c0;
+    public const long PpjLeak = 0x8706978;
+    public const long PpjPmFill = 0x87069a8;
+    public const long PpjPmThreshold = 0x87069d8;
     public const long PreEmptivelyDestroyLuaAppFor32Bit = 0x86b6ac8;
     public const long PreEmptivelyDestroyLuaAppForAll = 0x86b6ae0;
     public const long PreRegisterBuiltinFontsInFontSubsystem = 0x86b8a08;
     public const long PreRetinaBlitDiv100 = 0x86f06d8;
     public const long PreStepSimulatorSidePassByRef = 0x86bac58;
     public const long PreciseTimeJumpMsec = 0x870bdb0;
+    public const long PredictedOOM = 0x86deea8;
     public const long PredictedOOMContinueTestNoGuiServiceAccess = 0x86ded00;
     public const long PredictedOOMExitContinuePercent = 0x86dece8;
     public const long PredictedOOMMessage = 0x86ded18;
@@ -8976,6 +9493,7 @@ public static class FFlags
     public const long PreloadTextureTimeBuget = 0x86f1e68;
     public const long PreloadVerificationFailureReason = 0x86b1190;
     public const long PreloadVerificationPublicKey = 0x87251f0;
+    public const long Preloaded = 0x86b1150;
     public const long PreloadedCacheManager = 0x86b1128;
     public const long PreloadedCacheVerifier = 0x86b1118;
     public const long PreloadedRbxmSerializer = 0x86b1108;
@@ -9045,6 +9563,7 @@ public static class FFlags
     public const long PropagateOwnerActorCache = 0x86bf040;
     public const long PropertiesWidgetHideContentIds = 0x86ba3b0;
     public const long PropertyRejectionCountTelemetry = 0x8703d68;
+    public const long PropertySet = 0x86d9c20;
     public const long PropsetCreationAttempts = 0x8708fd0;
     public const long PropsetCreationPerSecond = 0x8708f60;
     public const long ProtectClientsToUpdateAccess = 0x86b9718;
@@ -9056,6 +9575,7 @@ public static class FFlags
     public const long ProximityPromptAnalyticsSampleRate = 0x86ea7e8;
     public const long ProximityPromptCollisionGroup = 0x86ea7d0;
     public const long ProximityPromptSkipShownOnlyWhenFound = 0x86ea788;
+    public const long ProximityVolume = 0x86b2098;
     public const long PublicGatewayCompressTestChannel = 0x873f7d0;
     public const long PublishPerMinuteLimitBase = 0x86eacc8;
     public const long PublishPerPlayerPerMinute = 0x86eacb0;
@@ -9066,9 +9586,15 @@ public static class FFlags
     public const long PurchaseMismatchReportRate = 0x86b4a80;
     public const long PurchasePayloadMaxBytes = 0x86b45b8;
     public const long PurchasePayloadOutcomeTelemetryThrottleHundredthsPercent = 0x86b45e8;
+    public const long PushPixels = 0x86f7058;
     public const long PwrErrorMessageTranslationKey = 0x8725980;
+    public const long QKick = 0x8701860;
+    public const long QLimit = 0x8701848;
+    public const long QML = 0x86f6ff8;
     public const long QoSCallbackWaitBlocksInPlace = 0x8712778;
     public const long QoSErrorPerMyriad = 0x8712760;
+    public const long QosCbcTimeout = 0x87127a8;
+    public const long QosMaxEvents = 0x8712748;
     public const long QosReportTimeout = 0x8712790;
     public const long QuadTreeRebuildThreshold = 0x86d0820;
     public const long QuadradicErrorPercentPerPixel2 = 0x86f1230;
@@ -9096,6 +9622,7 @@ public static class FFlags
     public const long QueuePollBackoffJitterPercent = 0x86ec1a8;
     public const long QueuePollBackoffMaxMs = 0x86ec190;
     public const long QueuePollBackoffMultiplierPercent = 0x86ec1c0;
+    public const long QueueService = 0x86ec208;
     public const long QueueServiceEnabled = 0x86ea6e0;
     public const long QueueSubscribePollBatchSize = 0x86ec218;
     public const long QueueSubscribePollEnabled = 0x86ec178;
@@ -9130,6 +9657,7 @@ public static class FFlags
     public const long QuicWriteDatagramErrAggregationTimeThresholdInSeconds = 0x86cb690;
     public const long QuicWriteStreamErrAggregationCountThreshold = 0x86cb678;
     public const long QuicWriteStreamErrAggregationTimeThresholdInSeconds = 0x86cb660;
+    public const long R15Character = 0x86fb8e0;
     public const long R15CollisionTypeField = 0x874e250;
     public const long R15DefaultCollisionType = 0x86fbab8;
     public const long R15PlusAutoSkinTransferEnabled4 = 0x86bf680;
@@ -9152,8 +9680,11 @@ public static class FFlags
     public const long RBXASSERT_CLI155121_RolloutScale = 0x86e3178;
     public const long RBXASSERT_CLI1551222 = 0x86e31a8;
     public const long RBXASSERT_CLI155122_RolloutScale = 0x86e3190;
+    public const long RBXAssert = 0x870bef8;
     public const long RBXPrefixInTagsTelemetry2 = 0x86e9860;
     public const long RBXTelemetryAttributesClearAllFields = 0x86e5610;
+    public const long RCC28699 = 0x86f92d8;
+    public const long RCCChannelName = 0x873d260;
     public const long RCCDMChangeTrackingEnablePlaceFileElide = 0x86fbb18;
     public const long RCCForcedScreenshotPlayersToTriggerDefault = 0x86c1f70;
     public const long RCCForcedScreenshotPlayersToTriggerMax = 0x86c1f58;
@@ -9163,6 +9694,7 @@ public static class FFlags
     public const long RCCMemoryDataModelAttribution = 0x86ee0d0;
     public const long RCCMicroprofilingRomarkMode = 0x86dfaf0;
     public const long RCCMultiplexingUsePerGameIdsForTelemetry = 0x86be678;
+    public const long RCCNetLatency = 0x8707eb0;
     public const long RCCPackageOverrideSupport = 0x86bf058;
     public const long RCCPackageOverrideTracking = 0x86bf250;
     public const long RCCPhysicsSimulationLoadStatsReportingThresholdPercentHundredths = 0x8704918;
@@ -9179,6 +9711,8 @@ public static class FFlags
     public const long RCCThumbnailReportHundredthsPercent = 0x86f1f60;
     public const long RCCThumbnailReportPriorityHundredthsPercent = 0x86f1f78;
     public const long RCCUploadDataModelRequestTelemetryThrottleHundredthsPercent = 0x86c1f10;
+    public const long RIDE11755 = 0x86bfd90;
+    public const long RIDE12959 = 0x86c0c68;
     public const long RLReceiveFailureAckDeserializeThreshold = 0x86d84b0;
     public const long RLReceiveFailureAckRangeBadThreshold = 0x86d8498;
     public const long RLReceiveFailureCreateInternalPacketThreshold = 0x86d8438;
@@ -9258,7 +9792,9 @@ public static class FFlags
     public const long RVideoLogFailedMemoryAllocations = 0x86cc398;
     public const long RVideoMemLogging = 0x86cc3b0;
     public const long RVideoMp4StreamIndexFix = 0x86ceb80;
+    public const long RVideoTrace = 0x86cc370;
     public const long RVideoUseAlignedMemoryAllocations = 0x86cc3c0;
+    public const long RVideoWarning = 0x86cc360;
     public const long RVideoWebmMaxFrameBytes = 0x86ceb68;
     public const long RagdollDefaultTimerTenthSecond = 0x86bde20;
     public const long RagdollEarlyExitTimeTenthSecond = 0x86bde08;
@@ -9300,6 +9836,7 @@ public static class FFlags
     public const long RakNetIgnoreNakForAckedPackets = 0x86d8258;
     public const long RakNetIncompleteSplitPacketStaleMs = 0x86d7f58;
     public const long RakNetLimitReceiveQueue = 0x86d74a0;
+    public const long RakNetLoopMs = 0x86d7a80;
     public const long RakNetMemorySubScopes = 0x86d7760;
     public const long RakNetMinAckGrowthPercent = 0x86d8270;
     public const long RakNetMinSplitFragmentBytes = 0x86d7ee0;
@@ -9316,9 +9853,11 @@ public static class FFlags
     public const long RakNetPacketTracingMinMTUSize = 0x86d7fd0;
     public const long RakNetPerConnectionHandshakePassword = 0x8707458;
     public const long RakNetPingFrequencyMillisecond = 0x86d75c0;
+    public const long RakNetPingTrace = 0x86d77d8;
     public const long RakNetPingTracePointsEventThrottlePerMillion = 0x86d7808;
     public const long RakNetPingTracePointsThrottleHP = 0x86d7820;
     public const long RakNetPingTraceReportThresholdMS = 0x86d77f0;
+    public const long RakNetPktTrace = 0x86d7650;
     public const long RakNetReapStaleIncompleteSplitPackets = 0x86d7f28;
     public const long RakNetReceiveQueueCapacityBytes = 0x86d7488;
     public const long RakNetRejectIncomingWhenSlotsFull = 0x86d7a50;
@@ -9374,9 +9913,12 @@ public static class FFlags
     public const long RankProductsThrottleMaxCallsPerMinute = 0x86b4758;
     public const long RasterizeUseImprovedSearchDefault = 0x86af440;
     public const long RateLimitPrepareCollectiblesPurchase = 0x86b4c48;
+    public const long RatePermyriad = 0x8702610;
     public const long RaycastMaxDistance = 0x86e3430;
     public const long RaycastMaximumTableNestDepth = 0x86bfb40;
+    public const long RbfDiagonalEps = 0x86bf5f0;
     public const long RbfLLTFasterKernelSafetyMargin = 0x86bf5a8;
+    public const long RbfMinDistance = 0x86bf590;
     public const long RbsConfigAliasResolution3 = 0x86c0a88;
     public const long RbsConfigModuleRequireTelemetry = 0x86c0fa8;
     public const long RbsConfigParseCache = 0x86c0a70;
@@ -9394,6 +9936,7 @@ public static class FFlags
     public const long RbxNNTensorTrace = 0x86cf8f8;
     public const long RbxNetDoctorClient = 0x86c9a80;
     public const long RbxOtlpHttpExporter = 0x8710fc8;
+    public const long RbxStorage = 0x86d5f58;
     public const long RbxStorageAvailableDiskSpaceTriggerMB = 0x86d60b8;
     public const long RbxStorageAvailableSpaceErrorMaxCount = 0x86d6460;
     public const long RbxStorageAvgTimeSmoothingPercent = 0x86d6a10;
@@ -9704,6 +10247,7 @@ public static class FFlags
     public const long RbxTransportTimeInitializationTelemetrySamplingIntervalMs = 0x86edba8;
     public const long RbxTransportTimepointFastPath = 0x86caf48;
     public const long RbxTransportTimepointTracker = 0x86caf38;
+    public const long RbxTransportTls = 0x86caaa0;
     public const long RbxTransportToRepUnexpectedEventThrottleHP = 0x87047d8;
     public const long RbxTransportToRepUnexpectedEventThrottleSec = 0x87047f0;
     public const long RbxTransportTxOverflowTelemetryThrottle = 0x86c9ec8;
@@ -9726,10 +10270,13 @@ public static class FFlags
     public const long RbxTransportWtDetachReadFix = 0x86ca3c0;
     public const long RbxTransportWtStreamRouterIndexSessions = 0x86ca400;
     public const long RbxTransportWtTrackFailedConnectClose = 0x86ca368;
+    public const long RbxlDiffToolFix = 0x8720290;
     public const long RbxmCacheSelfHeal = 0x86b8040;
+    public const long RbxmFileManager = 0x86b8190;
     public const long RbxmFileManagerOperationalEventLoggingThrottleHundredthsPercent = 0x86b8178;
     public const long RbxpAddMarkdownFileSupport = 0x86d1820;
     public const long RbxpNormalizeImportPaths = 0x86d17f0;
+    public const long RccBucketName = 0x873ece0;
     public const long RccCloseReasonAdoptionMetricsHundredths = 0x86fbb48;
     public const long RccComputeFunctionApiKeyRoutes = 0x86b3898;
     public const long RccComputeFunctionLogs = 0x86b3a90;
@@ -9745,6 +10292,7 @@ public static class FFlags
     public const long RccRealtimeRelay = 0x8708240;
     public const long RccReportTeamCreateDataModelMode = 0x8704a68;
     public const long RccSavePartitionId = 0x8720c68;
+    public const long RccSoundLength = 0x86fe3e8;
     public const long RccSoundLengthStoreResponseStatus = 0x86fea08;
     public const long RccTcMaxPayloadRcv = 0x8704c28;
     public const long RccTcMaxPayloadSnd = 0x8704bf8;
@@ -9771,6 +10319,7 @@ public static class FFlags
     public const long RealtimeForwardDisconnectedOnStop = 0x87134f8;
     public const long RealtimeIxpExperimentation = 0x86f4218;
     public const long RealtimeIxpLayer = 0x874c500;
+    public const long RealtimeMedia = 0x86d1d50;
     public const long RealtimeMediaAvSkewBaselineWarmupTicks = 0x86d2ba0;
     public const long RealtimeMediaAvSkewBaselineWindowSamples = 0x86d2b70;
     public const long RealtimeMediaBackgroundCutoffMs = 0x86d2bd0;
@@ -9839,7 +10388,9 @@ public static class FFlags
     public const long RecordPatchAssetsMismatch = 0x86b8210;
     public const long RecorderSendToCaptureService = 0x86b09f8;
     public const long RecvCollisionMeshesHundredths = 0x8702d58;
+    public const long RedPermyriad = 0x86f9cc8;
     public const long RedactAuthTicketsFromLogs = 0x86ca350;
+    public const long ReduceCPUWhenBG = 0x870f370;
     public const long ReduceFacialAnimationsAudioVideoMode = 0x86b9878;
     public const long ReduceMeshDebugLog = 0x86e3868;
     public const long ReducedMeshLossFuncItersBeforeYielding = 0x86e3878;
@@ -9917,6 +10468,7 @@ public static class FFlags
     public const long RemoteProfilerCaptureAtFlip = 0x8703af8;
     public const long RemoteProfilerCaptureAtFlipUseXHtmlDump = 0x8703db0;
     public const long RemoteProfilerSkipDetachedReplicator = 0x8707238;
+    public const long RemoveBanKicks = 0x86f91a0;
     public const long RemoveCallbcakAfterTriggering = 0x86f8898;
     public const long RemoveChannelDelayStats = 0x8707e68;
     public const long RemoveCookieProtocolStorage = 0x86e1780;
@@ -9930,6 +10482,7 @@ public static class FFlags
     public const long RemoveLodBlockingForQueries = 0x8700938;
     public const long RemovePermuteInEdgebreaker = 0x86e0448;
     public const long RemovePlayerLoadCharacterBlocking = 0x86f94b8;
+    public const long RemovePredelete = 0x86be738;
     public const long RemoveReplicationFociById3 = 0x8700ab8;
     public const long RemoveRewardedVideoShowAdMemoryCheck2 = 0x86b1b20;
     public const long RemoveStyleEngineInstanceStyle = 0x86b8ca0;
@@ -9944,6 +10497,7 @@ public static class FFlags
     public const long RenderAllocateShadowMapResourcesOnDemand2 = 0x86f2d18;
     public const long RenderApiUsageThrottleHundredthsPercent = 0x86f22d0;
     public const long RenderBindFallbackShadowResources = 0x86f1668;
+    public const long RenderBreakdown = 0x86f7088;
     public const long RenderBreakdownDetails = 0x86f7098;
     public const long RenderCaptureAlwaysOnTopGui = 0x86f06f0;
     public const long RenderCapturePlayerGuiMode2 = 0x86f0798;
@@ -9971,6 +10525,7 @@ public static class FFlags
     public const long RenderDepthPrepassDistanceScaler = 0x86f0768;
     public const long RenderDisableSwoccMaxLogicalCores = 0x86f18d0;
     public const long RenderDisableSwoccOnLowCoreDevices = 0x86f18b8;
+    public const long RenderDoc = 0x86f3558;
     public const long RenderDx11CPUMemoryUsedByIntegratedGPUMB = 0x86d95d0;
     public const long RenderDx11IGPUDedicatedVideoMemoryThresholdMB = 0x86d95e8;
     public const long RenderDx11LowEndCPUMemoryMB = 0x86d95b8;
@@ -9982,6 +10537,7 @@ public static class FFlags
     public const long RenderEnableMultiVE = 0x86f12d8;
     public const long RenderEnablePartBaseMaterial4K2 = 0x8709120;
     public const long RenderEnableSubviewRendering = 0x86f12f0;
+    public const long RenderEnvMapPBR = 0x86f3028;
     public const long RenderFastCluster = 0x86f3a38;
     public const long RenderFixCloudsXbox = 0x86f2f68;
     public const long RenderFixCullHandleTransfer = 0x86f3360;
@@ -10009,6 +10565,7 @@ public static class FFlags
     public const long RenderInstanceGlob = 0x86f2948;
     public const long RenderInstanceGlobUploadWrittenBytes = 0x86f28d0;
     public const long RenderInstancedCluster2 = 0x86f32f0;
+    public const long RenderLightGrid = 0x86f3e18;
     public const long RenderLightGridAgeProportion = 0x86f3e08;
     public const long RenderLightGridAgeProportionBudget = 0x86f3dc0;
     public const long RenderLightIndexTexture2D = 0x86f3d90;
@@ -10077,6 +10634,7 @@ public static class FFlags
     public const long RenderParticlesSimulateQualityLevelBase = 0x86f1110;
     public const long RenderParticlesSimulateQualityLevelRange = 0x86f1128;
     public const long RenderPerformanceOverlay = 0x86f0588;
+    public const long RenderPipeline = 0x86f4078;
     public const long RenderPipelineSkinning = 0x86f4060;
     public const long RenderPipelineSkinningTranscoderVersion = 0x874c200;
     public const long RenderPipelineVersioningFlag11 = 0x871c780;
@@ -10115,6 +10673,7 @@ public static class FFlags
     public const long RenderSurfaceAppearanceLocalAssets = 0x86f03d8;
     public const long RenderSurfaceAppearanceResampleModeNoAssetCreation = 0x86e9a98;
     public const long RenderSyntheticQemIgnoreScale = 0x86f1248;
+    public const long RenderTest = 0x86f07b0;
     public const long RenderTextureAdditionalDetailUtility = 0x86c8640;
     public const long RenderTextureBudgetByRam = 0x874b178;
     public const long RenderTextureCachePriority = 0x86c8628;
@@ -10141,6 +10700,7 @@ public static class FFlags
     public const long RenderTextureTotalBudgetCount = 0x86f1cd0;
     public const long RenderTextureTotalBudgetMB = 0x86f1ca0;
     public const long RenderThrottleTimeout = 0x86b6758;
+    public const long RenderTimeScale = 0x86f15d8;
     public const long RenderTimeScaleEnabled = 0x86f16b0;
     public const long RenderViewportFrameEnvMapSurviveReset = 0x86f2ff8;
     public const long RenderWarningWaitForGpuD3D11TimeMsec = 0x86d9630;
@@ -10316,6 +10876,7 @@ public static class FFlags
     public const long ReportLocalThrottleEndpoint = 0x86b2c60;
     public const long ReportLodDataStatsHundredthsPercentage = 0x86eae68;
     public const long ReportLodOscillationHundredthsPercentage = 0x86eaeb0;
+    public const long ReportLogSize = 0x870f9a8;
     public const long ReportLogSizeHundredthPercent = 0x870f960;
     public const long ReportLongRunningScriptsThresholdMsec = 0x86c0410;
     public const long ReportLuauBufferCageAllocFailures = 0x86c0548;
@@ -10419,6 +10980,7 @@ public static class FFlags
     public const long RequestOrchestratorInstrumentationEnabled6 = 0x86b4588;
     public const long RequestOrchestratorQueueExpirationEnabled = 0x86b4528;
     public const long RequestOrchestratorRetryAttemptHeaderEnabled = 0x86b4570;
+    public const long RequestWrapper = 0x870f3b0;
     public const long RequirePlayerModule2 = 0x86c0f78;
     public const long RequireScriptHundredthsPercentage = 0x86c0d88;
     public const long RequiredMemoryInMebibytesForDeviceCapture = 0x86bb2f0;
@@ -10433,6 +10995,7 @@ public static class FFlags
     public const long ResendMustSendGCSets = 0x8700908;
     public const long ResendOnAliveForAll2 = 0x87009f8;
     public const long ResentMustSendSetsThrottleHP = 0x8700920;
+    public const long ResetFilters = 0x870c190;
     public const long ResetGamepadMouseKeyStateOnWindowFocusChanged = 0x86f7838;
     public const long ResetGuiStatesOnDMPause = 0x86b6710;
     public const long ResetNetworkFloorAfterNoFloorTenthSeconds = 0x86bac70;
@@ -10442,10 +11005,12 @@ public static class FFlags
     public const long RespawnLocationIgnoresEnabledAndTeam = 0x86aff60;
     public const long RespectAttributeChangedSignalCreate = 0x86bf0a0;
     public const long RespectImprovedPhysicsReplicationDisabledConfig = 0x86ed5c8;
+    public const long ResponsiveUnit = 0x86cfb38;
     public const long ResponsiveUnitBaseSize2 = 0x86cfbc0;
     public const long ResponsiveUnitDefaultIsEnabled = 0x86cfc20;
     public const long RestartFmodRecordingCooldownMs = 0x86da3f0;
     public const long RestoreLcVertexAveragingToleranceMillionths = 0x86bf6c8;
+    public const long RestrictSales2 = 0x86b49c0;
     public const long RestrictedReadStatsHundredthsPercent = 0x8713628;
     public const long RestylizationCharacterSpawnEventThrottleHundredthsPercent = 0x86fa558;
     public const long RestylizationLayeredClothingTypeEventThrottleHundredthsPercent = 0x86fa540;
@@ -10477,11 +11042,13 @@ public static class FFlags
     public const long RewardedAdFlowStateToLogPerfData = 0x8725940;
     public const long RewardedAdsProcessIxpLayerName = 0x8725900;
     public const long RewardedAdsUseMainProcess = 0x86b1a68;
+    public const long RewardedVideo = 0x86b1af8;
     public const long RewardedVideoAdServiceAvailabilityErrorEventThrottleHundrethsPercent = 0x86b18c0;
     public const long RewardedVideoAvailabilityErrorEventThrottleHundrethsPercent = 0x86b1448;
     public const long RewardedVideoAvailabilityResultEventThrottleHundrethsPercent = 0x86b1908;
     public const long RewriteEngineContextOnLoadPatch = 0x86b8240;
     public const long RigRetargetingKeySortedJointVector = 0x86bb648;
+    public const long RigidityControl = 0x86bf458;
     public const long RigidityOuterLayerWeightPct = 0x86bf3e0;
     public const long RingingTimerInterval = 0x8720588;
     public const long RobloxAnalyticsSubDomain = 0x8725ba0;
@@ -10494,13 +11061,18 @@ public static class FFlags
     public const long RobloxInputMotionLazyLoad = 0x86f7940;
     public const long RobloxInputMotionSDL = 0x870ff88;
     public const long RobloxInputQueueTextBoxSyncTextCursor = 0x870f698;
+    public const long RobloxLuaOTA = 0x86b3d60;
+    public const long RobloxStarter = 0x8713600;
     public const long RobloxStarterNetworkStarterModule = 0x8713668;
+    public const long RobloxTelemetry = 0x86e53e8;
     public const long RobloxTelemetryAdapterPointV2Prefix = 0x8725f90;
+    public const long RobloxTelemetryAvatarEditorServiceItemDetailsBatchingAnalyticsThrottleHundredthsPercent = 0x86be238;
     public const long RobloxTelemetryAvatarMetricsTrackSingularAssetRequestThrottleHundredthsPercent = 0x87150e0;
     public const long RobloxTelemetryBatchedReporterTimerIntervalMs = 0x86e54b0;
     public const long RobloxTelemetryCheckSumSalt = 0x8740c78;
     public const long RobloxTelemetryClientDisconnectEventsThrottleHundredthsPercent = 0x8701c08;
     public const long RobloxTelemetryClientDisconnectPointsThrottleHundredthsPercent = 0x8701bf0;
+    public const long RobloxTelemetryDeveloperSubscriptionProductInfoAnalyticsThrottleHundredthsPercent = 0x86b3f10;
     public const long RobloxTelemetryEnableTestMetrics_V0 = 0x86e5588;
     public const long RobloxTelemetryExampleEventThrottleHundredthsPercent = 0x86de420;
     public const long RobloxTelemetryFactory = 0x86df9b8;
@@ -10540,6 +11112,7 @@ public static class FFlags
     public const long RobloxTelemetryV2PointAdatpterDualWriteWhitelist = 0x8725f30;
     public const long RobloxTelemetryV2PointAdatpterProductionWhitelist = 0x8725f50;
     public const long RobloxTelemetryV2PointAdatpterTrafficPercent = 0x86b2b48;
+    public const long RobloxWndInit = 0x86f6f58;
     public const long RobustMessageBus = 0x86b66f8;
     public const long RobustRetargeterBaseRetargetingMode = 0x86bc110;
     public const long RobustRetargeterBypass = 0x86bc038;
@@ -10558,6 +11131,7 @@ public static class FFlags
     public const long RobustRetargeterTranslationScalePercent = 0x86bc080;
     public const long RobustRetargeter_Debug = 0x86bc0b0;
     public const long RobustRetargetingCollectionRate = 0x86bbad0;
+    public const long RobuxBadgeLayer = 0x8752098;
     public const long RobuxTransferApiResultThrottleHundredthsPercent = 0x86b4f98;
     public const long RobuxTransferCompletedFetchCooldownMs = 0x86b4ea8;
     public const long RobuxTransferEligibility = 0x86b4298;
@@ -10566,18 +11140,22 @@ public static class FFlags
     public const long RobuxTransferRequestedThrottleHundredthsPercent = 0x86b4e90;
     public const long RobuxTransferSubscriptionUpsellRetryThrottleHundredthsPercent = 0x86b4228;
     public const long RobuxTransferSubscriptionUpsellThrottleHundredthsPercent = 0x86b4e78;
+    public const long RobuxTransfers = 0x86b5038;
     public const long RodeoAndroidRotateShader2 = 0x86f04f8;
     public const long RodeoAndroidRotateShaderTransposeSwap = 0x86f0af0;
     public const long RodeoAndroidRotateShaderUIRotation = 0x86f0438;
     public const long RodeoCaptureReplaceOnFlyBuffer = 0x86f0850;
     public const long RolloutEnrollmentExpirationMinutes = 0x870c1e0;
+    public const long RolloutWarning = 0x870c1f8;
     public const long RomarkScreenshot = 0x86deac0;
     public const long RootMotionSupportedInternal = 0x86bf8a8;
     public const long RotBackgroundSleepMs = 0x86fa600;
     public const long RotHardenLifecycle = 0x86fa5e8;
+    public const long RotTickPeriodMs = 0x86fa5b8;
     public const long RotUseSimpleTimer = 0x86fa5d0;
     public const long RoundTextScaledSizeToInt = 0x86b88c0;
     public const long RpnEvaluatorExactIntegers = 0x871c560;
+    public const long RtMessaging = 0x86bac10;
     public const long RtMessagingTrace = 0x86bac00;
     public const long RtcAppConnectionMoveFirstReceivedStreams = 0x86c9df0;
     public const long RtcIoDefaultInterface = 0x86ca300;
@@ -10602,23 +11180,35 @@ public static class FFlags
     public const long RuntimeContentLog = 0x86ee938;
     public const long RuntimeContentServiceEncapsulateDecodeEncodedImage = 0x86ee920;
     public const long RuntimeContentTelemetryHundredthsPercentage = 0x86ee710;
+    public const long RuntimeInjector = 0x8720fa0;
     public const long RuntimeInjectorTelemetryThrottleHundredthsPercent = 0x8720fc8;
     public const long RuntimeUserSegmentsLayerFetch = 0x86eba30;
     public const long RuntimeUserSegmentsLayerRemainingDimensions = 0x86eba00;
     public const long RuntimeUserSegmentsLayerUserReturnAndAcquisitionSource2 = 0x86eba18;
+    public const long Rupp = 0x86d76f0;
     public const long RuppDeserializationErrorReportHundredthsPercent = 0x86cb108;
     public const long RuppLateTTPointsThrottleHundredthsPercent = 0x86cb150;
     public const long RuppMissingTlvsPointsThrottleHundredthsPercent = 0x86cb0f0;
     public const long RuppSerializationErrorReportHundredthsPercent = 0x86cb138;
+    public const long RuppTokEnPath = 0x872f750;
     public const long RuppTokenClientLog2 = 0x86cb168;
     public const long RuppTokenEnableArm64 = 0x86cb1b0;
+    public const long RuppTokenLog = 0x86cb1a0;
     public const long RuppTokenUpdatePeriodMs = 0x86cb178;
+    public const long RxRlEn2 = 0x87017e8;
+    public const long RxRlReport = 0x8701800;
     public const long S2PhysicsSenderRate = 0x86be840;
     public const long SAuthLocallyPreservePVPosition = 0x8a8706d;
     public const long SAuthRequirePropertyDependenciesToggled = 0x86ed9a0;
+    public const long SBT5176 = 0x86f4cb8;
+    public const long SBT6055 = 0x86e9848;
+    public const long SCMChatSegment = 0x870c7d0;
     public const long SCMEnableChatGroupsSuffix = 0x870c748;
     public const long SCMGetChatGroups = 0x870c718;
     public const long SDFBitmapFallbackThreshold = 0x86f3818;
+    public const long SDFBucketSize = 0x86f3800;
+    public const long SDFDenyList = 0x872a9a8;
+    public const long SDFSpread = 0x86f3830;
     public const long SDFTextCanvasGroup = 0x86d0fc0;
     public const long SDFTextSurfaceGui = 0x86d0398;
     public const long SDLDisableDirectInputJoysticks = 0x870ffb8;
@@ -10627,8 +11217,10 @@ public static class FFlags
     public const long SDLGamepadBackendTelemetry = 0x870ff70;
     public const long SFUClientAnalyticsInfluxReportHundredthsPercent = 0x87149b8;
     public const long SHClampLimitPowerof2 = 0x86e3400;
+    public const long SJTBaseWeight = 0x8706658;
     public const long SJTChangesWeight = 0x8706640;
     public const long SJTLodRadiusWeight = 0x8706688;
+    public const long SJTMRFWeight = 0x8706628;
     public const long SJTMinRadiusWeight = 0x8706670;
     public const long SJTPrefetchWeight = 0x87066a0;
     public const long SJTSpatialQueryLodWeight = 0x8706610;
@@ -10643,7 +11235,9 @@ public static class FFlags
     public const long SLC2LoaderEnableTextureArrayLODs = 0x86fd940;
     public const long SLC2LoaderSkipGuiInfo = 0x86fcef0;
     public const long SONonEmtpyTerrainReserveLimit = 0x8705c80;
+    public const long SOSetStartSize = 0x8705d18;
     public const long SPMCBufferSupportGetHeadIndexApi = 0x870c068;
+    public const long SQLite = 0x86d68c8;
     public const long SQLiteBusyChkpointMaxReport = 0x86d6730;
     public const long SQLiteBusyTimeoutMs = 0x86d6898;
     public const long SQLiteCacheAssetDeliveryResponseTTLSeconds = 0x86d9000;
@@ -10675,6 +11269,7 @@ public static class FFlags
     public const long SQLiteDontReportCacheName = 0x86d5dd8;
     public const long SQLiteEvictionDetailTelemetry = 0x86d5c88;
     public const long SQLiteFullChkpointMaxReport = 0x86d66e8;
+    public const long SQLiteFullfsync = 0x86d67c0;
     public const long SQLiteLockedChkpointMaxReport = 0x86d66d0;
     public const long SQLiteLowEndMinMemMB = 0x86d6850;
     public const long SQLiteNewChecksumAndFlagsColumns = 0x86d5e38;
@@ -10697,7 +11292,13 @@ public static class FFlags
     public const long SQLiteWalChkpointMode = 0x86d6790;
     public const long SQLiteWalErrorMaxReport = 0x86d6778;
     public const long SQliteCacheCleanupMaxIterations = 0x86d5ca0;
+    public const long SRS4478 = 0x87048d8;
+    public const long SRS4660 = 0x86d7be0;
+    public const long SSAO = 0x86f7048;
+    public const long SSAOMipLevels = 0x86f2fe0;
+    public const long SSMetabui = 0x86c1728;
     public const long SSODeepLinkUrlPattern = 0x874e860;
+    public const long SSSnapMaxSizeB = 0x86c1980;
     public const long SSV2StatsIntervalSeconds = 0x8706058;
     public const long STFSMMemorySnapshotPeriodMs = 0x86def98;
     public const long STRChurnTelemetryHundredth = 0x86b7cf0;
@@ -10708,9 +11309,12 @@ public static class FFlags
     public const long STRTelemetryEnabled2 = 0x86b7e10;
     public const long STRTopologyTelemetryEnabled = 0x86b7e40;
     public const long STRTopologyTelemetryHundredth = 0x86b7cc0;
+    public const long STTBitrate = 0x8720460;
+    public const long STTRateLimitQps = 0x8720400;
     public const long STTRequestTimeoutMs = 0x8720418;
     public const long STUDIOPLAT42834PluginLoadPerfTelemetry = 0x86f87f0;
     public const long STUDIOPLAT43198VersionedPluginOTA3 = 0x86f8880;
+    public const long SabineTuning = 0x86ffc88;
     public const long SafeAreaInsetChanges = 0x86cfdc8;
     public const long SafeAttachmentChainChildIteration = 0x86bb600;
     public const long SafeMoveBaseIncrementMillis = 0x86b7368;
@@ -10718,6 +11322,8 @@ public static class FFlags
     public const long SafeMoveMaxIncrementMillis = 0x86b7380;
     public const long SafeMoverUseNewShapecasts = 0x86b7350;
     public const long SafelyLimitReplicatedGuiOrder = 0x86ebdd0;
+    public const long Safety = 0x86f72e8;
+    public const long SafetyLogs = 0x86c1a10;
     public const long SafetyPreciseScreenshotDepth16 = 0x86f07f0;
     public const long SafetyPreciseScreenshotMemoryGuard2 = 0x86c1788;
     public const long SafetyPreciseScreenshotMemoryGuardExemptTier0 = 0x86c17e8;
@@ -10760,6 +11366,7 @@ public static class FFlags
     public const long SandboxedInstanceModeDefaultEnabled = 0x86ed6e8;
     public const long SandboxedInstanceModeProperty = 0x86ed790;
     public const long SatBoxBoxExactEdgeLength = 0x871c708;
+    public const long SatFaceClipFix = 0x871c720;
     public const long SatPolyPolyContactEnabled2 = 0x86b7968;
     public const long SaveMicroProfileScreenshotsInExternalStorage = 0x86f09d0;
     public const long SavePlacePerMinute = 0x86fbdf0;
@@ -10793,6 +11400,7 @@ public static class FFlags
     public const long ScreenGuiSafeAreaPropertiesAnalytics_ReportHundredthsPercent = 0x86cfe08;
     public const long ScreenGuiTopbarSafeInsetsAnalyticsEventIngest_ReportHundredthsPercent = 0x86cfdf0;
     public const long ScreenProtocolCore = 0x86b66a8;
+    public const long ScreenTime = 0x870f208;
     public const long ScreenTimeImplHttpRequestRetryTimes = 0x870fd00;
     public const long ScreenTimeImplLogoutAfterConsecutiveHeartbeatFailureSetting = 0x870fcd0;
     public const long ScreenTimeImplPollingIntervalSeconds = 0x870fcb8;
@@ -10806,6 +11414,7 @@ public static class FFlags
     public const long ScreenshotCatchErrorsAndInvalidDimensions = 0x86c17a0;
     public const long ScreenshotTakenEventThrottleHundrethsPercent = 0x86d04b8;
     public const long ScriptActivityTrackModuleScripts = 0x86c0d40;
+    public const long ScriptContext = 0x86f7328;
     public const long ScriptContextAdd = 0x86f6f68;
     public const long ScriptContextClose = 0x86f7338;
     public const long ScriptContextEnableCoverage = 0x86c09f8;
@@ -10817,6 +11426,7 @@ public static class FFlags
     public const long ScriptDebuggerServiceEnabled2 = 0x86bffe8;
     public const long ScriptErrorThrottleHundredthsPercent = 0x86c0758;
     public const long ScriptMemoryCategoryCount = 0x86c0d28;
+    public const long ScriptPrint = 0x86f7168;
     public const long ScriptProfilerFrequency = 0x86c0c80;
     public const long ScriptProfilerMaxFrequency = 0x86bffa0;
     public const long ScriptProfilerTelemetryThrottle = 0x86c1198;
@@ -10872,6 +11482,7 @@ public static class FFlags
     public const long SendGuiServiceMenuConnectionAnalytics = 0x86cfb08;
     public const long SendHardwareStatHundredthsPercentageThrottle = 0x86aecb8;
     public const long SendHttpBodyOnFailureMaxBytes = 0x86e2150;
+    public const long SendItemLimit = 0x8706e08;
     public const long SendItemLimitLogToUser = 0x8706e80;
     public const long SendJoinHttpBytesToDiag_HundredthsPercentage = 0x87034b8;
     public const long SendJoinTicketOnAllPathsEnabled = 0x870efa0;
@@ -10902,6 +11513,7 @@ public static class FFlags
     public const long SendWebViewUserAgentEnabled = 0x86b13a8;
     public const long SensedMaterialOutputNoReplicate = 0x86b0560;
     public const long SentryAnnotateCoreScriptPatchVersion = 0x86b8808;
+    public const long SentryClient = 0x86d72b8;
     public const long SentryEnvironmentOverridesEnabled = 0x8715400;
     public const long SentryEnvironmentTaggingEnabled = 0x87153a0;
     public const long SentryIxpEnrollmentsAsFeatureFlagsEnabled = 0x87153d0;
@@ -10917,6 +11529,7 @@ public static class FFlags
     public const long SeparateRakNetAndRbxTransportRouting = 0x8704ca0;
     public const long SeparateVideoGpuCpuMemory = 0x86d21c0;
     public const long SequentialNavigationMaxRowHeight = 0x86f7a18;
+    public const long Serialization = 0x86ee430;
     public const long SerializationServiceSerializeValue3 = 0x86ea4e8;
     public const long SerializationServiceValueForAllScripts = 0x86ea500;
     public const long SerializationServiceValueMaxBytes = 0x86ea548;
@@ -10925,6 +11538,7 @@ public static class FFlags
     public const long SerializationTrace = 0x86cf918;
     public const long SerializeEditableModelWithOpaqueContent = 0x86ba6d8;
     public const long SerializeSoundOutputOpenClose = 0x86ff9a8;
+    public const long Serializer = 0x86cbd28;
     public const long SerializerBinaryReuseZstdDecompressContext = 0x86cbd10;
     public const long ServeAdResponseDebug = 0x86b1380;
     public const long ServeMediaAdsTimeoutMs = 0x8712f58;
@@ -11005,6 +11619,7 @@ public static class FFlags
     public const long SessionChangeEventLogging = 0x87136d8;
     public const long SessionChangeIncludeL3 = 0x8713750;
     public const long SessionCountIntervalSeconds = 0x86e0530;
+    public const long SessionCrypto = 0x86d7a10;
     public const long SessionCryptoEarlyKeyReportThrottleHundredthsPercent = 0x86d8138;
     public const long SessionDataInclusionInHttpHeaders = 0x8754048;
     public const long SessionErrorTrackTabBackgrounded = 0x86deed8;
@@ -11033,6 +11648,7 @@ public static class FFlags
     public const long SessionReportSnapshotEventIngestThrottleHundredthsPercent = 0x870f4e8;
     public const long SessionReportSuccessEventIngestThrottleHundredthsPercent = 0x870f530;
     public const long SessionReportSuccessPointsThrottleHundredthsPercent = 0x86de9e8;
+    public const long SessionService = 0x8713780;
     public const long SessionStreamTotalStatsThrottleHP = 0x8700ae8;
     public const long SessionSubscriberEventLog = 0x8713790;
     public const long SessionSystrayObserver = 0x87136b0;
@@ -11057,12 +11673,17 @@ public static class FFlags
     public const long SetFFlagOverridesApplyArgument = 0x86e98a8;
     public const long SetSecurityIdentityAtBreakpoints = 0x86c0140;
     public const long SetSizeMetricsMaxSetsToIterate = 0x8705ee0;
+    public const long SetTokenGenAlgo = 0x87042e8;
+    public const long SetTokenPepper = 0x8704330;
+    public const long SetTokenValue = 0x8758070;
+    public const long SetUdmuxDSR = 0x8704300;
     public const long SetUdmuxEndpointIp = 0x8758050;
     public const long SetUdmuxEndpointPort = 0x87209a8;
     public const long SettingsSaveOnChange2 = 0x86e9890;
     public const long ShaderProgramGLCacheVersion = 0x8722ec0;
     public const long ShadowFValuesEnabled = 0x870bd68;
     public const long ShadowMapExperimentDropLPM = 0x86f1320;
+    public const long ShapeFit = 0x86bf810;
     public const long ShapeFitAndersonAcceleration = 0x86bf7f8;
     public const long ShapeFitBoundArapScale = 0x86bf4b8;
     public const long ShapeFitMaxIterations = 0x86bf4d0;
@@ -11087,6 +11708,7 @@ public static class FFlags
     public const long ShowChatForUserAsyncWarning = 0x86d0350;
     public const long ShowImprovedPhysicsReplicationDisabledInStudio = 0x86ed6b8;
     public const long ShowImprovedPhysicsReplicationInStudio = 0x86ed6d0;
+    public const long ShowIsInSandbox = 0x86bfd50;
     public const long ShowPlaySessionIdForHelpTab = 0x86e7298;
     public const long ShowRobloxTranslationsEnablesDynamicTranslation = 0x86b6020;
     public const long ShowSandboxedWhenEnabled = 0x86bfd08;
@@ -11100,6 +11722,7 @@ public static class FFlags
     public const long SignContentWithContentCapturesApi = 0x86d0ac8;
     public const long SignalConnectUnderInsertLock = 0x870be80;
     public const long SignalDisconnectAllClearsSlotOwners = 0x870be58;
+    public const long SignalRCore = 0x8708508;
     public const long SignalRCoreError = 0x8708518;
     public const long SignalRCoreHandshakeTimeoutMs = 0x8708540;
     public const long SignalRCoreHubBaseRetryMs = 0x87084c0;
@@ -11176,6 +11799,9 @@ public static class FFlags
     public const long SimBucketCountAnalyticsFix = 0x87106e0;
     public const long SimBufferZoneExpansionPolicyFromHost = 0x86b78c0;
     public const long SimBuoyancyMeshPartContact = 0x87103f8;
+    public const long SimCLI243586 = 0x86e3a98;
+    public const long SimCLI243958 = 0x86e0200;
+    public const long SimCSG3DCDStats = 0x87128e0;
     public const long SimCSG3DcdMaxContacts = 0x871c578;
     public const long SimCSG3TelemetryConstraints2 = 0x8712ad8;
     public const long SimCSG4UseOperationGraphEvaluateCouldUseLAR2 = 0x8712940;
@@ -11366,6 +11992,7 @@ public static class FFlags
     public const long SimRuntimeContentTotalDiskBudgetRCC = 0x86ee818;
     public const long SimRuntimeContentTranscodeQueueTimeLimitMs = 0x86ee698;
     public const long SimSAuthPredictGroundConstrainedAssemblies = 0x86b7250;
+    public const long SimScopeTime = 0x86ef3a0;
     public const long SimScopeTimePrintDetailsWhenQueried = 0x86b6c58;
     public const long SimSensedMaterial2 = 0x86b0608;
     public const long SimShapeBoundsFreeFunctions = 0x86e3a68;
@@ -11435,9 +12062,11 @@ public static class FFlags
     public const long SingleSurfaceAppLayer = 0x8752138;
     public const long SkeletonBoneHashCollisionEventHundredthsPercent = 0x86be028;
     public const long SkeletonIgnorableBoneAccessEventHundredthsPercentage = 0x86be040;
+    public const long SkinMorph = 0x86bf820;
     public const long SkinMorphExpandInfluences = 0x86bf860;
     public const long SkinMorphResolution = 0x86bf830;
     public const long SkinnedMeshUsePrecomputedStudsPerTile = 0x86f1840;
+    public const long SkinningSubsets = 0x86cf338;
     public const long SkinningTransferIgnoreInternalGeo = 0x86bf650;
     public const long SkinningTransferProceduralBoneWeights2 = 0x86bf638;
     public const long SkinningTransferProceduralBonesOnR15 = 0x86bf620;
@@ -11448,6 +12077,7 @@ public static class FFlags
     public const long SkipFieldOverwriteWhitelist = 0x8740c38;
     public const long SkipInstallGmasdk = 0x86b1f98;
     public const long SkipInvalidProgram = 0x86f4d00;
+    public const long SkipNetAsset = 0x86bed20;
     public const long SkipNetAssetType = 0x86becc0;
     public const long SkipNewGuidItems = 0x8706490;
     public const long SkipNewGuidItemsClient = 0x8707d48;
@@ -11458,6 +12088,7 @@ public static class FFlags
     public const long SkyUseRGBEEncoding = 0x86f2ef8;
     public const long SlimAllModelsShadowUploadEventsThrottlePerTenThousand = 0x86fc428;
     public const long SlimAllModelsShadowUploadPointsThrottlePerTenThousand = 0x86fc458;
+    public const long SlimAllowNPCs2 = 0x86fc1d8;
     public const long SlimAnimationIsrSubChannelSenderMaxBandwidthBps = 0x8704108;
     public const long SlimAnimationMaximumReplicableInstanceHashMappingSize = 0x86fcc68;
     public const long SlimAnimationMaximumReplicablePoseSize = 0x86fcb60;
@@ -11469,6 +12100,7 @@ public static class FFlags
     public const long SlimAnimationReplicationPriorityRadiusStuds = 0x86fcad0;
     public const long SlimAnimationUseSkeletonOriginForSnapshots2 = 0x86fcb90;
     public const long SlimAnimatorEligibility = 0x86fd130;
+    public const long SlimAssetCap = 0x86fc250;
     public const long SlimAssetEvictionDelay = 0x86fccf8;
     public const long SlimAssetFetchDelaySeconds = 0x86fce48;
     public const long SlimAssetFetchFlowCapacity = 0x86fce30;
@@ -11544,6 +12176,8 @@ public static class FFlags
     public const long SlimForceExperimentZoneSpanEventThrottleHundredthsPercent = 0x86f3fd0;
     public const long SlimForceExperimentZoneSpanSampleIntervalSec = 0x86fcfb0;
     public const long SlimForceExperimentZoneSpanWarmupDelaySec = 0x86fcfc8;
+    public const long SlimForceLOD = 0x86fcf38;
+    public const long SlimFormat = 0x874e360;
     public const long SlimGameplayUploadCap = 0x86fc4a0;
     public const long SlimGatePivotBroadcastAndClientSnapshotToAnimatedEntities = 0x86fc9e0;
     public const long SlimHashPlayersOnce = 0x86fc4b8;
@@ -11555,6 +12189,7 @@ public static class FFlags
     public const long SlimKeepSkinnedMaterialMeshMinFaceCount = 0x86fd418;
     public const long SlimKeepSkinnedMaterialMeshMinFacePercent = 0x86fd3e8;
     public const long SlimKeepSkinnedMaterialMeshMinFaces = 0x86fd430;
+    public const long SlimLODBias = 0x86fd7c0;
     public const long SlimLODSelectionMode = 0x86fc8a0;
     public const long SlimLoadBalancerAggregateBindings2 = 0x86fd370;
     public const long SlimLoadBalancerAmortizeRebuild = 0x86fd328;
@@ -11590,6 +12225,7 @@ public static class FFlags
     public const long SlimLoadBalancerVelocityBiasMaxLods = 0x86fcf80;
     public const long SlimLoadBalancerVelocityBiasStudsPerSecondPerLod = 0x86fcf68;
     public const long SlimLoadBalancerVisibilitySlotDurationMs = 0x86fd538;
+    public const long SlimLoader = 0x86fc900;
     public const long SlimLoader2Enabled = 0x86fc2f0;
     public const long SlimLoader2MaxParseTasks = 0x86f4000;
     public const long SlimLoaderBakedTextureArrayLODThreshold = 0x86fcd40;
@@ -11638,6 +12274,8 @@ public static class FFlags
     public const long SlimOnlyAllowPlayersInRealGames = 0x86fd9d0;
     public const long SlimOnlySetUse2022MaterialsForWedge = 0x86fc220;
     public const long SlimOverrideCustomCharacterLODSetting = 0x86fc160;
+    public const long SlimPBRDecals = 0x86fd5f8;
+    public const long SlimPerfBundle = 0x86fc8b8;
     public const long SlimPivotReplicationIntervalMs = 0x86fcb00;
     public const long SlimPivotReplicationMaxBps = 0x86fc9f8;
     public const long SlimPivotReplicationMinBps = 0x86fd808;
@@ -11656,6 +12294,7 @@ public static class FFlags
     public const long SlimRefPartNormTranslationStepExponent = 0x86fd6a0;
     public const long SlimRemoveHiddenTrianglesFromStaticAssets = 0x86fd388;
     public const long SlimRemoveHiddenTrianglesMaxFaceCount = 0x86fd3b8;
+    public const long SlimRenderer = 0x86fc2c8;
     public const long SlimRendererAnimation = 0x86f3860;
     public const long SlimRendererFixInstanceBatches = 0x86fc738;
     public const long SlimRendererHandleNullAnimationStream = 0x86fc7c8;
@@ -11687,13 +12326,17 @@ public static class FFlags
     public const long SlimReplicationUseReplicatorBandwidthForRateLimiting = 0x86fcba8;
     public const long SlimReplicationUseStaleFrameStrategy2 = 0x86fd0a0;
     public const long SlimResetTintModeOnPlaceOpen = 0x86fd778;
+    public const long SlimRetryCount = 0x86fce78;
+    public const long SlimRollout = 0x86fd910;
     public const long SlimRolloutHundredthPercent = 0x86fd928;
     public const long SlimRolloutMajorVersion = 0x874e340;
     public const long SlimScaleQuantizeAbsolute = 0x86fda90;
     public const long SlimScaleQuantizeBits = 0x86fda78;
     public const long SlimScaleQuantizeMode = 0x86fda18;
     public const long SlimSendPlayerAttributeRealGames = 0x86fc470;
+    public const long SlimService19 = 0x86e3130;
     public const long SlimServiceDisableSetSlimHash = 0x86fc500;
+    public const long SlimServiceLog = 0x86fc6c8;
     public const long SlimSettleWaitsForHashUpload = 0x86fc940;
     public const long SlimShadowEnableAvatarSettingsApplied = 0x86fc058;
     public const long SlimShadowEnableCustomCharacter = 0x86fc070;
@@ -11729,10 +12372,12 @@ public static class FFlags
     public const long SlimSupportAvatarSettingsRulesShadow = 0x86fc8d0;
     public const long SlimSupportCharacterSwitching = 0x86fc4d0;
     public const long SlimSupportR15WithoutLayeredClothing = 0x86fc0e8;
+    public const long SlimSupportR62 = 0x86fc380;
     public const long SlimSupportSkinnedFMDMerge = 0x86fd8f8;
     public const long SlimSwitchLodVertexNormal = 0x86fd448;
     public const long SlimSwitchLodVertexNormalInverseFaceRatioThreshold = 0x86fd3a0;
     public const long SlimTeamCreateUploadCap = 0x86fc440;
+    public const long SlimTelemetry4 = 0x86fc5c0;
     public const long SlimTelemetryControllerNonNullInitialization = 0x86f3fe8;
     public const long SlimTeleportSnapThreshold = 0x86fd7d8;
     public const long SlimThrottleHLPivotSmoothingUpdate = 0x86fc858;
@@ -11750,6 +12395,7 @@ public static class FFlags
     public const long SlimUseExtentsBasedTransitionDistance = 0x86fda00;
     public const long SlimUseHSRAssetDataExtractor = 0x8715618;
     public const long SlimUseMultiMaterialWMS = 0x86fd100;
+    public const long SlimV2Enabled17 = 0x86fc1f0;
     public const long SlimV2ShadowUploadThrottle = 0x86fd8b0;
     public const long SlimV2ShadowUploadThrottleHundredthPercent = 0x86fd898;
     public const long SlimWrapDeformerSharedPipeline = 0x86fc028;
@@ -11760,6 +12406,7 @@ public static class FFlags
     public const long SlowDnsPlatformRequestThresholdMs = 0x86e22c0;
     public const long SlowDownRendering = 0x86c8918;
     public const long SlowDownRenderingHonorEarlyRelease = 0x86b6740;
+    public const long SlowHttpRequest = 0x86b3cb0;
     public const long SmoothClusterChunkGenMoveVoxelBoxes = 0x86f3158;
     public const long SmoothClusterDisableAsyncUpload = 0x86f30f8;
     public const long SmoothClusterGeometryMutexCount = 0x86b72c0;
@@ -11805,6 +12452,7 @@ public static class FFlags
     public const long SocialCounterpartyManager = 0x870c760;
     public const long SocialCounterpartyManagerCheckAccessOnPlayerAdded = 0x870c7a0;
     public const long SocialPartyLayer = 0x8752078;
+    public const long SocialService = 0x86ef6c8;
     public const long SocialServiceExperienceEventsAdditionalFields = 0x86ef500;
     public const long SocialServicePromptRateExperienceEnabled = 0x86ef548;
     public const long SocketBlockedRatioAggregationCountThreshold = 0x86cb1c8;
@@ -11829,6 +12477,7 @@ public static class FFlags
     public const long SolidModelCacheHarmonyMemoryPresentationPriority = 0x86ebfd0;
     public const long SolidModelCacheHarmonyMemoryTunable = 0x86ebfe8;
     public const long SolidModelCacheHarmonyMemoryUpdateIntervalMs = 0x86ebf88;
+    public const long Sound = 0x86d9fa8;
     public const long SoundCacheBudgetOverrideExperiment = 0x86fe828;
     public const long SoundCacheBudgetPercentExperiment = 0x86fe7b0;
     public const long SoundCacheFixEstimatorSampling = 0x86fe450;
@@ -11861,6 +12510,7 @@ public static class FFlags
     public const long SoundShimInRangeUsesRolloffScale = 0x86ffda8;
     public const long SoundShimParallelized = 0x86ffd90;
     public const long SoundShimSupportsDetachedPlaybacks2 = 0x86fe348;
+    public const long SoundTrace = 0x86d9f98;
     public const long SoundTunableTelemetryReportingPeriod = 0x86fe798;
     public const long SoundscapeOpusDynamicPacketLoss = 0x86d9f20;
     public const long SpatialFilterSanity = 0x86b7298;
@@ -11869,13 +12519,16 @@ public static class FFlags
     public const long SpawnEffectTelemetryThrottleHP = 0x86bc5d8;
     public const long SpawnLocationTouchedRequiresDataModel = 0x86aff48;
     public const long SpawnMaxSearchHeightCharacterMultiplier = 0x86f98b0;
+    public const long SpawnNameLimit = 0x8703ac8;
     public const long SpecialMeshMVFix2 = 0x86f0168;
     public const long SpecialShapeReverse = 0x86f7418;
+    public const long SpeechToText = 0x8720390;
     public const long SpeechToTextDisablePlatformToken = 0x86fe410;
     public const long SpeechToTextEnablePlatformApi = 0x86fe438;
     public const long SpeechToTextServiceLog = 0x86fe428;
     public const long SpeechToTextUseVorbis = 0x8720430;
     public const long SpeechToTextVorbisFrameSize = 0x8720448;
+    public const long SpeedCountCap = 0x870bdc8;
     public const long SpeedTestPeriodMillis = 0x870bdf8;
     public const long SpinMutexAttemptsBeforeYield = 0x870c038;
     public const long SplitHashNoRehashOnExistingKey = 0x870bd08;
@@ -11887,6 +12540,7 @@ public static class FFlags
     public const long SquadInvitationV2VersionCut = 0x8718e20;
     public const long SquadToastNotificationsEnabled2 = 0x8718dd8;
     public const long SquadToastNotificationsEnabledAmazon = 0x8718dc0;
+    public const long SseClient = 0x86e26a8;
     public const long SseClientMaxFrameBufferKB = 0x86e2690;
     public const long StackTraceResolveScriptPath = 0x86bffd0;
     public const long StagedRolloutParsingWarning = 0x870c218;
@@ -11918,6 +12572,7 @@ public static class FFlags
     public const long StaticFlagForTesting = 0x86fe278;
     public const long StaticFlagsVersionCounter = 0x870c228;
     public const long StaticReplicationRulesInNetworkSchema = 0x8705470;
+    public const long Stats = 0x86ea430;
     public const long StatsGatherDurationSec = 0x86dfbd0;
     public const long StatusFileManagerLogV2 = 0x8712bf0;
     public const long StencilFringeColorSpacing = 0x87093f0;
@@ -11973,10 +12628,12 @@ public static class FFlags
     public const long StratusResolutionThrottleMs = 0x86d25f0;
     public const long StratusRttThresholdMs = 0x86d2828;
     public const long StratusServerUrl = 0x87302a0;
+    public const long StratusSession = 0x86d2680;
     public const long StratusSessionHistory = 0x86d3450;
     public const long StratusSingleCallConnect = 0x86d27e0;
     public const long StratusSkipIceServersFetch = 0x86cec68;
     public const long StratusTurnServerOverride = 0x872f998;
+    public const long StratusWebView = 0x8713118;
     public const long StratusWebViewForwarding = 0x86d2738;
     public const long StreamCenterAutoFocusRadiusStuds = 0x87010f8;
     public const long StreamCenterJumpAutoFocusTimeoutSeconds = 0x8701188;
@@ -11990,6 +12647,7 @@ public static class FFlags
     public const long StreamDataItemPoolStatsThrottle = 0x8702e78;
     public const long StreamDataItemUEIntervalSeconds = 0x8705b78;
     public const long StreamDataItemUEThrottleHP = 0x8705b90;
+    public const long StreamJobLimits = 0x8700b30;
     public const long StreamJobMaxBufferHealthThresholdHundredths = 0x8700bd0;
     public const long StreamJobMinBufferHealthThresholdHundredths = 0x8700bb8;
     public const long StreamJobMinTimeIsFloor = 0x87065b0;
@@ -12007,6 +12665,7 @@ public static class FFlags
     public const long StreamJobTimeUsesCyclePeriod = 0x8706580;
     public const long StreamJobWorkExceptionInterval = 0x8701230;
     public const long StreamJobWorkExceptionThrottleHP = 0x87011d0;
+    public const long StreamMRF = 0x8700ef0;
     public const long StreamMRFPerFocusCollectLimit = 0x8701290;
     public const long StreamMRFZeroQuotaSkipMinCompleteFoci = 0x8700ea8;
     public const long StreamOutCompressionIdListLengthThreshold = 0x8704ec8;
@@ -12015,6 +12674,7 @@ public static class FFlags
     public const long StreamOutToDiskStatsHundredthsPercentage = 0x8704d48;
     public const long StreamOutToDiskStatsSecondsBetweenReports = 0x8704d30;
     public const long StreamPauseVelBufFactorHundredths = 0x8704dc0;
+    public const long StreamPrefetch = 0x8705340;
     public const long StreamQuotaIncludeClusterTime = 0x8702d70;
     public const long StreamQuotaMinDataPercent = 0x8702ce0;
     public const long StreamQuotaScaleInterval = 0x8702c68;
@@ -12084,6 +12744,7 @@ public static class FFlags
     public const long StreamingPauseFlickerThresholdMS = 0x87051f8;
     public const long StreamingPauseSessionStatsEventIngestHundredthsPercent = 0x8705150;
     public const long StreamingPauseVelBufMaxDurationMS = 0x8705078;
+    public const long StreamingPinLog = 0x87059c0;
     public const long StreamingPreMinimumStatsHundredths = 0x8700f90;
     public const long StreamingPrefetchUsesPrefetchWorkPercent = 0x8700e48;
     public const long StreamingPrefetchWorkMaxPercent = 0x8700e30;
@@ -12165,6 +12826,7 @@ public static class FFlags
     public const long StudioOpenWithStreaming = 0x8a85484;
     public const long StudioOpenWithStreamingForceIrad = 0x8700b00;
     public const long StudioOpenWithStreamingRegionRadius = 0x8701260;
+    public const long StudioPackages = 0x86b2700;
     public const long StudioParseNonBlockingDependencyIssuesOnUpload = 0x86ee310;
     public const long StudioPerformanceMeasurements = 0x86e04c0;
     public const long StudioPlayServerScreenshotCapture = 0x86d0b58;
@@ -12191,6 +12853,7 @@ public static class FFlags
     public const long StudioStopStateMapType = 0x86c8520;
     public const long StudioStreamingLimitedRadiusGC = 0x8705240;
     public const long StudioSyncStatsMenuCheckState = 0x86d1640;
+    public const long StudioTasks = 0x86c84c8;
     public const long StudioTasksAsyncOptInHangUp = 0x86c84d8;
     public const long StudioTasksFutureShareConditions2 = 0x86c8508;
     public const long StudioTestRewardedVideoAdAssetUrl = 0x8725960;
@@ -12209,6 +12872,7 @@ public static class FFlags
     public const long StyleRuleMaxProperties = 0x86b8bf8;
     public const long StyleTransitionColorSpace = 0x870dca0;
     public const long StyleTransitionLerpSequences = 0x86be5b8;
+    public const long Styling = 0x86b8ce8;
     public const long StylingAnalyticsHundredthsPercentage = 0x86d1080;
     public const long StylingAnalyticsPostGameSessionEventHundredthsPercentage = 0x86d1098;
     public const long StylingCalcFunction4 = 0x86b8c28;
@@ -12261,6 +12925,7 @@ public static class FFlags
     public const long SupportEncryptedAssets = 0x86de7b0;
     public const long SupportHeadlessDeviceVulkan = 0x86d94a0;
     public const long SupportISRSubChannels = 0x86f4888;
+    public const long SupportMeshLOD = 0x86cf2f0;
     public const long SupportOrthoCamera4 = 0x86f1290;
     public const long SupportOrthoCameraApi2 = 0x86ed508;
     public const long SupportPacketHashes = 0x86d7cb8;
@@ -12284,6 +12949,8 @@ public static class FFlags
     public const long SystemThemeEnabled2 = 0x870f300;
     public const long SystemThemeEnabled3 = 0x870f2d0;
     public const long SystemThemeService = 0x8712fa0;
+    public const long SystemUtil = 0x86df9a8;
+    public const long Systray = 0x86af0d0;
     public const long SystrayAppRestartInterval = 0x86af188;
     public const long SystrayControlBucketSettings = 0x8724220;
     public const long SystrayELTControlBucketSettings = 0x8724240;
@@ -12294,6 +12961,7 @@ public static class FFlags
     public const long SystrayRestartAfterUpdateDuration = 0x86af158;
     public const long SystrayUpdateCheckInterval = 0x86af170;
     public const long TCTextureCompressionDesktop = 0x86f2498;
+    public const long TDigest = 0x86dfa58;
     public const long TM2AlternateIdealCalcFixOrtho = 0x86f3318;
     public const long TM2BinaryStreaming = 0x86f38e8;
     public const long TM2DeferImageProcessingWithoutContext = 0x86f2140;
@@ -12304,6 +12972,7 @@ public static class FFlags
     public const long TM2EnvUseCompressedDesktop = 0x86f2408;
     public const long TM2FixDegenerateOBBDivByZero2 = 0x86f23f0;
     public const long TM2FixLoadedCountUnderflowEvict = 0x86f20b0;
+    public const long TM2FixMipMatrix = 0x86f3390;
     public const long TM2FixOrthoTextureResolutionScale = 0x86f3378;
     public const long TM2FixSlimStudsPerTile = 0x86f3848;
     public const long TM2FullResDecalPreview = 0x8709030;
@@ -12321,11 +12990,13 @@ public static class FFlags
     public const long TM2UIImportanceBias = 0x86f1fc0;
     public const long TM2ViewportFrameMaxMips = 0x86f21a0;
     public const long TPKeyDecalUseSharedCode = 0x8709018;
+    public const long TPPreviewLimit = 0x86f1f30;
     public const long TPoseAdjusterDefaultVersion = 0x86be250;
     public const long TPoseBlockyElbowBendMin = 0x86be2f8;
     public const long TPoseBlockyMeshAlignedAdjustmentPercent = 0x86be310;
     public const long TPoserBlockyAdjustment2 = 0x86bc1d0;
     public const long TTSMapAppendedErrorCodes = 0x86ebe10;
+    public const long TTSRateLimitQps = 0x86ebe70;
     public const long TTSRequestTimeoutMs = 0x86ebec8;
     public const long TTSUseGenerateAudioAsset = 0x86ebe28;
     public const long TTSUseOpenCloudGenerateSpeechAsset = 0x86ebe40;
@@ -12334,6 +13005,7 @@ public static class FFlags
     public const long TTranscoderNewFramework2 = 0x871d0c8;
     public const long TTranscoderNewFrameworkFix3 = 0x871d040;
     public const long TTranscoderValidateFidelity = 0x871d010;
+    public const long TabTipKeyboard = 0x86af050;
     public const long TagEmoteMaxPartTranslation3 = 0x86ee4e8;
     public const long TagRuleCoreEnabled4 = 0x86be7c8;
     public const long TagRuleDisablePPPSignal = 0x86beab0;
@@ -12422,6 +13094,7 @@ public static class FFlags
     public const long TeamCreateViewerKeepsAccountUserId = 0x8703d50;
     public const long TeamCreateViewerLaunchParams = 0x86fde28;
     public const long TeamCreateViewerStreaming = 0x86fbc98;
+    public const long TeamTest = 0x8704ab0;
     public const long TeamTestCoordinatorEvents = 0x8707770;
     public const long TeamTestCoordinatorMaxPendingRoutesPerRequester = 0x87077a0;
     public const long TeamTestCoordinatorRouteExpirySeconds = 0x8707788;
@@ -12509,8 +13182,10 @@ public static class FFlags
     public const long TelemetryStressVersionTest = 0x8712898;
     public const long TelemetryThrottledReporterSendTimerSec = 0x86be010;
     public const long TelemetryTimeToTrackMeshSizeBuckets2 = 0x87091c8;
+    public const long TelemetryV2Url = 0x8740c58;
     public const long TelemetryValidKeyStringRegex = 0x8740ad8;
     public const long TelemetryValidateFields = 0x86e5310;
+    public const long Teleport = 0x86eeed8;
     public const long TeleportAbuseEventThrottleHundredthPercent = 0x86eef48;
     public const long TeleportClientAssetPreloadingDoingExperiment = 0x86ef068;
     public const long TeleportClientAssetPreloadingDoingExperiment2 = 0x86ece20;
@@ -12561,6 +13236,7 @@ public static class FFlags
     public const long TemplateBodyOutfitId = 0x87278d0;
     public const long TemporaryFociCapCountsPendingAdditions = 0x8701158;
     public const long TemporaryScreenshotCaptureUsage = 0x86d0de0;
+    public const long TencentAuthPath = 0x8741c30;
     public const long TerrainArraySliceSize = 0x86f3bb0;
     public const long TerrainAtlasBorderSize = 0x86f3c58;
     public const long TerrainAtlasTileSize = 0x86f3c28;
@@ -12625,12 +13301,14 @@ public static class FFlags
     public const long TestEnableTestDeviceNameTelemetryTag = 0x86dfa40;
     public const long TestEnableWebViewGDKUserAgent = 0x86b8fd0;
     public const long TestFlexLayoutCountThreadSafeMetrics = 0x86d1718;
+    public const long TestHttp3Reqs3 = 0x86e2068;
     public const long TestHttp3ReqsHundredthsPercent = 0x86d8868;
     public const long TestHttp3ReqsUrl = 0x8733788;
     public const long TestPublishableNewFunctionPublish = 0x86e9a50;
     public const long TestServiceAllowElevatedScripts = 0x86ef2c0;
     public const long TestServiceBoundedReconnect = 0x86efc58;
     public const long TestServiceConnectionManager = 0x86ef390;
+    public const long TestServiceLog = 0x86ef338;
     public const long TestServiceReconnectBaseMs = 0x86efc40;
     public const long TestServiceReconnectJitterMs = 0x86efc70;
     public const long TestServiceReconnectMaxBackoffMs = 0x86efc88;
@@ -12641,6 +13319,8 @@ public static class FFlags
     public const long TestServiceVideoChunkSizeKB = 0x86efc28;
     public const long TestUserFeatureFlagShouldExist = 0x86e6db8;
     public const long TexAtlasUpdateLineHeight = 0x86f3600;
+    public const long TexTraceLog = 0x86f1e98;
+    public const long Text = 0x86b89c8;
     public const long TextBoundsRoundUpToLogicalPixels = 0x86b88a8;
     public const long TextBoxEmitReturn = 0x86d00b8;
     public const long TextBoxFocusSignalKeepAlive = 0x86f7988;
@@ -12732,6 +13412,7 @@ public static class FFlags
     public const long TextChatSignalSubscribedThrottlePermyriad = 0x86bfb68;
     public const long TextChatSkipChatActionsPollingOnEmptyEscapedMessage = 0x870d430;
     public const long TextChatSkipSameServerCsmDelivery2 = 0x870d9a8;
+    public const long TextChatSummary = 0x870dc30;
     public const long TextChatSummaryOnlyPollRBXGeneral = 0x870dbb8;
     public const long TextChatSummaryPollingChannelWhitelist = 0x8751190;
     public const long TextChatTelemetryAddField1 = 0x870d7b0;
@@ -12792,6 +13473,7 @@ public static class FFlags
     public const long TextFilterMaxCachedRequestMilliseconds = 0x86d02f0;
     public const long TextFilterStatusQueryTelemetry = 0x86e9648;
     public const long TextFilterStatusQueryTelemetryIntervalSeconds = 0x86e9310;
+    public const long TextFilterV2Api = 0x86e9280;
     public const long TextFilterV2ApiHundredthPercent = 0x86e9298;
     public const long TextGenerationSchemaSupport = 0x86ea2d8;
     public const long TextRenderNullCheckGlyphProvider = 0x86b8938;
@@ -12826,6 +13508,7 @@ public static class FFlags
     public const long TextSafetyAnalyticsSenderServerToHttpSampleRateHundrethsPercent = 0x86b5350;
     public const long TextSafetyAnalyticsSenderSkipClientDuplicates = 0x86b5488;
     public const long TextSafetyAnalyticsSenderUseAdaptiveClientToHttpSamplingRate = 0x86b53c8;
+    public const long TextScraper = 0x86b5860;
     public const long TextScraperAlwaysSendParameterInfoIfPresent = 0x86b5978;
     public const long TextScraperClientDataMSecs = 0x86b5900;
     public const long TextScraperClientDataNBytes = 0x86b5918;
@@ -12842,6 +13525,8 @@ public static class FFlags
     public const long TextScrapingClientVersionMin = 0x86b5f60;
     public const long TextServiceInitTypesettersHundredthsPercent = 0x86b89d8;
     public const long TextShadowAlwaysResetsGuiEffect = 0x86f4df0;
+    public const long TextSizeLimit = 0x86e9ad8;
+    public const long TextToSpeech = 0x86ebeb8;
     public const long TextToSpeechUsePlatformApi3 = 0x86ebdf8;
     public const long TextUsageData_ReportHundredthsPercent = 0x86d12d0;
     public const long TextUsageReportIntervalSeconds = 0x86cfe68;
@@ -12856,6 +13541,7 @@ public static class FFlags
     public const long TextureFormatFilterString = 0x874b1d8;
     public const long TextureHighQNotSupportedSemanticMask = 0x86f2480;
     public const long TextureHighQNotSupportedUserMask = 0x86f23c0;
+    public const long TextureManager2 = 0x86f1ea8;
     public const long TextureManager2DisableBudgetControl = 0x86f1e38;
     public const long TextureManager2Priority = 0x86f1e08;
     public const long TextureManager2ReduceMipsWatch = 0x86f1e28;
@@ -12920,6 +13606,7 @@ public static class FFlags
     public const long ThumbnailAssetFetchingStatsHundredthsPercent = 0x86b3460;
     public const long ThumbnailContentProviderTimeoutSecs = 0x86f0b50;
     public const long ThumbnailPlayerCharacterLoadingLog = 0x86fa460;
+    public const long ThumbnailRender = 0x86f72a8;
     public const long ThumbnailRenderAddPartsToClustersTimeoutSecs = 0x86f08e0;
     public const long ThumbnailTextureLoadTimeoutSecs = 0x86f0b68;
     public const long ThumbnailToCDNURLFailureEventMappingHundredthsPercent = 0x86b3940;
@@ -12930,6 +13617,7 @@ public static class FFlags
     public const long ThumnailToCDNURLTimeTakenStatHundredthsPercent = 0x86b3970;
     public const long TimeBetweenCheckingApiAccessMillis = 0x86b2980;
     public const long TimeBetweenSendConnectionAttemptsMS = 0x8704318;
+    public const long TimePermyriad = 0x8702c08;
     public const long TimeToSelectFrames = 0x86e97d0;
     public const long TimeToSelectOffsetThresholdMSec = 0x86e97e8;
     public const long TimeToSendMeshRenderFidelitySec = 0x87091b0;
@@ -12949,6 +13637,9 @@ public static class FFlags
     public const long TimestepArbiterThresholdCFLThou = 0x8710b18;
     public const long ToastNotificationsUpdateEventParams = 0x8718e08;
     public const long ToggleCaptureDelayFrames = 0x86ddd30;
+    public const long Tombstone = 0x86fe1d8;
+    public const long TombstoneCache = 0x86fe1c8;
+    public const long Tool = 0x86e9ac8;
     public const long ToolRateLimitCapacity = 0x86f9778;
     public const long ToolRateLimitDuration = 0x86f9760;
     public const long ToolboxAddVideosToCreationCategories = 0x86e8720;
@@ -12988,6 +13679,7 @@ public static class FFlags
     public const long TouchSenderMaxBandwidthBps = 0x8704090;
     public const long TouchSenderMaxBandwidthBpsScaling = 0x87040a8;
     public const long TouchSwipeVelocityThresholdSquared = 0x86f7d08;
+    public const long TraceDebugLog = 0x86d8528;
     public const long TraceRouteBlockOnSocketClose = 0x871c668;
     public const long TraceRouteIntervalSeconds = 0x8704430;
     public const long TraceRouteTelemetryRealThrottleHundredthsPercent = 0x8707298;
@@ -13033,12 +13725,14 @@ public static class FFlags
     public const long TrackerthermalStatusUpperBoundiOS = 0x86bab58;
     public const long TrackingGcStatsHundredths = 0x8702a80;
     public const long TranscodeEventThrottleHundredthsPercent = 0x86ee6e0;
+    public const long Transcoder = 0x871d128;
     public const long TranscoderEnablePartialDelivery = 0x86f4ef0;
     public const long TranscoderEnableWildMeshSimplifier = 0x86f4ed8;
     public const long TranscoderMaxThreads = 0x8708fb8;
     public const long TranscoderTextureDimensionMax = 0x8708f88;
     public const long TransformIdentityFailLog = 0x86e01f0;
     public const long TransformableDeformers3 = 0x86ba258;
+    public const long TransitionType = 0x870f040;
     public const long TranslationDisplayModeProduction = 0x8726cd0;
     public const long TranslationLocaleIdParseErrorThrottleHundrethsPercentage = 0x86b57f0;
     public const long TranslationLocaleIdVerbose = 0x86b5808;
@@ -13066,9 +13760,11 @@ public static class FFlags
     public const long TtiIxpIntegrationCheckTelemetryThrottleHundredthsPercent = 0x86f4318;
     public const long TtiIxpIntegrationTest = 0x86f4130;
     public const long TtiIxpIntegrationTestLayer = 0x874cac0;
+    public const long TurnApiClient = 0x86b6640;
     public const long TurnOffNPPThrottling = 0x86e8000;
     public const long TurnoffContentProviderTempIdReturnEmptyIdStudioHack = 0x86b34b0;
     public const long TwoStagePlacePublishing = 0x86ee4d0;
+    public const long TxBwStatLog = 0x86d7e58;
     public const long TxbandwidthBpsAggregationCountThreshold = 0x86cbb40;
     public const long TxbandwidthBpsAggregationTimeThresholdInSeconds = 0x86cb360;
     public const long TxbandwidthBpsSampleEveryN = 0x86cb498;
@@ -13291,10 +13987,12 @@ public static class FFlags
     public const long UIBackdropEffects2 = 0x86f4ca0;
     public const long UIBackdropEffectsLog = 0x86f4e20;
     public const long UIBackdropOcclusionCulling2 = 0x87085d0;
+    public const long UIBlur2 = 0x86d0260;
     public const long UIBlurStats_ReportHundredthsPercent = 0x86d1158;
     public const long UIBlurUniversalApp = 0x86d0278;
     public const long UIBoundsTracking3 = 0x8708588;
     public const long UICornerStats_ReportHundredthsPercent = 0x86d1240;
+    public const long UIDDSelectable = 0x86d0178;
     public const long UIDragDetectorDragAnalyticsThrottleHundredthsPercent = 0x8700738;
     public const long UIDragDetectorHoverCursorMatchesDragTarget = 0x86d01f0;
     public const long UIDragDetectorLog = 0x8700750;
@@ -13321,6 +14019,7 @@ public static class FFlags
     public const long UIOcclusionMetricsUnibarVersionVarName = 0x872fe50;
     public const long UIPageLayoutTicksPerPageHundreths = 0x86d0238;
     public const long UIParticleTextureEffects = 0x86d0750;
+    public const long UIParticles2 = 0x87085b8;
     public const long UIPerfSplitCoreDevSampleIntervalSeconds = 0x86cfd50;
     public const long UIPerfSplitCoreDev_ReportHundredthsPercent2 = 0x86cfd20;
     public const long UIQuadTreeCellAreaMin = 0x86d15e0;
@@ -13329,6 +14028,7 @@ public static class FFlags
     public const long UIRenderTextureFlow = 0x86f0de8;
     public const long UIRotateBoundsWithRotation2D = 0x87085e8;
     public const long UISYS1483_ReportRatePercentHundredths = 0x86cfe50;
+    public const long UISYS_1436 = 0x86f79b8;
     public const long UIScaleDiscoveryEducationStorageKey = 0x870eb88;
     public const long UIScissorSnapToPixelCenters = 0x86f4c70;
     public const long UIScrollingTime_ReportHundredthsPercent2 = 0x86cfd38;
@@ -13375,6 +14075,7 @@ public static class FFlags
     public const long UITimeOnGameLoadedReportFrameCount = 0x86cfcc0;
     public const long UITimeOnGameLoaded_ReportHundredthsPercent = 0x86cfca8;
     public const long UIViewportFrameCollectFrames = 0x86f06c0;
+    public const long US14116 = 0x86f7148;
     public const long UgcExperienceController = 0x870fbb8;
     public const long UgcExperienceControllerSetViewportTask = 0x870fc70;
     public const long UnbatchedAssetDeliveryClientActiveReqsInitialCapacity = 0x86d8ac0;
@@ -13397,6 +14098,7 @@ public static class FFlags
     public const long UnifiedCookieProtocolEnabled = 0x86e23c8;
     public const long UnifiedCookieProtocolEnabledSticky = 0x86e23e0;
     public const long UnifiedMeshCacheSizeComputation = 0x8708648;
+    public const long UnifyCaptures2 = 0x86eb4f0;
     public const long UnifyConsoleUAPlayStationIxpLayer = 0x874cb00;
     public const long UnifyConsoleUAXboxIxpLayer = 0x874cae0;
     public const long UniqueIdCollisionDetectionHundredthsPercentage = 0x86fbe80;
@@ -13415,6 +14117,7 @@ public static class FFlags
     public const long UnlockVoroCDMicroprofiler = 0x86dffd0;
     public const long UnmoderatedAssetFallbackRetryDelay = 0x86b3690;
     public const long UnreliableItemTimeoutMs = 0x8701f30;
+    public const long UnreliableItems = 0x8706dc8;
     public const long UnreliableRemoteEventRateLimitMax = 0x8702568;
     public const long UnreliableRemoteEventRateLimitMilliseconds = 0x87018f0;
     public const long UnstickForceDecayInTenths = 0x86bdda8;
@@ -13482,6 +14185,7 @@ public static class FFlags
     public const long UsePaymentsProtocolPurchaseTypeDimension = 0x8713438;
     public const long UsePaymentsProtocolSessionIdFromParams = 0x8713480;
     public const long UsePhysicsForEmoteAutoTurn = 0x86b9bf8;
+    public const long UseRRServer = 0x86d27b0;
     public const long UseRbxTransportClient3 = 0x86f4668;
     public const long UseRealtimeNetworkHandlerLock = 0x87081c8;
     public const long UseRealtimeProtocolLock = 0x8713510;
@@ -13502,6 +14206,7 @@ public static class FFlags
     public const long UseTweenInfoWithCurveParamsNetworkSerialization = 0x86be630;
     public const long UseTweenInfoWithCurveParamsSerialization = 0x86cbef8;
     public const long UseUpdateCaptureMetadata = 0x86d0d80;
+    public const long UseVisBugChecks = 0x86f1888;
     public const long UseVoiceAttention = 0x86e84b0;
     public const long UseXboxPaymentsProtocolCommonFunctions = 0x8713420;
     public const long UserAbilitiesUserInterfaceA = 0x86e7100;
@@ -13515,6 +14220,7 @@ public static class FFlags
     public const long UserAddBetterConsoleCheckForLegacyChat = 0x86e73d0;
     public const long UserAddChatThrottlingToAllChannels = 0x86e93d0;
     public const long UserAgentCacheDurationInSeconds = 0x86b1390;
+    public const long UserAgentHelper = 0x86b8e68;
     public const long UserAllowAbilityControls = 0x86e7c10;
     public const long UserAllowAbilityControlsBonus = 0x86e7178;
     public const long UserAllowGlobalDomainInAppShell = 0x86ee1a8;
@@ -13535,6 +14241,7 @@ public static class FFlags
     public const long UserCameraToggle = 0x86e79d0;
     public const long UserCameraToggleDontSetMouseBehaviorOrRotationTypeEveryFrame = 0x86e78f8;
     public const long UserCameraToggleDontSetMouseIconEveryFrame = 0x86e78e0;
+    public const long UserCarCam = 0x86e7a90;
     public const long UserChatAddServerSideChecks = 0x86e79e8;
     public const long UserChatAddServerSideChecks2 = 0x86e7a60;
     public const long UserChatHistorySinksInput = 0x86e7a30;
@@ -13546,6 +14253,7 @@ public static class FFlags
     public const long UserControlModuleEnableIdempotent = 0x86e7d18;
     public const long UserControlModuleEnabledAPI = 0x86e7520;
     public const long UserControlModuleUsePreferredInput = 0x86e7eb0;
+    public const long UserController = 0x870f720;
     public const long UserCurrentCameraUpdate = 0x86e7d00;
     public const long UserCurrentCameraUpdate2 = 0x86e7d60;
     public const long UserDisableForceLocalHumanoidPrediction = 0x86e7bc8;
@@ -13764,13 +14472,21 @@ public static class FFlags
     public const long UserVideoCaptureSavedEventThrottleHundrethsPercent = 0x86d0e70;
     public const long UtilityDeltaOfBestQualityVideo = 0x86c86b8;
     public const long UtilityOfHavingVideo = 0x86cc5e0;
+    public const long UvMetricMethod = 0x86f32a8;
+    public const long VADSensitivity = 0x86fee70;
+    public const long VCS = 0x87202a8;
+    public const long VIPTeleport = 0x86eeda8;
     public const long VMSErrorAnalysisEs = 0x86c0aa0;
+    public const long VR = 0x86d9078;
     public const long VRAvatarHeightScalingDefaultHeight = 0x86e9fa8;
     public const long VRFlatPresentationMode = 0x86e9c88;
     public const long VRForceFlatPresentationMode = 0x86f0ba8;
+    public const long VRHaptics = 0x86f0b98;
     public const long VRMaxTotalWaitTimeMs = 0x86f0898;
     public const long VRPointerFilterBetaMillionth = 0x86e9cb8;
     public const long VRPointerFilterMinCutoffMillionth = 0x86e9ca0;
+    public const long VRService = 0x86e9d18;
+    public const long VRWaitTimeUs = 0x86f0880;
     public const long ValidateClientAdCampaignEligibilityResponseErrorEventThrottleHundrethsPercent = 0x86b1570;
     public const long ValidateDescendantOfDataModel = 0x86fbc80;
     public const long ValidateDescendantOfDataModel_Limit = 0x86fbce0;
@@ -13797,11 +14513,14 @@ public static class FFlags
     public const long Vector3CurveTelemetryEventsThrottleHundrethsPercent = 0x86b91d0;
     public const long VelocityAwareStreamingStatsThrottleHP = 0x8700ec0;
     public const long VelocityAwareStreamingThreshold2 = 0x8700b40;
+    public const long Verbs = 0x86f73d0;
     public const long VerifyTopoSphereDoubleCheck = 0x86e02a8;
+    public const long VersionHistory = 0x86ebcb8;
     public const long VersionHistoryCommitCoordinatorHundredthsPercentage = 0x86ebb38;
     public const long VersionHistoryCommitInstanceChangesPerRequest = 0x86ebbe0;
     public const long VersionHistoryCommitMessageSizeLimit = 0x86ea050;
     public const long VertexSmoothingGroupBoundingBoxTolerance2 = 0x86bf6f8;
+    public const long Video = 0x86d6e38;
     public const long Video2AbrMaxImageLongSide = 0x86d6ec0;
     public const long Video2AbrMaxImageShortSide = 0x86d6e90;
     public const long Video2AbrTestPlatformOverride = 0x8733668;
@@ -13844,6 +14563,7 @@ public static class FFlags
     public const long Video2SummaryFatalErrorCode = 0x86d6d60;
     public const long Video2SummaryFatalErrorDetails = 0x86d6cb8;
     public const long Video2SummaryFatalErrorMessage = 0x86d6ce8;
+    public const long Video2Switch3 = 0x86fb378;
     public const long Video2UsageBasedPrefetch = 0x86d7278;
     public const long Video2VPCInfoHundredthsPercent = 0x86d70b0;
     public const long Video2WebCodecsDecoder = 0x86d6f50;
@@ -13864,6 +14584,7 @@ public static class FFlags
     public const long VideoAcrPriorityListMoments = 0x872f838;
     public const long VideoAdImpressionContinuityDurationMS = 0x86b1220;
     public const long VideoAdPlaybackContinuityDurationMS = 0x86b1268;
+    public const long VideoAdaption = 0x86cc588;
     public const long VideoAdaptionByMemory4 = 0x86cc1c8;
     public const long VideoAdaptionByScreenSizeOrTotalMemoryThenHarmony = 0x86cc228;
     public const long VideoAdaptionByScreenSizeThenHarmony = 0x86cc1b0;
@@ -13876,6 +14597,7 @@ public static class FFlags
     public const long VideoAdsUsageLabelsCsv = 0x872fba0;
     public const long VideoAllCapturesBlacklistForGPUsCsv = 0x8730320;
     public const long VideoAllCapturesGraphicsAPIBlacklistForGPUsCsv = 0x87302e0;
+    public const long VideoAnalytics = 0x86d7010;
     public const long VideoAnalytics2FlushIntervalMs = 0x86d6fe0;
     public const long VideoAnalytics2UsageAndSessionTagsOnAllMetrics = 0x86d7020;
     public const long VideoAnalyticsFlushIntervalMilliseconds = 0x86d21a8;
@@ -13888,6 +14610,7 @@ public static class FFlags
     public const long VideoApiEnabledUniversalApp = 0x86d33b0;
     public const long VideoAudioBitrate = 0x86ce810;
     public const long VideoAudioBufferHeadroomFactor = 0x86d30f8;
+    public const long VideoBaseTrace = 0x86d2028;
     public const long VideoBgraOutputPoolSize = 0x86d7188;
     public const long VideoBufferForDecodeMs = 0x86d3040;
     public const long VideoBufferForPlaybackAfterRebufferMs = 0x86d3028;
@@ -13899,7 +14622,9 @@ public static class FFlags
     public const long VideoCMCDMaxUserAgentBytes = 0x86cc300;
     public const long VideoCMCDPreserveVideoType = 0x86d3238;
     public const long VideoCMCDSegmentDuration = 0x86cc2b8;
+    public const long VideoCache = 0x86cc0b0;
     public const long VideoCalculateAudibility = 0x86fb3a8;
+    public const long VideoCapture = 0x86f70d8;
     public const long VideoCaptureAlign16 = 0x86d23e0;
     public const long VideoCaptureAndroidCheckNullPtr = 0x86d2ed8;
     public const long VideoCaptureBlockOnLowMemDevices2 = 0x86d24a0;
@@ -13959,6 +14684,7 @@ public static class FFlags
     public const long VideoCaptureWindowsAvoidMJPEG = 0x8718fa8;
     public const long VideoCaptureXbox = 0x86cea18;
     public const long VideoCapturesDevAPIKillSwitchEnabled = 0x86d0bb8;
+    public const long VideoCodec = 0x86cea58;
     public const long VideoCodecOpenCounter = 0x86d2f38;
     public const long VideoCoreScriptMaxLoadCount = 0x86d1f58;
     public const long VideoCoreScriptMaxNumberOfVideosPlaying = 0x86fb1f0;
@@ -14006,13 +14732,16 @@ public static class FFlags
     public const long VideoFixVpxGopSize = 0x86cee28;
     public const long VideoForwardSeekOptimization = 0x86d2fb0;
     public const long VideoForwardSeekThresholdMs = 0x86d3280;
+    public const long VideoFrame = 0x86fb2e0;
     public const long VideoFrameCaptureBufferCount = 0x86f0868;
     public const long VideoFrameErrorMetricsReportHundredthsPercent = 0x86fb2c8;
     public const long VideoFramePoolSizeAdjustment = 0x86cee10;
     public const long VideoFrameSamplerValidateSampleTimes = 0x86d2ef0;
+    public const long VideoFrameTrace = 0x86fb2f0;
     public const long VideoFrameYuvGPU8 = 0x86f3590;
     public const long VideoGamePreviewOpenedAndLoadedTracking = 0x86fb018;
     public const long VideoGenBackendUrl = 0x8750e90;
+    public const long VideoGopSize = 0x86cea30;
     public const long VideoHarmonyMemoryBudgetEnabled = 0x86fb1c0;
     public const long VideoHarmonyMemoryBusinessPriority = 0x86fb160;
     public const long VideoHarmonyMemoryGameplayPriority = 0x86fb178;
@@ -14026,6 +14755,7 @@ public static class FFlags
     public const long VideoIgnoreTypeInMomentsFilter = 0x86cc688;
     public const long VideoInputProcessorTrace = 0x86bb8f8;
     public const long VideoLoadCountUniversalAppOverride = 0x86d1f28;
+    public const long VideoManager = 0x86f35a8;
     public const long VideoManagerReportTextureType = 0x86f35b8;
     public const long VideoMarkRodeoDataInHttpCacheBlanket2 = 0x86cc330;
     public const long VideoMaxBufferMs = 0x86ce7f8;
@@ -14040,6 +14770,8 @@ public static class FFlags
     public const long VideoMaxTrackedVideoServiceClients = 0x86fb0a0;
     public const long VideoMediaCodecSoftwareDecoderFallback = 0x86cc4b0;
     public const long VideoMemoryApsRate = 0x86d20d8;
+    public const long VideoMemoryPool = 0x86ce858;
+    public const long VideoMetrics = 0x86d2108;
     public const long VideoMetricsABRReportHundredthsPercent = 0x86d2160;
     public const long VideoMetricsABRReportPlaySessionHundredthsPercent = 0x86d2148;
     public const long VideoMetricsAggregationDecodeTimePstat = 0x86d2118;
@@ -14080,6 +14812,7 @@ public static class FFlags
     public const long VideoPlaybackSmoothnessMinPlayTimeMs = 0x86d20f0;
     public const long VideoPlaybackVideoDecoderMarginUs = 0x86d6c88;
     public const long VideoPlaybackVideoFrameRebufferUs = 0x86d6a88;
+    public const long VideoPlayer = 0x86d1ea8;
     public const long VideoPlayerCheckSinkVisibility = 0x86d1e78;
     public const long VideoPlayerFixLocalPlayback = 0x86d1e90;
     public const long VideoPlayerFixOnServiceProviderLoad = 0x86d1eb8;
@@ -14114,6 +14847,9 @@ public static class FFlags
     public const long VideoSchedulerTaskIntervals = 0x87164d8;
     public const long VideoSchedulerTestWaitForRunningTasksWithoutTimeout = 0x87164c0;
     public const long VideoScreenCaptureService = 0x86d1d90;
+    public const long VideoSelfTest = 0x8716568;
+    public const long VideoServer = 0x86d3668;
+    public const long VideoService = 0x86fb030;
     public const long VideoServiceAddHardwareCodecMetrics = 0x86fafe8;
     public const long VideoServiceClient = 0x86d2038;
     public const long VideoServiceHeartBeatFlushIntervalMilliseconds = 0x86fb268;
@@ -14130,6 +14866,7 @@ public static class FFlags
     public const long VideoStatsInfluxReportHundredthsPercent = 0x86cc438;
     public const long VideoStatsInfluxReportHundredthsPercentMomentsOverride = 0x86cc468;
     public const long VideoStepTimeLimitMs = 0x86d3298;
+    public const long VideoStream = 0x86d3168;
     public const long VideoStreamFailureEventThrottlePercentageHundredthPercent = 0x86d2f98;
     public const long VideoStreamFailureState = 0x86d32f0;
     public const long VideoStreamFixedSizeImageHeight = 0x86d31f0;
@@ -14156,9 +14893,11 @@ public static class FFlags
     public const long VideoThumbnailGeneratorTrace = 0x8718ef0;
     public const long VideoThumbnailMetricsReportHundredthsPercent = 0x86fb300;
     public const long VideoToAnimationStatusPollingMaxRetry = 0x86ecb50;
+    public const long VideoTrace = 0x86d32e0;
     public const long VideoUniversalAppExcludeStudio = 0x86fb070;
     public const long VideoUsageBasedAnalyticsThrottling = 0x86cc420;
     public const long VideoUsageContext = 0x86fb238;
+    public const long VideoUsageLabel = 0x86cf1d0;
     public const long VideoUsageLabelAllowlist = 0x86cf1e8;
     public const long VideoUsageLabelAllowlistCsv = 0x872fb60;
     public const long VideoUseAssetRequest = 0x86fb220;
@@ -14201,8 +14940,11 @@ public static class FFlags
     public const long VideoWinHwEncoderThreadSafeDeviceAndContext = 0x86cf1a0;
     public const long VideoWinUseMarkerEvent = 0x86cf128;
     public const long VideokFrameSlackForJitter = 0x86d35e0;
+    public const long ViewRbxBase = 0x86f72c8;
+    public const long ViewRbxInit = 0x86f72b8;
     public const long ViewabilityTrackingWindowLengthMs = 0x86b12e0;
     public const long ViewportFrameMaxSize = 0x86f30c8;
+    public const long VignetteSize = 0x86f0510;
     public const long VirtualCursorModeDefaultIsEnabled = 0x86d0518;
     public const long VirtualFileSystemService = 0x86ec078;
     public const long VirtualFileSystemTelemetry = 0x86ec088;
@@ -14245,6 +14987,7 @@ public static class FFlags
     public const long VoiceCallRtcStatsIntervalMs = 0x8713f08;
     public const long VoiceCallingEventTelemetry = 0x8713a28;
     public const long VoiceCallingWebRTCEventTelemetry = 0x8714e60;
+    public const long VoiceChat4 = 0x8714928;
     public const long VoiceChatAutoReconnectAttempts = 0x8714940;
     public const long VoiceChatAutoReconnectBackoffMs = 0x8714958;
     public const long VoiceChatAutoTest = 0x87149e8;
@@ -14279,11 +15022,13 @@ public static class FFlags
     public const long VoiceChatEnableSdpCompressionMaster4 = 0x8720de0;
     public const long VoiceChatEnableWebRTCProfilerCallbacks2 = 0x8714be0;
     public const long VoiceChatEnabledRccProperties2 = 0x8714130;
+    public const long VoiceChatError = 0x87141a0;
     public const long VoiceChatEventReplicatorWrapperEnabled = 0x870eab0;
     public const long VoiceChatFixStopRecordingTimerLifetime = 0x8714a60;
     public const long VoiceChatFmodToWebrtcMinBufferMs = 0x8714cc8;
     public const long VoiceChatGetChatGroupsThrottlePermyriad = 0x8714040;
     public const long VoiceChatInternalBlockingWaitUntilMs = 0x87148f8;
+    public const long VoiceChatLogs = 0x87077d0;
     public const long VoiceChatMaxAudibleUsers = 0x8714a30;
     public const long VoiceChatMaxAvgBitrate = 0x8707a00;
     public const long VoiceChatMaxRecordedDataDeliveryIntervalMs = 0x8714e90;
@@ -14438,6 +15183,7 @@ public static class FFlags
     public const long VoiceWebrtcFixSdpObserverThreadSafety = 0x8714bf8;
     public const long VoiceWebrtcIceInActiveTimeoutMs = 0x8714b38;
     public const long VoiceWebrtcOnSignalingThread8 = 0x8714f68;
+    public const long VolumeThreshold = 0x8700120;
     public const long VolumetricPannerDiffractionSpreadThresholdTenths = 0x8700660;
     public const long VolumetricPannerSteepnessDenominator = 0x8700648;
     public const long VolumetricPannerSteepnessNumerator = 0x8700690;
@@ -14461,8 +15207,10 @@ public static class FFlags
     public const long VoroCDUseNewHHSettings = 0x86e03e0;
     public const long VoroCDVoxelGridSize = 0x86dff88;
     public const long VoroCDWaitForCompletedComputatedCacheEntry = 0x86e0368;
+    public const long VoroCacheSize = 0x86e03b0;
     public const long VoroMaxHighResVertices = 0x86e0380;
     public const long VoroMaxHighResVerticesRelativeFactorTenths = 0x86e0398;
+    public const long Voxel = 0x870e078;
     public const long VoxelBufferMaxSize = 0x86ee978;
     public const long VoxelFragmentBundleMaxUploadSizeBytes = 0x8722da8;
     public const long VoxelFragmentBundleSkipServerPlaceId = 0x86cbf70;
@@ -14494,6 +15242,7 @@ public static class FFlags
     public const long VoxelJobManagerPersistentJobPool = 0x870e3e8;
     public const long VoxelJobManagerRenderThreadJobTimeMicroSeconds = 0x870e400;
     public const long VoxelPool2FixPageOverAllocation = 0x870e1a8;
+    public const long Voxelizer = 0x870e5b8;
     public const long VoxelizerDisableTerrainSIMD = 0x870e610;
     public const long VoxelizerReadLockMaxIters = 0x870e5f8;
     public const long VoxelizerWriteLockMaxIters = 0x870e5c8;
@@ -14525,11 +15274,14 @@ public static class FFlags
     public const long VulkanRetainWindowStencil = 0x871c7f8;
     public const long WDNormalEpsilonExponent = 0x86bca18;
     public const long WHAM1707DurationS = 0x86c1758;
+    public const long WHAM2467 = 0x86b0e10;
     public const long WIPTrackPackagelinkOverrides = 0x86bef40;
     public const long WMSDuplicateLodVerticesOppositeNormals = 0x86e15f8;
     public const long WMSMultiInputMeshRefactoringEnabled4 = 0x86e15e0;
     public const long WMSRemoveInteriorBidirectionalRays = 0x86e1628;
+    public const long WRR = 0x86f26e0;
     public const long WTTValidateTriangleMapping = 0x86bc9a8;
+    public const long WaitForAll = 0x86cf890;
     public const long WaitForChildWarnTimeOutTime = 0x870dce8;
     public const long WaitForParentWarnTimeOutTime = 0x870dd00;
     public const long WaitGetInQueueTime = 0x8720300;
@@ -14539,11 +15291,13 @@ public static class FFlags
     public const long WarmStartOnSystrayWebPlay = 0x86af0e0;
     public const long WarnLongRunningScriptsThresholdMsec = 0x86c0bc0;
     public const long WarnOnMixedCornerRadiusStyling = 0x86b8be0;
+    public const long Warning = 0x870bf18;
     public const long WarningSizeLimit = 0x86c01d8;
     public const long WatchPageAppShellIxpLayer = 0x8742280;
     public const long WatchPageAppShellIxpLayerEnabled = 0x86ea9e8;
     public const long WeakExpiredRequireReportHundredthsPercent = 0x86c0e30;
     public const long WeakFromReturnsEmptyWhenExpired = 0x870bff0;
+    public const long WeakThreadRef = 0x86f71f8;
     public const long WebBasicSettingsSaveOnChange = 0x86e9908;
     public const long WebBasicSettingsSaveOnChangeDelayMs = 0x86e98f0;
     public const long WebChatFilterHttpTimeoutSeconds = 0x86e95d0;
@@ -14562,20 +15316,25 @@ public static class FFlags
     public const long WebRtcStackMaximumSizeKB = 0x8714b08;
     public const long WebSerialFastClusterUpdates = 0x86f31e8;
     public const long WebSkipUnseededRakNetServerClock = 0x86ed928;
+    public const long WebSocketClient = 0x86f7f88;
     public const long WebSocketConnectResultPointsHundredthsPercent = 0x86b2c00;
     public const long WebSocketCurlFailOnUpgradeError = 0x86e27e0;
     public const long WebSocketDisconnectPointsHundredthsPercent = 0x86b2be8;
     public const long WebSocketMaxBytesQueuedBeforeConnect = 0x86f7f48;
     public const long WebSocketNoDuplicateSendOnWouldBlock = 0x86e27c8;
     public const long WebSocketServiceKeepClientsAliveUntilClosed2 = 0x86f7f70;
+    public const long WebSocketTrace = 0x86e21b0;
     public const long WebSocketTraceError = 0x86e21a0;
     public const long WebSocketTraceLight = 0x86e2180;
+    public const long WebStreamClient = 0x86f7f60;
     public const long WebStreamClientEventReportThrottleHundredthPercent = 0x86f8010;
     public const long WebStreamClientRequestTimeoutMs = 0x86f8088;
     public const long WebTableTestingBogusHttpFailCount = 0x86b5f18;
     public const long WebTransportDatagramDroppedAggregationCountThreshold = 0x86cb6c0;
     public const long WebTransportDatagramDroppedAggregationTimeThresholdInSeconds = 0x86cb6d8;
+    public const long WebView = 0x8713098;
     public const long WebView2ClickoutDialog = 0x86b9180;
+    public const long WebView2Info = 0x86aed08;
     public const long WebView2RuntimeMinimumRequiredVersion = 0x8757480;
     public const long WebViewCheckPlatformAvailable = 0x87130c0;
     public const long WebViewHasBackButtonVisible = 0x87130a8;
@@ -14587,6 +15346,7 @@ public static class FFlags
     public const long WebrtcFrameBufferPoolSize = 0x86d1cc0;
     public const long WebrtcFrameTimeoutMs = 0x86ceba8;
     public const long WebrtcIceGatheringTimeoutMs = 0x86cebc0;
+    public const long WebrtcInput = 0x86ceb98;
     public const long WebrtcMaxResolutionLongSide = 0x86d2650;
     public const long WebrtcMaxResolutionShortSide = 0x86d2638;
     public const long WebrtcNeteqCngTimeoutMs = 0x86feae0;
@@ -14621,7 +15381,9 @@ public static class FFlags
     public const long WinFunctionMarshallerMessageOnlyWindow = 0x870fd60;
     public const long WinLinkingProtocolInfluxHundredthsPercentage = 0x86fde80;
     public const long WinLinkingProtocolInfluxPriorityHundredthsPercentage = 0x86fde98;
+    public const long WinPinShortcut = 0x86b8da0;
     public const long WinProfileInputPolling = 0x86aead8;
+    public const long WinRawInput = 0x86b9108;
     public const long WinTouchPadGesture2 = 0x86b9140;
     public const long WindowProtocolCore = 0x8713030;
     public const long WindowProtocolFullscreen = 0x8713040;
@@ -14642,6 +15404,7 @@ public static class FFlags
     public const long WindowsFlushCookiesToDiskOnShutdown = 0x86aec88;
     public const long WindowsIMESupportHighlight = 0x86b91a0;
     public const long WindowsInternalPermissionShutdownGuard = 0x86aed78;
+    public const long WindowsLuaApp = 0x86b8ea0;
     public const long WindowsMediaPicker = 0x8712ec8;
     public const long WindowsMinimumAgeOfVersionForRemovalDays = 0x86aeaa8;
     public const long WindowsMonitorAnalytics = 0x86ddba0;
@@ -14667,9 +15430,11 @@ public static class FFlags
     public const long WindowsWebViewNewWindowHandler = 0x86b8f48;
     public const long WindowsWebViewTelemetryThrottleHundredthsPercent = 0x86b8e78;
     public const long WindowsWheelMultiplierHundreths = 0x86b90d8;
+    public const long WireDefaultName = 0x874e0f0;
     public const long WiringApiEventIngestHundredthsPercent = 0x86ffa38;
     public const long WiringApiReportingHundredthsPercent = 0x86ffa20;
     public const long WithDataModelContext = 0x87204c0;
+    public const long WndProcessCheck = 0x86aecf8;
     public const long WorkspaceAnimatorRetargetingEnabledDefault = 0x86ed688;
     public const long WorkspacePreserveAuthoredViewportCameras = 0x86ed838;
     public const long WorkspaceReplicationModeControls = 0x8704258;
@@ -14677,6 +15442,7 @@ public static class FFlags
     public const long WorldModelCrashFaster = 0x86afcf8;
     public const long WorldModelSkipEmptyStep = 0x86b6f40;
     public const long WorldRollbackUpdateControllers = 0x86b6c70;
+    public const long WorldStepMax = 0x86b6fb8;
     public const long WorldStepsBehind = 0x86b6ef0;
     public const long WorldStepsBehindG = 0x86b6f00;
     public const long WorldStepsOffsetAdjustRate = 0x86b6fd0;
@@ -14705,6 +15471,7 @@ public static class FFlags
     public const long WrapLayerScaleInvariantSolve = 0x86bf578;
     public const long WrapLayeredDeformerDeformationMapLoggingHundredthsPercentage = 0x86ba2a0;
     public const long WrapLayeredDeformerTextureTransferLoggingHundredthsPercentage = 0x86ba2b8;
+    public const long WrapLogChannel = 0x86ba2d0;
     public const long WrapPuffinessDefaultPercent = 0x86ba9a0;
     public const long WrapRbfLltCacheMaxBytes = 0x86bf5d8;
     public const long WrapRbfOwnedLltCacheMaxBytes = 0x86bf5c0;
@@ -14717,6 +15484,7 @@ public static class FFlags
     public const long WriteBodyToFile2 = 0x870c0f8;
     public const long WriteFlagCacheAfterDynamicFetch = 0x86b3038;
     public const long WriteLockSpinLockBudgetUSec = 0x870e628;
+    public const long WriteOnlyBuffer = 0x870c128;
     public const long WriteOnlyBufferSizeThresholdKiB = 0x870c110;
     public const long WriteRequestingThreadHistoryCapacity = 0x86fbdd8;
     public const long WriteRequestingThreadLog = 0x86fb980;
@@ -14792,4 +15560,5 @@ public static class FFlags
     public const long packetLossRatioAggregationCountThreshold = 0x86cbb70;
     public const long packetLossRatioAggregationTimeThresholdInSeconds = 0x86cb348;
     public const long shrinkStepsForLargeStreamingQueryAdjust = 0x87062f8;
+    public const long ttMetricP1 = 0x86f7298;
 }
